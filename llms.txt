@@ -1,4 +1,4 @@
-# China Bridge Concierge
+# 华旅 Hualv
 
 > Independent 1-on-1 China travel concierge for foreign visitors: foreign-passport-friendly hotel booking, licensed private guides and interpreters, and a dedicated human assistant.
 

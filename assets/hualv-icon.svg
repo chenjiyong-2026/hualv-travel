@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hualv 华旅">
+  <defs>
+    <linearGradient id="hlBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D95042"/>
+      <stop offset=".55" stop-color="#B83227"/>
+      <stop offset="1" stop-color="#872019"/>
+    </linearGradient>
+    <linearGradient id="hlSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF0C9"/>
+      <stop offset="1" stop-color="#F3BB62"/>
+    </linearGradient>
+    <linearGradient id="hlGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7DBA0"/>
+      <stop offset=".5" stop-color="#FFF6E0"/>
+      <stop offset="1" stop-color="#E9C17B"/>
+    </linearGradient>
+    <clipPath id="hlClip"><rect width="64" height="64" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#hlClip)">
+    <rect width="64" height="64" fill="url(#hlBg)"/>
+    <path d="M0 0h64v20C48 28 16 28 0 20z" fill="#fff" opacity=".07"/>
+    <circle cx="32" cy="21" r="8.5" fill="url(#hlSun)"/>
+    <path d="M9 43Q32 26 55 43" fill="none" stroke="url(#hlGold)" stroke-width="3.1" stroke-linecap="round"/>
+    <path d="M10 44.5h44" fill="none" stroke="#FFF6E0" stroke-width="1" stroke-linecap="round" opacity=".6"/>
+    <path d="M13 49.5q7-3 14 0t14 0 12 0" fill="none" stroke="url(#hlGold)" stroke-width="1.6" stroke-linecap="round" opacity=".9"/>
+    <path d="M19 54.5q6.5-2.4 13 0t13 0" fill="none" stroke="#FFF6E0" stroke-width="1.1" stroke-linecap="round" opacity=".45"/>
+  </g>
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="14.5" fill="none" stroke="#fff" stroke-opacity=".24" stroke-width="1.5"/>
+</svg>

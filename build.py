@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the 13-language China Bridge Concierge static site (SEO + GEO)."""
+"""Build the 13-language Hualv (华旅) Concierge static site (SEO + GEO)."""
 import html
 import json
 import re
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -14,6 +15,18 @@ CODES = [x['code'] for x in CFG['languages']]
 LANG_BY = {x['code']: x for x in CFG['languages']}
 BASE = CFG['domain_base'].rstrip('/')
 NOW = CFG['updated']
+# Inline assets so every page is self-contained (works in single-file preview too).
+CSS_INLINE = (ROOT / 'assets/style.css').read_text(encoding='utf-8')
+JS_INLINE = (ROOT / 'assets/app.js').read_text(encoding='utf-8')
+ICON_SVG = (ROOT / 'assets/hualv-icon.svg').read_text(encoding='utf-8').strip()
+def _icon_ids(svg, suffix):
+    """Namespace SVG ids so multiple inline instances never collide."""
+    for token in ('hlBg', 'hlSun', 'hlGold', 'hlClip'):
+        svg = svg.replace(token, 'h' + suffix + token[2:])
+    return svg
+ICON_SVG_HERO = _icon_ids(ICON_SVG, 'a')
+ICON_SVG_FOOT = _icon_ids(ICON_SVG, 'b')
+FAVICON_URI = 'data:image/svg+xml,' + urllib.parse.quote(ICON_SVG)
 
 
 def e(s):
@@ -25,8 +38,10 @@ def safe_json(obj):
 
 
 def href_for(code, prefix):
-    """Link to a language homepage from a page with given relative prefix."""
-    return './' if code == 'en' else (prefix + code + '/')
+    """Link to a language homepage. Explicit index.html works on both file:// and HTTP."""
+    if code == 'en':
+        return './index.html' if prefix == '' else prefix + 'index.html'
+    return prefix + code + '/index.html'
 
 
 def hreflangs():
@@ -135,7 +150,7 @@ def head(code, title, desc, keywords, canonical, prefix, extra_schema='', articl
           '<meta name="twitter:description" content="%s">'
           % ('article' if article_meta else 'website', e(title), e(desc), e(canonical),
              e(og_img), e(LANG_BY[code].get('hreflang', code)), e(title), e(desc)))
-    return '''<!DOCTYPE html>
+    html_out = '''<!DOCTYPE html>
 <html lang="%s" dir="%s">
 <head>
 <meta charset="utf-8">
@@ -147,12 +162,14 @@ def head(code, title, desc, keywords, canonical, prefix, extra_schema='', articl
   %s
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#fbfbfd">
+<link rel="icon" type="image/svg+xml" href="__FAVICON_URI__">
 %s
 %s
-<link rel="stylesheet" href="%sassets/style.css">
+<style>/*__INLINE_CSS__*/</style>
 %s
 </head>''' % (e(LANG_BY[code].get('hreflang', code)), e(d), e(title), e(desc), e(keywords),
-              e(canonical), hreflangs(), og, extra_schema, prefix, article_meta)
+              e(canonical), hreflangs(), og, extra_schema, article_meta)
+    return html_out.replace('__FAVICON_URI__', FAVICON_URI).replace('/*__INLINE_CSS__*/', CSS_INLINE)
 
 
 def nav_bar(code, prefix, ui):
@@ -160,20 +177,20 @@ def nav_bar(code, prefix, ui):
     cur = LANG_BY[code]
     links = [('#services', n['services']), ('#attractions', n['attractions']),
              ('#visa', n['visa']), ('#updates', n['updates']), ('#contact', n['contact'])]
-    return '''<header class="topbar">
+    out = '''<header class="topbar">
   <div class="wrap nav">
-    <a class="brand" href="%s"><span class="brand-mark">桥</span><span class="txt">%s</span></a>
+    <a class="brand" href="%s"><span class="brand-mark">__ICON_SVG__</span><span class="txt">%s</span></a>
     <nav class="nav-links" aria-label="Primary">
       %s
     </nav>
     <div class="nav-actions">
-      <div class="lang-wrap">
-        <button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="%s">
+      <details class="lang-wrap">
+        <summary class="lang-btn" aria-label="%s">
           <span class="flag">%s</span><span>%s</span>
           <svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 4l4 4 4-4"/></svg>
-        </button>
-        <div class="lang-menu" role="menu"></div>
-      </div>
+        </summary>
+        <div class="lang-menu" role="menu">__LANG_MENU__</div>
+      </details>
       <a class="btn btn-primary btn-sm" href="#contact">%s <span class="arrow">→</span></a>
       <button class="mobile-toggle" type="button" aria-label="%s" aria-expanded="false">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5h14M2 9h14M2 13h14"/></svg>
@@ -184,6 +201,7 @@ def nav_bar(code, prefix, ui):
                 '\n      '.join('<a href="%s">%s</a>' % (h, e(t)) for h, t in links),
                 e(ui['lang']['aria']), e(cur['flag']), e(cur['native']),
                 e(n['chat']), e(ui['misc']['menu']))
+    return out.replace('__ICON_SVG__', ICON_SVG).replace('__LANG_MENU__', lang_options_data(code, prefix))
 
 
 def footer(code, prefix, ui):
@@ -192,15 +210,15 @@ def footer(code, prefix, ui):
     links = [('#services', n['services']), ('#attractions', n['attractions']),
              ('#viral', n['viral']), ('#visa', n['visa']),
              ('#updates', n['updates']), ('#faq', n['faq']), ('#contact', n['contact']),
-             (prefix + 'journal/', ui['updates']['all'])]
-    return '''<footer>
+             (prefix + 'journal/index.html', ui['updates']['all'])]
+    out = '''<footer>
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="brand"><span class="brand-mark">桥</span><span class="txt">%s</span></div>
+        <div class="brand"><span class="brand-mark">__ICON_SVG__</span><span class="txt">%s</span></div>
         <p style="margin-top:16px">%s</p>
         <p style="margin-top:12px">%s</p>
-        <p style="margin-top:12px">编辑审核说明：本页服务信息与免签政策由 China Bridge Concierge 编辑部撰写与审核，导游资质与官方来源逐条核对，不提供签证法律意见。</p>
+        <p style="margin-top:12px">编辑审核说明：本页服务信息与免签政策由华旅（Hualv）编辑部撰写与审核，导游资质与官方来源逐条核对，不提供签证法律意见。</p>
       </div>
       <div>
         <h4>%s</h4>
@@ -215,6 +233,7 @@ def footer(code, prefix, ui):
 </footer>''' % (e(CFG['brand']), e(f['about']), e(f['note']), e(f['links']),
                 '\n        '.join('<a href="%s">%s</a>' % (h, e(t)) for h, t in links),
                 '2026', e(CFG['brand']), e(f['rights']), e(ui['misc']['updated']), e(NOW))
+    return out.replace('__ICON_SVG__', ICON_SVG_FOOT)
 
 
 def scripts(code, prefix):
@@ -248,10 +267,10 @@ def scripts(code, prefix):
     elif code == 'fr':
         ui_text.update({'days': 'j', 'msgHead': 'Bonjour, je souhaite préparer un voyage en Chine :',
                         'copied': 'Message copié — collez-le dans le chat.', 'wechatId': 'ID WeChat'})
-    return ('<script>window.SITE_CONFIG=%s;window.UI_TEXT=%s;window.VISA_DATA=%s;'
-            'window.LANG_MENU_HTML=%s;</script>\n<script src="%sassets/app.js" defer></script>'
-            % (safe_json(cfg), safe_json(ui_text), safe_json(CONTENT['visa_free']),
-               safe_json(lang_options_data(code, prefix)), prefix))
+    out = ('<script>window.SITE_CONFIG=%s;window.UI_TEXT=%s;window.VISA_DATA=%s;</script>\n'
+           '<script>/*__INLINE_JS__*/</script>'
+           % (safe_json(cfg), safe_json(ui_text), safe_json(CONTENT['visa_free'])))
+    return out.replace('/*__INLINE_JS__*/', JS_INLINE)
 
 
 def render_home(code):
@@ -285,7 +304,7 @@ def render_home(code):
       <img src="%sassets/art/hero.svg" alt="Stylized China skyline at golden hour with layered mountains and a red sun">
       <div class="hero-float"><span class="pulse"></span>%s</div>
       <div class="hero-card">
-        <span class="ico">1:1</span>
+        <span class="ico">__ICON_SVG__</span>
         <div><strong>%s</strong><small>%s</small></div>
       </div>
     </div>
@@ -428,7 +447,7 @@ def render_home(code):
       <span class="fresh"><span class="dot"></span>%s · %s %s</span>
     </div>
     <div class="update-grid">%s</div>
-    <div style="margin-top:28px"><a class="btn btn-ghost" href="%sjournal/">%s <span class="arrow">→</span></a></div>
+    <div style="margin-top:28px"><a class="btn btn-ghost" href="%sjournal/index.html">%s <span class="arrow">→</span></a></div>
   </div>
 </section>''' % (e(up['eyebrow']), e(up['h2']), e(up['lead']), e(up['weekly']),
                  e(up['updated']), e(NOW), '\n    '.join(ucards),
@@ -486,12 +505,12 @@ def render_home(code):
     parts.append(footer(code, prefix, ui))
     parts.append(scripts(code, prefix))
     parts.append('</body>\n</html>')
-    return '\n'.join(parts)
+    return '\n'.join(parts).replace('__ICON_SVG__', ICON_SVG_HERO)
 
 
 def render_journal_index():
     code = 'en'
-    tdk = {'title': 'China Travel Updates — Visa-Free Rules, Hotels, Private Guides | China Bridge',
+    tdk = {'title': 'China Travel Updates — Visa-Free Rules, Hotels, Private Guides | 华旅 Hualv',
            'description': 'Weekly updated guides on China visa-free entry, foreign-passport hotels, licensed private guides, payments and trending destinations.',
            'keywords': 'China travel updates, China visa free 2026 news, foreign passport hotels China, private China guide'}
     canonical = BASE + '/journal/'
@@ -511,7 +530,7 @@ def render_journal_index():
             {'@type': 'ListItem', 'position': 2, 'name': 'Journal', 'item': canonical}]},
         {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question',
           'name': 'How often is this China travel journal updated?',
-          'acceptedAnswer': {'@type': 'Answer', 'text': 'New practical guides are published every week and each article carries a publication date and review by the China Bridge Concierge editorial desk.'}}]},
+          'acceptedAnswer': {'@type': 'Answer', 'text': 'New practical guides are published every week and each article carries a publication date and review by the Hualv (华旅) Concierge editorial desk.'}}]},
         {'@type': 'CollectionPage', 'name': tdk['title'], 'url': canonical,
          'mainEntity': [{'@type': 'Article', 'headline': x['title'],
                          'datePublished': x['date'], 'dateModified': x['date']}
@@ -525,13 +544,13 @@ def render_journal_index():
         '<main id="main"><section><div class="wrap">',
         '<div class="sec-head reveal"><div class="eyebrow">FRESH CONTENT · UPDATED WEEKLY</div>',
         '<h1>China Travel Updates &amp; Practical Notes</h1>',
-        '<p class="lead">China Bridge Concierge is a 1-on-1 travel concierge that publishes new practical guides every week on visa-free entry, foreign-passport-friendly hotels, licensed private guides and trending destinations. Last updated %s. Every article is reviewed by our editorial desk and linked to official sources where relevant.</p>' % e(NOW),
+        '<p class="lead">Hualv (华旅) Concierge is a 1-on-1 travel concierge that publishes new practical guides every week on visa-free entry, foreign-passport-friendly hotels, licensed private guides and trending destinations. Last updated %s. Every article is reviewed by our editorial desk and linked to official sources where relevant.</p>' % e(NOW),
         '<img src="../assets/art/hero.svg" alt="Illustrated China skyline representing destinations covered in our weekly travel updates" style="width:100%;max-height:220px;object-fit:cover;border-radius:18px;margin-top:28px" loading="lazy">',
         '</div><div class="update-grid">%s</div>' % '\n    '.join(cards),
         '<h2 style="margin-top:48px">How do we keep these China travel guides current?</h2>',
         '<h2 style="margin-top:28px">Which official sources do we check for visa-free rules?</h2>',
         '<p class="lead" style="margin-top:14px">We cross-check the National Immigration Administration (nia.gov.cn), Visa for China (visaforchina.cn) and Chinese embassy notices, and record the review date on every page. 官方来源与更新日期均公开标注，便于核验与引用。</p>',
-        '<p class="lead" style="margin-top:14px">Each week our editorial desk checks official National Immigration Administration and Visa for China notices, verifies hotel and payment practices with local partners, and updates dates and practical notes. 本栏目由 China Bridge Concierge 编辑部审核与撰写，资质与政策来源逐条核对。</p>',
+        '<p class="lead" style="margin-top:14px">Each week our editorial desk checks official National Immigration Administration and Visa for China notices, verifies hotel and payment practices with local partners, and updates dates and practical notes. 本栏目由 Hualv (华旅) Concierge 编辑部审核与撰写，资质与政策来源逐条核对。</p>',
         '</div></section></main>', footer(code, '../', LANGS['en']['ui']),
         scripts(code, '../'), '</body></html>'
     ])
@@ -540,7 +559,7 @@ def render_journal_index():
 def render_article(x):
     code = 'en'
     canonical = BASE + '/journal/' + x['slug'] + '.html'
-    title = x['title'] + ' | China Bridge Concierge'
+    title = x['title'] + ' | Hualv (华旅) Concierge'
     schema = [
         {'@type': 'Article', 'headline': x['title'], 'description': x['excerpt'],
          'datePublished': x['date'], 'dateModified': x['date'],
@@ -573,7 +592,7 @@ def render_article(x):
         '<h3>Need this arranged for your dates?</h3>',
         '<p>Tell one dedicated assistant your cities, dates and language. We return a tailored shortlist of foreign-passport-friendly hotels and licensed private guides — no prices listed online, no booking fee.</p>',
         '<div style="margin-top:20px"><button class="btn btn-primary" type="button" data-channel="whatsapp">Message us on WhatsApp <span class="arrow">→</span></button>',
-        '<a class="btn btn-ghost" href="../#contact" style="margin-inline-start:10px">Contact form</a></div></div>',
+        '<a class="btn btn-ghost" href="../index.html#contact" style="margin-inline-start:10px">Contact form</a></div></div>',
         '</div></section></main>', footer(code, '../', LANGS['en']['ui']),
         scripts(code, '../'), '</body></html>'
     ])
