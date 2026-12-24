@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chenjiyong-2026.github.io/china-bridge/sitemap.xml
+Sitemap: https://chenjiyong-2026.github.io/hualv-travel/sitemap.xml

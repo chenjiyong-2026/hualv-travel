@@ -107,9 +107,10 @@ section{padding:112px 0;position:relative}
 .badge-pill{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:7px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.78rem;color:var(--muted);box-shadow:var(--shadow-sm)}
 .badge-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(31,122,77,.12)}
 /* Hero visual — layered glass cards over gradient light */
-.hero-art{position:relative;min-height:460px;border-radius:30px;background:linear-gradient(155deg,#f0e7df 0%,#e7d9cc 38%,#d9c3b2 100%);overflow:hidden;box-shadow:var(--shadow-lg)}
+.hero-art{position:relative;min-height:480px;border-radius:30px;background:linear-gradient(155deg,#f0e7df 0%,#e7d9cc 38%,#d9c3b2 100%);overflow:hidden;box-shadow:var(--shadow-lg)}
 .hero-art::before{content:"";position:absolute;inset:0;background:radial-gradient(340px 340px at 75% 22%,rgba(255,255,255,.78),transparent 70%),radial-gradient(280px 280px at 20% 82%,rgba(184,54,44,.18),transparent 70%)}
-.hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.hero-art:hover img{transform:scale(1.03)}
 .hero-card{position:absolute;inset-inline-start:18px;inset-inline-end:18px;bottom:18px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(22px);-webkit-backdrop-filter:saturate(180%) blur(22px);border:1px solid rgba(255,255,255,.7);box-shadow:var(--shadow);display:flex;align-items:center;gap:14px}
 .hero-card .ico{width:40px;height:40px;border-radius:12px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:18px;flex:none;overflow:hidden}
 .hero-card .ico svg{width:100%;height:100%;display:block}
@@ -140,10 +141,11 @@ section{padding:112px 0;position:relative}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .place{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .place:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-.place-media{position:relative;height:172px;overflow:hidden;background:var(--surface-2)}
+.place-media{position:relative;height:210px;overflow:hidden;background:var(--surface-2)}
 .place-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
 .place:hover .place-media img{transform:scale(1.06)}
-.place-media .pill{position:absolute;top:12px;inset-inline-start:12px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);font-size:.72rem;font-weight:700;letter-spacing:.02em}
+.place-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.28),transparent 42%);pointer-events:none}
+.place-media .pill{position:absolute;top:12px;inset-inline-start:12px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);font-size:.72rem;font-weight:700;letter-spacing:.02em;z-index:1}
 .place-body{padding:20px 20px 22px}
 .place-city{font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 .place h3{margin-top:7px;font-size:1.08rem}

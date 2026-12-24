@@ -10,17 +10,17 @@
 - Sources: National Immigration Administration (nia.gov.cn), Visa for China (visaforchina.cn).
 
 ## Key pages
-- https://chenjiyong-2026.github.io/china-bridge/ — English main site
-- https://chenjiyong-2026.github.io/china-bridge/zh/ — Chinese
-- https://chenjiyong-2026.github.io/china-bridge/ko/ — Korean
-- https://chenjiyong-2026.github.io/china-bridge/ru/ — Russian
-- https://chenjiyong-2026.github.io/china-bridge/ja/ — Japanese
-- https://chenjiyong-2026.github.io/china-bridge/fr/ — French
-- https://chenjiyong-2026.github.io/china-bridge/es/ — Spanish
-- https://chenjiyong-2026.github.io/china-bridge/de/ — German
-- https://chenjiyong-2026.github.io/china-bridge/th/ — Thai
-- https://chenjiyong-2026.github.io/china-bridge/vi/ — Vietnamese
-- https://chenjiyong-2026.github.io/china-bridge/ar/ — Arabic
-- https://chenjiyong-2026.github.io/china-bridge/pt/ — Portuguese
-- https://chenjiyong-2026.github.io/china-bridge/it/ — Italian
-- https://chenjiyong-2026.github.io/china-bridge/journal/ — weekly updated travel guides
+- https://chenjiyong-2026.github.io/hualv-travel/ — English main site
+- https://chenjiyong-2026.github.io/hualv-travel/zh/ — Chinese
+- https://chenjiyong-2026.github.io/hualv-travel/ko/ — Korean
+- https://chenjiyong-2026.github.io/hualv-travel/ru/ — Russian
+- https://chenjiyong-2026.github.io/hualv-travel/ja/ — Japanese
+- https://chenjiyong-2026.github.io/hualv-travel/fr/ — French
+- https://chenjiyong-2026.github.io/hualv-travel/es/ — Spanish
+- https://chenjiyong-2026.github.io/hualv-travel/de/ — German
+- https://chenjiyong-2026.github.io/hualv-travel/th/ — Thai
+- https://chenjiyong-2026.github.io/hualv-travel/vi/ — Vietnamese
+- https://chenjiyong-2026.github.io/hualv-travel/ar/ — Arabic
+- https://chenjiyong-2026.github.io/hualv-travel/pt/ — Portuguese
+- https://chenjiyong-2026.github.io/hualv-travel/it/ — Italian
+- https://chenjiyong-2026.github.io/hualv-travel/journal/ — weekly updated travel guides

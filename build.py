@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """Build the 13-language Hualv (华旅) Concierge static site (SEO + GEO)."""
+import base64
 import html
+import io
 import json
 import re
 import urllib.parse
 from pathlib import Path
+
+from PIL import Image
 
 ROOT = Path(__file__).parent
 CFG = json.loads((ROOT / 'data/config.json').read_text(encoding='utf-8'))
@@ -27,6 +31,40 @@ def _icon_ids(svg, suffix):
 ICON_SVG_HERO = _icon_ids(ICON_SVG, 'a')
 ICON_SVG_FOOT = _icon_ids(ICON_SVG, 'b')
 FAVICON_URI = 'data:image/svg+xml,' + urllib.parse.quote(ICON_SVG)
+
+
+def _b64_image(path, max_w, quality):
+    """Compress a photo and return an inline JPEG data URI."""
+    im = Image.open(path).convert('RGB')
+    if im.width > max_w:
+        im = im.resize((max_w, max(1, int(im.height * max_w / im.width))), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, 'JPEG', quality=quality, optimize=True, progressive=True)
+    return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+
+
+def _load_photos():
+    """sight id -> inline data URI. Real photos first, bundled SVG art as fallback."""
+    photos = {}
+    for p in sorted((ROOT / 'assets/photo').glob('*.jpg')):
+        hero = p.stem == 'hero'
+        photos[p.stem] = _b64_image(p, 1400 if hero else 760, 74 if hero else 72)
+    for p in sorted((ROOT / 'assets/art').glob('*.svg')):
+        if p.stem not in photos:
+            photos[p.stem] = 'data:image/svg+xml,' + urllib.parse.quote(
+                p.read_text(encoding='utf-8'))
+    return photos
+
+
+PHOTOS = _load_photos()
+
+
+def photo_uri(sight_id):
+    return PHOTOS.get(sight_id) or PHOTOS.get('hero', '')
+
+
+def inline_photos(html_str):
+    return re.sub(r'__PHOTO_([a-z0-9-]+)__', lambda m: photo_uri(m.group(1)), html_str)
 
 
 def e(s):
@@ -301,7 +339,7 @@ def render_home(code):
       <div class="trust-row">%s</div>
     </div>
     <div class="hero-art reveal">
-      <img src="%sassets/art/hero.svg" alt="Stylized China skyline at golden hour with layered mountains and a red sun">
+      <img src="__PHOTO_hero__" alt="Real photo of China scenery at golden hour, curated for a premium travel experience">
       <div class="hero-float"><span class="pulse"></span>%s</div>
       <div class="hero-card">
         <span class="ico">__ICON_SVG__</span>
@@ -309,10 +347,10 @@ def render_home(code):
       </div>
     </div>
   </div>
-</section>''' % (e(h['eyebrow']), e(h['h1']), e(h['lead']), e(h['badge']),
+      </section>''' % (e(h['eyebrow']), e(h['h1']), e(h['lead']), e(h['badge']),
                  e(LANG_BY[code]['primary']), e(h['cta_primary']), e(h['cta_secondary']),
                  ''.join('<span><span class="tick">✓</span>%s</span>' % e(t) for t in h['trust']),
-                 e(prefix), e(ui['contact']['response']),
+                 e(ui['contact']['response']),
                  e(CFG['brand']), e(ui['nav']['chat'])))
 
     # SERVICES
@@ -339,7 +377,7 @@ def render_home(code):
     acards = []
     for x in CONTENT['attractions']:
         acards.append('''<article class="place reveal">
-      <div class="place-media"><img src="%sassets/art/%s.svg" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
+      <div class="place-media"><img src="__PHOTO_PLACE__" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
       <div class="place-body">
         <div class="place-city">%s</div>
         <h3>%s</h3>
@@ -347,7 +385,7 @@ def render_home(code):
         <div class="meta-line"><span><b>%s</b> %s</span><span>%s</span></div>
         <a class="link-arrow" href="#contact">%s <span class="arrow">→</span></a>
       </div>
-    </article>''' % (e(prefix), e(x['id']), e(x['name']), e(x['city']), e(x['tag']),
+    </article>''' % (e(x['name']), e(x['city']), e(x['tag']),
                      e(x['city']), e(x['name']), e(x['desc']),
                      e(a['duration']), e(x['duration']), e(a['tip']), e(a['cta'])))
     parts.append('''<section id="attractions" class="tint">
@@ -362,7 +400,7 @@ def render_home(code):
     vcards = []
     for x in CONTENT['viral_spots']:
         vcards.append('''<article class="place reveal">
-      <div class="place-media"><img src="%sassets/art/%s.svg" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
+      <div class="place-media"><img src="__PHOTO_PLACE__" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
       <div class="place-body">
         <div class="place-city">%s</div>
         <h3>%s</h3>
@@ -370,7 +408,7 @@ def render_home(code):
         <div class="meta-line"><span><b>%s</b> %s</span><span><b>%s</b> %s</span></div>
         <a class="link-arrow" href="#contact">%s <span class="arrow">→</span></a>
       </div>
-    </article>''' % (e(prefix), e(x['id']), e(x['name']), e(x['city']), e(x['tag']),
+    </article>''' % (e(x['name']), e(x['city']), e(x['tag']),
                      e(x['city']), e(x['name']), e(v['why']), e(x['why']),
                      e(v['best']), e(x['best']), e(v['tip']), e(x['tip']), e(v['cta'])))
     parts.append('''<section id="viral">
@@ -505,7 +543,7 @@ def render_home(code):
     parts.append(footer(code, prefix, ui))
     parts.append(scripts(code, prefix))
     parts.append('</body>\n</html>')
-    return '\n'.join(parts).replace('__ICON_SVG__', ICON_SVG_HERO)
+    return inline_photos('\n'.join(parts).replace('__ICON_SVG__', ICON_SVG_HERO))
 
 
 def render_journal_index():
@@ -537,7 +575,7 @@ def render_journal_index():
                         for x in CONTENT['updates']]}
     ]
     s = '\n  '.join('<script type="application/ld+json">%s</script>' % safe_json(b) for b in schema_blocks)
-    return '\n'.join([
+    return inline_photos('\n'.join([
         head(code, tdk['title'], tdk['description'], tdk['keywords'], canonical, '../', '  ' + s),
         '<body><a class="skip" href="#main">Skip to content</a>',
         nav_bar(code, '../', LANGS['en']['ui']),
@@ -545,7 +583,7 @@ def render_journal_index():
         '<div class="sec-head reveal"><div class="eyebrow">FRESH CONTENT · UPDATED WEEKLY</div>',
         '<h1>China Travel Updates &amp; Practical Notes</h1>',
         '<p class="lead">Hualv (华旅) Concierge is a 1-on-1 travel concierge that publishes new practical guides every week on visa-free entry, foreign-passport-friendly hotels, licensed private guides and trending destinations. Last updated %s. Every article is reviewed by our editorial desk and linked to official sources where relevant.</p>' % e(NOW),
-        '<img src="../assets/art/hero.svg" alt="Illustrated China skyline representing destinations covered in our weekly travel updates" style="width:100%;max-height:220px;object-fit:cover;border-radius:18px;margin-top:28px" loading="lazy">',
+        '<img src="__PHOTO_hero__" alt="Real photo of China scenery, representing destinations covered in our weekly travel updates" style="width:100%;max-height:220px;object-fit:cover;border-radius:18px;margin-top:28px" loading="lazy">',
         '</div><div class="update-grid">%s</div>' % '\n    '.join(cards),
         '<h2 style="margin-top:48px">How do we keep these China travel guides current?</h2>',
         '<h2 style="margin-top:28px">Which official sources do we check for visa-free rules?</h2>',
@@ -553,7 +591,7 @@ def render_journal_index():
         '<p class="lead" style="margin-top:14px">Each week our editorial desk checks official National Immigration Administration and Visa for China notices, verifies hotel and payment practices with local partners, and updates dates and practical notes. 本栏目由 Hualv (华旅) Concierge 编辑部审核与撰写，资质与政策来源逐条核对。</p>',
         '</div></section></main>', footer(code, '../', LANGS['en']['ui']),
         scripts(code, '../'), '</body></html>'
-    ])
+    ]))
 
 
 def render_article(x):
@@ -577,7 +615,7 @@ def render_article(x):
     ]
     s = '\n  '.join('<script type="application/ld+json">%s</script>' % safe_json(i) for i in schema)
     body = ''.join('<p>%s</p>' % e(p) for p in x['body'])
-    return '\n'.join([
+    return inline_photos('\n'.join([
         head(code, title, x['excerpt'], x['category'] + ', China travel, private China guide',
              canonical, '../', '  ' + s),
         '<body><a class="skip" href="#main">Skip to content</a>',
@@ -595,7 +633,7 @@ def render_article(x):
         '<a class="btn btn-ghost" href="../index.html#contact" style="margin-inline-start:10px">Contact form</a></div></div>',
         '</div></section></main>', footer(code, '../', LANGS['en']['ui']),
         scripts(code, '../'), '</body></html>'
-    ])
+    ]))
 
 
 def write_support():
