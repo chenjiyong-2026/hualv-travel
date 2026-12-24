@@ -193,3 +193,74 @@
     t._timer = setTimeout(function () { t.style.opacity = '0'; t.style.transition = 'opacity .4s'; }, 3800);
   }
 })();
+
+/* ---- Highlights carousel (photos reused from inlined card images) ---- */
+(function () {
+  var root = document.getElementById('heroCarousel');
+  if (!root) return;
+  var ids = (root.getAttribute('data-ids') || '').split(',').filter(Boolean);
+  var slides = [];
+  ids.forEach(function (id) {
+    var art = document.querySelector('article[data-sight="' + id + '"]');
+    if (!art) return;
+    var img = art.querySelector('img');
+    if (!img || !img.getAttribute('src')) return;
+    var h3 = art.querySelector('h3'), city = art.querySelector('.place-city');
+    slides.push({ src: img.getAttribute('src'), cap: h3 ? h3.textContent : '',
+                  city: city ? city.textContent : '', alt: img.alt });
+  });
+  if (!slides.length) {
+    var sec = root.closest('section');
+    if (sec) sec.style.display = 'none';
+    return;
+  }
+  var track = root.querySelector('.car-track');
+  slides.forEach(function (s, i) {
+    var d = document.createElement('div');
+    d.className = 'car-slide' + (i === 0 ? ' active' : '');
+    var im = new Image();
+    im.src = s.src; im.alt = s.alt;
+    if (i > 0) im.loading = 'lazy';
+    d.appendChild(im);
+    var cap = document.createElement('div');
+    cap.className = 'car-cap';
+    var c1 = document.createElement('span'); c1.className = 'car-city'; c1.textContent = s.city;
+    var c2 = document.createElement('strong'); c2.textContent = s.cap;
+    cap.appendChild(c1); cap.appendChild(c2);
+    d.appendChild(cap);
+    track.appendChild(d);
+  });
+  var dots = root.querySelector('.car-dots');
+  slides.forEach(function (_, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Slide ' + (i + 1));
+    b.addEventListener('click', function () { go(i); reset(); });
+    dots.appendChild(b);
+  });
+  var cur = 0, timer = null;
+  function go(n) {
+    cur = (n + slides.length) % slides.length;
+    var sl = track.querySelectorAll('.car-slide');
+    for (var i = 0; i < sl.length; i++) sl[i].classList.toggle('active', i === cur);
+    var db = dots.querySelectorAll('button');
+    for (var j = 0; j < db.length; j++) db[j].classList.toggle('on', j === cur);
+  }
+  function reset() {
+    if (timer) clearInterval(timer);
+    timer = setInterval(function () { go(cur + 1); }, 4600);
+  }
+  root.querySelector('.prev').addEventListener('click', function () { go(cur - 1); reset(); });
+  root.querySelector('.next').addEventListener('click', function () { go(cur + 1); reset(); });
+  root.addEventListener('mouseenter', function () { if (timer) clearInterval(timer); });
+  root.addEventListener('mouseleave', reset);
+  var x0 = null;
+  root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) { go(cur + (dx < 0 ? 1 : -1)); reset(); }
+    x0 = null;
+  }, { passive: true });
+  go(0); reset();
+})();

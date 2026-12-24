@@ -307,6 +307,25 @@ footer{padding:64px 0 36px;background:#161617;color:#d2d2d7}
   .brand span.txt{display:none}
 }
 [dir="rtl"] .nav-links a:hover,[dir="rtl"] .lang-opt:hover{background:rgba(0,0,0,.04)}
+
+/* ---- Highlights carousel ---- */
+.carousel-sec{padding-top:8px}
+.carousel{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow-lg);background:var(--surface-2);aspect-ratio:16/8;max-height:560px}
+.car-slide{position:absolute;inset:0;opacity:0;transition:opacity .9s var(--ease);pointer-events:none}
+.car-slide.active{opacity:1;pointer-events:auto}
+.car-slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.car-slide.active img{animation:carZoom 6.5s var(--ease) forwards}
+@keyframes carZoom{from{transform:scale(1.02)}to{transform:scale(1.09)}}
+.car-cap{position:absolute;left:0;right:0;bottom:0;padding:56px 28px 20px;background:linear-gradient(to top,rgba(8,12,20,.62),transparent);color:#fff;display:flex;align-items:baseline;gap:12px;z-index:1}
+.car-cap .car-city{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;opacity:.85;white-space:nowrap}
+.car-cap strong{font-size:1.25rem;font-weight:700;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.car-dots{position:absolute;bottom:16px;inset-inline-end:20px;display:flex;gap:7px;z-index:2}
+.car-dots button{width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.45);cursor:pointer;transition:all .3s;padding:0}
+.car-dots button.on{background:#fff;width:22px}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);cursor:pointer;font-size:1.4rem;line-height:1;color:#1a1a1a;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:transform .3s}
+.car-btn:hover{transform:translateY(-50%) scale(1.08)}
+.car-btn.prev{inset-inline-start:14px}.car-btn.next{inset-inline-end:14px}
+@media(max-width:760px){.carousel{aspect-ratio:4/3}.car-cap{padding:44px 18px 16px}.car-cap strong{font-size:1.02rem}.car-btn{display:none}}
 </style>
 
 </head>
@@ -625,6 +644,77 @@ footer{padding:64px 0 36px;background:#161617;color:#d2d2d7}
     clearTimeout(t._timer);
     t._timer = setTimeout(function () { t.style.opacity = '0'; t.style.transition = 'opacity .4s'; }, 3800);
   }
+})();
+
+/* ---- Highlights carousel (photos reused from inlined card images) ---- */
+(function () {
+  var root = document.getElementById('heroCarousel');
+  if (!root) return;
+  var ids = (root.getAttribute('data-ids') || '').split(',').filter(Boolean);
+  var slides = [];
+  ids.forEach(function (id) {
+    var art = document.querySelector('article[data-sight="' + id + '"]');
+    if (!art) return;
+    var img = art.querySelector('img');
+    if (!img || !img.getAttribute('src')) return;
+    var h3 = art.querySelector('h3'), city = art.querySelector('.place-city');
+    slides.push({ src: img.getAttribute('src'), cap: h3 ? h3.textContent : '',
+                  city: city ? city.textContent : '', alt: img.alt });
+  });
+  if (!slides.length) {
+    var sec = root.closest('section');
+    if (sec) sec.style.display = 'none';
+    return;
+  }
+  var track = root.querySelector('.car-track');
+  slides.forEach(function (s, i) {
+    var d = document.createElement('div');
+    d.className = 'car-slide' + (i === 0 ? ' active' : '');
+    var im = new Image();
+    im.src = s.src; im.alt = s.alt;
+    if (i > 0) im.loading = 'lazy';
+    d.appendChild(im);
+    var cap = document.createElement('div');
+    cap.className = 'car-cap';
+    var c1 = document.createElement('span'); c1.className = 'car-city'; c1.textContent = s.city;
+    var c2 = document.createElement('strong'); c2.textContent = s.cap;
+    cap.appendChild(c1); cap.appendChild(c2);
+    d.appendChild(cap);
+    track.appendChild(d);
+  });
+  var dots = root.querySelector('.car-dots');
+  slides.forEach(function (_, i) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Slide ' + (i + 1));
+    b.addEventListener('click', function () { go(i); reset(); });
+    dots.appendChild(b);
+  });
+  var cur = 0, timer = null;
+  function go(n) {
+    cur = (n + slides.length) % slides.length;
+    var sl = track.querySelectorAll('.car-slide');
+    for (var i = 0; i < sl.length; i++) sl[i].classList.toggle('active', i === cur);
+    var db = dots.querySelectorAll('button');
+    for (var j = 0; j < db.length; j++) db[j].classList.toggle('on', j === cur);
+  }
+  function reset() {
+    if (timer) clearInterval(timer);
+    timer = setInterval(function () { go(cur + 1); }, 4600);
+  }
+  root.querySelector('.prev').addEventListener('click', function () { go(cur - 1); reset(); });
+  root.querySelector('.next').addEventListener('click', function () { go(cur + 1); reset(); });
+  root.addEventListener('mouseenter', function () { if (timer) clearInterval(timer); });
+  root.addEventListener('mouseleave', reset);
+  var x0 = null;
+  root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) { go(cur + (dx < 0 ? 1 : -1)); reset(); }
+    x0 = null;
+  }, { passive: true });
+  go(0); reset();
 })();
 </script>
 </body></html>

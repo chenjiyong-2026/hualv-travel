@@ -13,6 +13,7 @@ from PIL import Image
 ROOT = Path(__file__).parent
 CFG = json.loads((ROOT / 'data/config.json').read_text(encoding='utf-8'))
 CONTENT = json.loads((ROOT / 'data/content.json').read_text(encoding='utf-8'))
+SIGHTS_I18N = json.loads((ROOT / 'data/sights_i18n.json').read_text(encoding='utf-8'))
 LANGS = {p.stem: json.loads(p.read_text(encoding='utf-8'))
          for p in sorted((ROOT / 'data/langs').glob('*.json'))}
 CODES = [x['code'] for x in CFG['languages']]
@@ -160,6 +161,7 @@ def schema_for(code, prefix):
     }
     items = []
     for a in CONTENT['attractions'][:6]:
+        a = sight_i18n(a, code)
         items.append({'@type': 'ListItem', 'position': len(items) + 1,
                       'name': '%s, %s' % (a['name'], a['city']),
                       'description': a['desc']})
@@ -311,6 +313,19 @@ def scripts(code, prefix):
     return out.replace('/*__INLINE_JS__*/', JS_INLINE)
 
 
+def sight_i18n(x, code):
+    """Override sight fields with per-language translations when available."""
+    o = (SIGHTS_I18N.get(code) or {}).get('sights', {}).get(x['id'])
+    if not o:
+        return x
+    y = dict(x)
+    for k, src in (('name', 'n'), ('city', 'c'), ('tag', 't'), ('desc', 'd'),
+                   ('duration', 'dur'), ('tip', 'tip'), ('why', 'why'), ('best', 'best')):
+        if o.get(src):
+            y[k] = o[src]
+    return y
+
+
 def render_home(code):
     L = LANGS[code]
     ui, tdk = L['ui'], L['tdk']
@@ -324,7 +339,8 @@ def render_home(code):
     parts.append('<main id="main">')
 
     # HERO
-    h = ui['hero']
+    h = dict(ui['hero'])
+    h.update({k: v for k, v in (SIGHTS_I18N.get(code) or {}).get('hero', {}).items() if v})
     parts.append('''<section class="hero">
   <div class="wrap hero-grid">
     <div class="reveal">
@@ -353,6 +369,21 @@ def render_home(code):
                  e(ui['contact']['response']),
                  e(CFG['brand']), e(ui['nav']['chat'])))
 
+    # HIGHLIGHTS CAROUSEL (photos reused from already-inlined card images)
+    ca = (SIGHTS_I18N.get(code) or {}).get('carousel') or {
+        'eyebrow': 'Highlights', 'h2': 'A taste of the journey', 'sub': ''}
+    parts.append('''<section id="highlights" class="carousel-sec">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">%s</div><h2>%s</h2><p class="lead">%s</p></div>
+    <div class="carousel reveal" id="heroCarousel" data-ids="great-wall,forbidden-city,zhangjiajie,the-bund,hongyadong,panda-base">
+      <div class="car-track"></div>
+      <button class="car-btn prev" type="button" aria-label="Previous slide">&lsaquo;</button>
+      <button class="car-btn next" type="button" aria-label="Next slide">&rsaquo;</button>
+      <div class="car-dots"></div>
+    </div>
+  </div>
+</section>''' % (e(ca['eyebrow']), e(ca['h2']), e(ca.get('sub', ''))))
+
     # SERVICES
     s = ui['services']
     cards = []
@@ -376,7 +407,8 @@ def render_home(code):
     a = ui['attractions']
     acards = []
     for x in CONTENT['attractions']:
-        card = '''<article class="place reveal">
+        x = sight_i18n(x, code)
+        card = '''<article class="place reveal" data-sight="__SID__">
       <div class="place-media"><img src="__PHOTO_PLACE__" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
       <div class="place-body">
         <div class="place-city">%s</div>
@@ -388,7 +420,7 @@ def render_home(code):
     </article>''' % (e(x['name']), e(x['city']), e(x['tag']),
                      e(x['city']), e(x['name']), e(x['desc']),
                      e(a['duration']), e(x['duration']), e(a['tip']), e(a['cta']))
-        acards.append(card.replace('__PHOTO_PLACE__', '__PHOTO_' + x['id'] + '__'))
+        acards.append(card.replace('__PHOTO_PLACE__', '__PHOTO_' + x['id'] + '__').replace('__SID__', x['id']))
     parts.append('''<section id="attractions" class="tint">
   <div class="wrap">
     <div class="sec-head reveal"><div class="eyebrow">%s</div><h2>%s</h2><p class="lead">%s</p></div>
@@ -400,7 +432,8 @@ def render_home(code):
     v = ui['viral']
     vcards = []
     for x in CONTENT['viral_spots']:
-        vcard = '''<article class="place reveal">
+        x = sight_i18n(x, code)
+        vcard = '''<article class="place reveal" data-sight="__SID__">
       <div class="place-media"><img src="__PHOTO_PLACE__" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
       <div class="place-body">
         <div class="place-city">%s</div>
@@ -412,7 +445,7 @@ def render_home(code):
     </article>''' % (e(x['name']), e(x['city']), e(x['tag']),
                      e(x['city']), e(x['name']), e(v['why']), e(x['why']),
                      e(v['best']), e(x['best']), e(v['tip']), e(x['tip']), e(v['cta']))
-        vcards.append(vcard.replace('__PHOTO_PLACE__', '__PHOTO_' + x['id'] + '__'))
+        vcards.append(vcard.replace('__PHOTO_PLACE__', '__PHOTO_' + x['id'] + '__').replace('__SID__', x['id']))
     parts.append('''<section id="viral">
   <div class="wrap">
     <div class="sec-head reveal"><div class="eyebrow">%s</div><h2>%s</h2><p class="lead">%s</p></div>

@@ -1,0 +1,285 @@
+{
+  "en": {
+    "hero": {
+      "h1": "The China of legends — now yours to walk",
+      "lead": "First light over the Forbidden City, sunset at the far end of the Great Wall, ten thousand lights across Chongqing — bring only your sense of wonder; we handle everything else: licensed private guides, hotels that register foreign passports, and a real human concierge from takeoff to touchdown."
+    },
+    "carousel": { "eyebrow": "Highlights", "h2": "A taste of the journey", "sub": "The China moments travelers love most" }
+  },
+  "zh": {
+    "hero": {
+      "h1": "把传奇里的中国，变成你亲眼所见",
+      "lead": "故宫的第一缕晨光、长城尽头的落日、山城层叠的灯火——你只管惊叹，其余交给我们：持证私人导游、可登记外国护照的酒店、真人管家从起飞陪到落地。"
+    },
+    "carousel": { "eyebrow": "精华速览", "h2": "一眼心动：旅人最爱的中国画面", "sub": "每一帧，都值得写进行程" },
+    "sights": {
+      "forbidden-city": { "n": "故宫博物院", "c": "北京", "t": "文化遗产", "d": "明清两代皇宫，9000 余间殿宇铺满 72 万平方米。有持证导游同行，红墙金瓦不再只是人群，而是一部打开的史书。", "dur": "2–3 小时", "tip": "实名预约提前 7 天开放；周一闭馆（法定节假日除外）。" },
+      "great-wall": { "n": "慕田峪长城", "c": "北京", "t": "文化遗产", "d": "两千年的防御工程。慕田峪敌楼保存完好、山景壮阔，登城动线从容，最适合首次到访的旅行者。", "dur": "3–4 小时", "tip": "慕田峪比八达岭人少；有缆车与滑道可选。" },
+      "terracotta-army": { "n": "兵马俑", "c": "西安", "t": "历史古迹", "d": "两千多年前埋入地下的 8000 余尊真人大小的陶俑，每一张面孔都不相同。中国被拍摄最多的古迹之一。", "dur": "约 2 小时", "tip": "一号坑规模最大；请导游为你解读军阵与铜车马。" },
+      "the-bund": { "n": "外滩与浦东天际线", "c": "上海", "t": "都市风光", "d": "万国建筑博览群隔江相望陆家嘴摩天楼群——黄浦江两岸，就是现代中国的经典画面。", "dur": "1.5 小时", "tip": "日落后的蓝调时刻最美；滨江步道平坦，适合推婴儿车。" },
+      "west-lake": { "n": "杭州西湖", "c": "杭州", "t": "自然风光", "d": "千年来滋养中国诗歌的湖山：苏堤白堤、雷峰塔与龙井茶山，已列入世界遗产名录。", "dur": "2–4 小时", "tip": "清晨或日落时分避开旅行团；多处码头可乘船游湖。" },
+      "zhangjiajie": { "n": "张家界国家森林公园", "c": "张家界", "t": "自然风光", "d": "300 余米高的石英砂岩峰林拔地而起——《阿凡达》悬浮山的真实取景地。", "dur": "1–2 天", "tip": "天子山索道与玻璃栈道需分时预约。" },
+      "panda-base": { "n": "成都大熊猫繁育研究基地", "c": "成都", "t": "自然生态", "d": "竹林环抱的保护繁育基地，100 余只大熊猫与小熊猫在此安居。", "dur": "2–3 小时", "tip": "开园（07:30）即到，熊猫最活跃、正在进食。" },
+      "yu-garden": { "n": "豫园与老城厢", "c": "上海", "t": "文化遗产", "d": "四百年明代古典园林，假山、亭台与锦鲤池藏在上海老城厢的街巷深处。", "dur": "1.5 小时", "tip": "明代古典园林；顺游周边街巷，品茶吃点心。" },
+      "hongyadong": { "n": "洪崖洞与李子坝轻轨", "c": "重庆", "t": "夜景", "why": "依崖而建的吊脚楼群夜里点亮，轻轨穿楼而过——8D 山城的标志画面。", "best": "19:00–22:00 看夜景", "tip": "在江对岸大桥拍洪崖洞全景；李子坝站有专门观景平台。" },
+      "zhangye-danxia": { "n": "张掖七彩丹霞", "c": "张掖", "t": "摄影胜地", "why": "红、赭、紫交叠的砂岩山脊，像打翻的调色盘。", "best": "日落时分，5–10 月", "tip": "乘区间车串联 1–4 号观景台；4 号台看日落最佳。" },
+      "datang-everbright": { "n": "大唐不夜城", "c": "西安", "t": "夜景", "why": "盛唐主题步行街：花灯、街头演艺与夜间演出彻夜不息。", "best": "19:00 之后", "tip": "免费入园；工作日前往人流更从容。" },
+      "tianmen-glass": { "n": "天门山玻璃栈道", "c": "张家界", "t": "挑战体验", "why": "99 道弯的盘山公路、世界最长客运索道与悬崖玻璃步道。", "best": "上午天气通透时", "tip": "索道票分时销售；云雾可能遮景，请管家提前确认天气。" },
+      "dali-erhai": { "n": "大理古城与洱海", "c": "大理", "t": "慢旅行", "why": "环湖骑行、白族建筑与苍山洱海的慢时光。", "best": "3–6 月、9–11 月", "tip": "生态廊道骑电动车最轻松；避开法定长假。" },
+      "harbin-ice": { "n": "哈尔滨冰雪大世界", "c": "哈尔滨", "t": "季节限定", "why": "冰雪筑成的灯光城堡、雪雕与封冻江面上的玩雪项目。", "best": "12 月下旬–2 月", "tip": "洋葱式穿搭保暖；预订夜场看亮灯冰雕。" }
+    }
+  },
+  "ja": {
+    "hero": {
+      "h1": "伝説の中の中国を、あなたの目の前に",
+      "lead": "故宮に差し込む朝の光、長城の果ての夕焼け、山城に灯る無数の明かり——感動に集中してください。あとはすべてお任せ：国家資格のプライベートガイド、外国人宿泊対応ホテル、専属コンシェルジュが旅の最初から最後まで伴走します。"
+    },
+    "carousel": { "eyebrow": "ハイライト", "h2": "旅の予感、ひと目で", "sub": "旅する人たちが最も愛する中国の風景" },
+    "sights": {
+      "forbidden-city": { "n": "故宮博物院", "c": "北京", "t": "文化遺産", "d": "明・清両王朝の皇宮。9000 室超の殿宇が 72 万㎡に広がります。資格を持つガイドと歩けば、賑わいの中に歴史の物語が読み解けます。", "dur": "2〜3時間", "tip": "実名予約は 7 日前から。月曜休館（祝日を除く）。" },
+      "great-wall": { "n": "万里の長城（慕田峪）", "c": "北京", "t": "文化遺産", "d": "約 2000 年前の防衛体系。慕田峪は復元された敵楼と山並みの眺望が見事で、初めての方でも快適に登れます。", "dur": "3〜4時間", "tip": "八達嶺より混雑が少なく、ケーブルカーとスライダーあり。" },
+      "terracotta-army": { "n": "兵馬俑", "c": "西安", "t": "歴史", "d": "約 2200 年前に地下に埋められた等身大の陶俑 8000 体超。一つとして同じ顔はありません。中国で最も撮影される遺跡の一つ。", "dur": "約2時間", "tip": "第 1 坑が最大。軍陣と青銅馬車の解説はガイド必須。" },
+      "the-bund": { "n": "外灘と浦東スカイライン", "c": "上海", "t": "都市風景", "d": "洋館の並ぶ外灘と、黄浦江向こうの浦東の摩天楼——現代中国を象徴するクラシックな構図。", "dur": "約1.5時間", "tip": "日暮れ後のブルーアワーが絶景。遊歩道は平坦でベビーカーOK。" },
+      "west-lake": { "n": "西湖", "c": "杭州", "t": "自然", "d": "千年を超える中国詩歌を育てた湖山の景勝地（世界遺産）。蘇堤・白堤、塔、茶畑が織りなす風景。", "dur": "2〜4時間", "tip": "早朝か夕方なら団体客を避けられます。複数の桟橋から遊覧船に乗れます。" },
+      "zhangjiajie": { "n": "張家界国家森林公園", "c": "張家界", "t": "自然", "d": "300m を超す石英砂岩の峰がそびえ立つ——映画『アバター』の浮遊山のモデル。", "dur": "1〜2日", "tip": "天子山ケーブルカーとガラス歩道は時間指定の予約制。" },
+      "panda-base": { "n": "成都ジャイアントパンダ繁殖研究基地", "c": "成都", "t": "動物", "d": "竹に囲まれた保護・繁殖施設。100 頭以上のジャイアントパンダとレッサーパンダが暮らします。", "dur": "2〜3時間", "tip": "開園（7:30）直行が狙い目。パンダの採食が最も活発な時間帯です。" },
+      "yu-garden": { "n": "豫園と老街", "c": "上海", "t": "文化遺産", "d": "築 400 年の明代古典庭園。築山、亭、鯉池が旧城厢の路地の奥に佇みます。", "dur": "約1.5時間", "tip": "明代の古典庭園。周辺の路地で茶と点心を楽しむのが定番。" },
+      "hongyadong": { "n": "洪崖洞と李子壩モノレール", "c": "重慶", "t": "夜景", "why": "崖に張り付く吊脚楼が夜に灯り、モノレールが住宅ビルを貫通——重慶を象徴する光景。", "best": "19:00〜22:00 の夜景", "tip": "対岸の橋から全景を撮影。李子壩駅には専用の展望台があります。" },
+      "zhangye-danxia": { "n": "張掖の虹の山（丹霞）", "c": "張掖", "t": "撮影スポット", "why": "赤・赭・紫の砂岩の層が、絵の具を広げたパレットのように連なります。", "best": "日没時（5〜10月）", "tip": "シャトルで 1〜4 号展望台を巡る。夕日は 4 号台が最適。" },
+      "datang-everbright": { "n": "大唐不夜城", "c": "西安", "t": "夜景", "why": "唐王朝をテーマにした歩行者大通り。灯籠、大道芸、夜のショーが広がります。", "best": "19:00 以降", "tip": "入場無料。平日なら人出もゆったり。" },
+      "tianmen-glass": { "n": "天門山ガラス歩道", "c": "張家界", "t": "スリル", "why": "99 曲がりの山道、世界最長の旅客ロープウェイ、崖に張り付くガラスの道。", "best": "午前（視界が良い時間）", "tip": "ロープウェイは時間指定制。霧で眺望が消えることがあるため、コンシェルジュに天候確認を。" },
+      "dali-erhai": { "n": "大理古城と洱海", "c": "大理", "t": "スロー旅", "why": "湖畔をゆくサイクリング、白族建築、蒼山と洱海ののどかな眺め。", "best": "3〜6月・9〜11月", "tip": "湖畔の生態回廊は電動バイクが快適。国の連休は避けて。" },
+      "harbin-ice": { "n": "ハルビン氷雪大世界", "c": "ハルビン", "t": "季節限定", "why": "光る氷の城、雪像、凍った川の上のアトラクション——冬だけの都。", "best": "12月下旬〜2月", "tip": "重ね着で防寒を。夜間枠を予約してライトアップを。" }
+    }
+  },
+  "ko": {
+    "hero": {
+      "h1": "전설 속의 중국, 이제 당신의 눈앞에",
+      "lead": "자금성에 비치는 아침 햇살, 만리장성 끝의 노을, 산 도시를 감싸는 수만의 불빛 — 감동에만 집중하세요. 나머지는 저희가: 공인 전용 가이드, 외국인 투숙 가능 호텔, 첫인사부터 귀국까지 함께하는 전담 컨시어지."
+    },
+    "carousel": { "eyebrow": "하이라이트", "h2": "여행이 시작되는 한 장면", "sub": "여행자들이 가장 사랑하는 중국의 풍경" },
+    "sights": {
+      "forbidden-city": { "n": "자금성", "c": "베이징", "t": "문화유산", "d": "명·청 두 왕조의 황궁. 9,000여 개의 전각이 72만㎡를 채웁니다. 공인 가이드와 함께하면 인파 속에서도 역사가 이야기로 읽힙니다.", "dur": "2–3시간", "tip": "실명 예약은 7일 전부터 오픈. 월요일 휴관(공휴일 제외)." },
+      "great-wall": { "n": "만리장성(무전유)", "c": "베이징", "t": "문화유산", "d": "2천 년 된 방어 시설. 무전유는 잘 보존된 적루와 산경을 자랑하며 초행 여행자도 오르기 수월합니다.", "dur": "3–4시간", "tip": "바달링보다 한산하고 케이블카와 슬라이드 이용 가능." },
+      "terracotta-army": { "n": "병마용", "c": "시안", "t": "역사", "d": "약 2,200년 전 땅속에 묻힌 실물 크기 토용 8,000여 점, 얼굴마다 다릅니다. 중국에서 가장 많이 사진 찍히는 유적 중 하나.", "dur": "약 2시간", "tip": "1호 갱이 가장 큼. 군진과 청동 전차 해설은 가이드 필수." },
+      "the-bund": { "n": "와이탄과 푸동 스카이라인", "c": "상하이", "t": "도시 풍경", "d": "구 서양 건축물과 강 건너 푸동의 마천루 — 황푸강 양안이 곧 현대 중국의 대표 사진입니다.", "dur": "약 1.5시간", "tip": "해 질 녘 블루아워가 최고. 강변 산책로는 평평해 유아차도 OK." },
+      "west-lake": { "n": "시후(서호)", "c": "항저우", "t": "자연", "d": "천 년 넘게 중국 시가에 영감을 준 호산(세계유산). 제방·탑·차밭이 어우러진 풍경입니다.", "dur": "2–4시간", "tip": "이른 아침이나 노을 때 단체 관광객을 피할 수 있음. 여러 선착장에서 유람선 이용." },
+      "zhangjiajie": { "n": "장자제 국가삼림공원", "c": "장자제", "t": "자연", "d": "300m 넘는 석영사암 기봉이 솟아오른 곳 — 영화 아바타의 떠 있는 산의 실제 배경.", "dur": "1–2일", "tip": "천자산 케이블카와 유리길은 시간 지정 예약제." },
+      "panda-base": { "n": "청두 판다 번식연구기지", "c": "청두", "t": "동물", "d": "대나무 숲에 둘러싸인 보호·번식 시설. 자이언트판다와 레서판다 100여 마리가 살아갑니다.", "dur": "2–3시간", "tip": "개원(07:30)에 맞춰 도착하면 판다가 가장 활발하게 먹이를 먹는 시간." },
+      "yu-garden": { "n": "예원(豫園)과 올드타운", "c": "상하이", "t": "문화유산", "d": "400년 된 명나라 고전 정원. 가산·정자·잉어 연못이 상하이 구세가의 골목 안쪽에 숨어 있습니다.", "dur": "약 1.5시간", "tip": "명대 고전 정원. 주변 골목에서 차와 딤섬을 즐기기 좋음." },
+      "hongyadong": { "n": "훙야둥과 리쯔바 모노레일", "c": "충칭", "t": "야경", "why": "절벽에 붙은 가옥들이 밤에 켜지고, 모노레일이 주택 빌딩을 관통 — 충칭의 상징적 장면.", "best": "19:00–22:00 야경", "tip": "강 맞은편 다리에서 전경 촬영. 리쯔바 역에 전용 전망대 있음." },
+      "zhangye-danxia": { "n": "장예 무지개 산(단하)", "c": "장예", "t": "포토 스팟", "why": "붉고 옅은 보랏빛 사암 능선이 물감 팔레트처럼 겹쳐집니다.", "best": "일몰 시간대(5–10월)", "tip": "셔틀로 1–4번 전망대 이동. 일몰은 4번이 최적." },
+      "datang-everbright": { "n": "대당불야성", "c": "시안", "t": "야경", "why": "당나라 테마의 보행 대로. 등불과 길거리 공연, 야간 쇼가 이어집니다.", "best": "19:00 이후", "tip": "입장 무료. 평일이 더 여유로움." },
+      "tianmen-glass": { "n": "톈먼산 유리 보도", "c": "장자제", "t": "스릴", "why": "99개 굽이 산길, 세계 최장 승객 케이블카, 절벽 유리 산책로.", "best": "오전(시야가 맑을 때)", "tip": "케이블카는 시간 지정 판매. 안개가 시야를 가릴 수 있으니 컨시어지에게 날씨 확인 요청." },
+      "dali-erhai": { "n": "다리 고성과 얼하이호", "c": "다리", "t": "슬로우 트래블", "why": "호숫가 라이딩, 바이족 건축, 창산과 얼하이의 느린 풍경.", "best": "3–6월, 9–11월", "tip": "호변 에코 회랑은 전동 바이크가 편함. 국경 연휴는 피하세요." },
+      "harbin-ice": { "n": "하얼빈 빙설대세계", "c": "하얼빈", "t": "시즌 한정", "why": "불빛으로 빛나는 얼음 성, 눈 조각, 언 강 위의 겨울 놀이.", "best": "12월 하순–2월", "tip": "겹쳐 입는 방한 필수. 야간 회 예약으로 라이트업 감상." }
+    }
+  },
+  "fr": {
+    "hero": {
+      "h1": "La Chine des légendes, devant vos yeux",
+      "lead": "La première lumière sur la Cité Interdite, le couchant au bout de la Grande Muraille, les myriades de lumières de Chongqing — ne vous occupez que de l'émerveillement, nous gérons tout le reste : guides particuliers agréés, hôtels accueillant les passeports étrangers, et un concierge humain dédié du départ au retour."
+    },
+    "carousel": { "eyebrow": "Instants forts", "h2": "Un avant-goût du voyage", "sub": "Les paysages de Chine les plus aimés des voyageurs" },
+    "sights": {
+      "forbidden-city": { "n": "La Cité Interdite", "c": "Pékin", "t": "Patrimoine", "d": "Le palais impérial des Ming et des Qing : plus de 9 000 salles sur 720 000 m². Avec un guide agréé, les halls deviennent un récit plutôt qu'une foule.", "dur": "2–3 h", "tip": "Réservation nominative 7 jours à l'avance ; fermé le lundi (hors jours fériés)." },
+      "great-wall": { "n": "La Grande Muraille (Mutianyu)", "c": "Pékin", "t": "Patrimoine", "d": "Un système défensif vieux de 2 000 ans. Mutianyu offre des tours restaurées et des vues montagneuses, avec un accès plus facile pour une première visite.", "dur": "3–4 h", "tip": "Moins bondée que Badaling ; téléphérique et luge disponibles." },
+      "terracotta-army": { "n": "L'Armée en terre cuite", "c": "Xi'an", "t": "Histoire", "d": "Plus de 8 000 soldats d'argile grandeur nature ensevelis en 210 av. J.-C., chacun au visage distinct. L'un des sites les plus photographiés de Chine.", "dur": "2 h", "tip": "La fosse 1 est la plus grande ; un guide vous explique les rangs et les chars de bronze." },
+      "the-bund": { "n": "Le Bund et Pudong", "c": "Shanghai", "t": "Paysage urbain", "d": "L'architecture coloniale face aux gratte-ciel futuristes de Pudong — l'image classique de la Chine moderne.", "dur": "1,5 h", "tip": "Idéal à l'heure bleue ; la promenade est plate et accessible aux poussettes." },
+      "west-lake": { "n": "Le lac de l'Ouest", "c": "Hangzhou", "t": "Nature", "d": "Un paysage classé UNESCO — digues, pagodes et collines de thé — qui inspire la poésie chinoise depuis plus de 1 000 ans.", "dur": "2–4 h", "tip": "Tôt le matin ou au coucher du soleil pour éviter les groupes ; bateaux à plusieurs embarcadères." },
+      "zhangjiajie": { "n": "Zhangjiajie, parc forestier national", "c": "Zhangjiajie", "t": "Nature", "d": "Des piliers de grès de plus de 300 m — le vrai décor des montagnes flottantes d'Avatar.", "dur": "1–2 jours", "tip": "Le téléphérique de Tianzi et la passerelle de verre sont à créneaux horaires." },
+      "panda-base": { "n": "Base des pandas de Chengdu", "c": "Chengdu", "t": "Faune", "d": "Un centre de conservation abritant plus de 100 pandas géants et roux dans des enclos de bambous.", "dur": "2–3 h", "tip": "Arrivez à l'ouverture (7 h 30), quand les pandas se nourrissent." },
+      "yu-garden": { "n": "Le jardin Yu et la vieille ville", "c": "Shanghai", "t": "Patrimoine", "d": "Un jardin classique vieux de 400 ans — rocallles, pavillons et bassins à carpes — au cœur de la vieille Shanghai.", "dur": "1,5 h", "tip": "Jardin Ming classique ; prolongez dans les ruelles pour le thé et les dim sum." },
+      "hongyadong": { "n": "Hongyadong et le monorail Liziba", "c": "Chongqing", "t": "Vues nocturnes", "why": "Des maisons suspendues à la falaise s'illuminent, tandis qu'un monorail traverse un immeuble d'habitation.", "best": "19 h–22 h pour les lumières", "tip": "Photographiez Hongyadong depuis le pont d'en face ; la station Liziba a une plateforme dédiée." },
+      "zhangye-danxia": { "n": "Montagnes arc-en-ciel de Zhangye", "c": "Zhangye", "t": "Spot photo", "why": "Des crêtes de grès rouge, ocre et violet, comme une palette de peintre.", "best": "Au coucher du soleil, mai–octobre", "tip": "Navette entre les points de vue 1 à 4 ; le n° 4 est idéal au couchant." },
+      "datang-everbright": { "n": "Datang Everbright City", "c": "Xi'an", "t": "Vues nocturnes", "why": "Une avenue piétonne à thème Tang : lanternes, artistes de rue et spectacles nocturnes.", "best": "Après 19 h", "tip": "Entrée libre ; privilégiez les jours de semaine." },
+      "tianmen-glass": { "n": "Passerelle de verre du Tianmen", "c": "Zhangjiajie", "t": "Sensations", "why": "Une route à 99 virages, le plus long téléphérique du monde et un sentier de verre à flanc de falaise.", "best": "Le matin, par temps clair", "tip": "Billets du téléphérique à créneaux ; le brouillard peut masquer la vue — votre concierge vérifie la météo." },
+      "dali-erhai": { "n": "Vieille ville de Dali et lac Erhai", "c": "Dali", "t": "Voyage lent", "why": "Vélo au bord du lac, architecture Bai et vues sur les monts Cangshan.", "best": "Mars–juin, septembre–novembre", "tip": "Le corridor écologique se parcourt aisément en vélo électrique ; évitez les grandes vacances chinoises." },
+      "harbin-ice": { "n": "Harbin, Ice and Snow World", "c": "Harbin", "t": "Saison", "why": "Une ville d'hiver de châteaux de glace illuminés, sculptures de neige et activités sur la rivière gelée.", "best": "Fin décembre–février", "tip": "Superposez les couches chaudes et réservez un créneau de soirée pour les sculptures illuminées." }
+    }
+  },
+  "de": {
+    "hero": {
+      "h1": "Das China der Legenden — jetzt zum Anfassen nah",
+      "lead": "Das erste Licht über der Verbotenen Stadt, die Abendsonne am Ende der Großen Mauer, die Lichtermeere von Chongqing — Sie genießen, wir kümmern uns um alles: lizenzierte Privatguides, Hotels für ausländische Pässe und ein echter Concierge von Abflug bis Rückkehr."
+    },
+    "carousel": { "eyebrow": "Highlights", "h2": "Ein Vorgeschmack auf die Reise", "sub": "Die von Reisenden meistgeliebten Landschaften Chinas" },
+    "sights": {
+      "forbidden-city": { "n": "Die Verbotene Stadt", "c": "Peking", "t": "Kulturerbe", "d": "Der Kaiserpalast von Ming und Qing: über 9.000 Räume auf 720.000 m². Mit Guide werden aus den Hallen eine Geschichte statt einer Menschenmenge.", "dur": "2–3 Std.", "tip": "Realnamen-Buchung 7 Tage im Voraus; montags geschlossen (außer an Feiertagen)." },
+      "great-wall": { "n": "Die Große Mauer (Mutianyu)", "c": "Peking", "t": "Kulturerbe", "d": "Ein 2.000 Jahre altes Verteidigungssystem. Mutianyu bietet restaurierte Wachtürme und Bergpanorama — ideal für Erstbesucher.", "dur": "3–4 Std.", "tip": "Weniger überlaufen als Badaling; Seilbahn und Rodel verfügbar." },
+      "terracotta-army": { "n": "Die Terrakotta-Armee", "c": "Xi'an", "t": "Geschichte", "d": "Über 8.000 lebensgroße Tonsoldaten, begraben 210 v. Chr. — jedes Gesicht ein Unikat. Eines der meistfotografierten Denkmäler Chinas.", "dur": "2 Std.", "tip": "Grube 1 ist die größte; ein Guide erschließt Reihen und Bronzewagen." },
+      "the-bund": { "n": "Der Bund & Pudong", "c": "Shanghai", "t": "Stadtbild", "d": "Kolonialarchitektur gegenüber der futuristischen Skyline von Pudong — das klassische Bild des modernen China.", "dur": "1,5 Std.", "tip": "Am besten zur blauen Stunde; die Uferpromenade ist eben und kinderwagentauglich." },
+      "west-lake": { "n": "Der Westsee", "c": "Hangzhou", "t": "Natur", "d": "UNESCO-Welterbe: Dämme, Pagoden und Teehügel, die seit über 1.000 Jahren chinesische Dichtung inspirieren.", "dur": "2–4 Std.", "tip": "Früh morgens oder zur blauen Stunde den Reisegruppen ausweichen; Boote an mehreren Anlegern." },
+      "zhangjiajie": { "n": "Zhangjiajie Nationalforstpark", "c": "Zhangjiajie", "t": "Natur", "d": "Über 300 m hohe Quarzsandstein-Säulen — die echte Kulisse der schwebenden Berge aus Avatar.", "dur": "1–2 Tage", "tip": "Tianzi-Seilbahn und Glasweg erfordern Zeitfenster-Tickets." },
+      "panda-base": { "n": "Panda-Basis Chengdu", "c": "Chengdu", "t": "Wildtiere", "d": "Ein Auffang- und Zuchtzentrum mit über 100 Großen und Roten Pandas in Bambusanlagen.", "dur": "2–3 Std.", "tip": "Zur Öffnung (7:30) da sein — dann fressen die Pandas am aktivsten." },
+      "yu-garden": { "n": "Yu-Garten & Altstadt", "c": "Shanghai", "t": "Kulturerbe", "d": "Ein 400 Jahre alter klassischer Garten mit Felsen, Pavillons und Koi-Teichen mitten in Shanghais Altstadt.", "dur": "1,5 Std.", "tip": "Klassischer Ming-Garten; danach in den Gassen Tee und Dim Sum genießen." },
+      "hongyadong": { "n": "Hongyadong & Monorail Liziba", "c": "Chongqing", "t": "Nachtansichten", "why": "Leuchtende Stelzenhäuser an der Klippe — und eine Monorail, die durch ein Wohnhaus fährt.", "best": "19–22 Uhr für die Lichter", "tip": "Hongyadong von der Brücke gegenüber fotografieren; die Station Liziba hat eine eigene Aussichtsplattform." },
+      "zhangye-danxia": { "n": "Regenbogenberge von Zhangye", "c": "Zhangye", "t": "Fotospot", "why": "Rote, ockerfarbene und violette Sandsteinkämme wie eine Malerpalette.", "best": "Sonnenuntergang, Mai–Oktober", "tip": "Shuttle zwischen den Aussichtspunkten 1–4; Nr. 4 ist ideal am Abend." },
+      "datang-everbright": { "n": "Datang Everbright City", "c": "Xi'an", "t": "Nachtansichten", "why": "Tang-thematisierte Fußgängerallee mit Laternen, Straßenkünstlern und Shows.", "best": "Nach 19 Uhr", "tip": "Eintritt frei; unter der Woche weniger los." },
+      "tianmen-glass": { "n": "Glasweg am Tianmen-Berg", "c": "Zhangjiajie", "t": "Action", "why": "Eine Straße mit 99 Kurven, die längste Passagierseilbahn der Welt und ein Glaspfad an der Klippe.", "best": "Vormittags bei klarer Sicht", "tip": "Seilbahn-Tickets mit Zeitfenster; Wolken können die Sicht verdecken — der Concierge prüft das Wetter." },
+      "dali-erhai": { "n": "Dali Altstadt & Erhai-See", "c": "Dali", "t": "Slow Travel", "why": "Fahrradfahren am Ufer, Bai-Architektur und Blick auf die Cangshan-Berge.", "best": "März–Juni, September–November", "tip": "Der Ufer-Korridor geht leicht mit dem E-Bike; chinesische Feiertagswochen meiden." },
+      "harbin-ice": { "n": "Harbin Ice & Snow World", "c": "Harbin", "t": "Saisonal", "why": "Eine Winterstadt aus beleuchteten Eisschlössern, Schneeskulpturen und Aktivitäten auf dem zugefrorenen Fluss.", "best": "Ende Dezember–Februar", "tip": "Zwiebelprinzip zum Wärmen; Abendslot für die beleuchteten Skulpturen buchen." }
+    }
+  },
+  "es": {
+    "hero": {
+      "h1": "La China de las leyendas, ante tus ojos",
+      "lead": "La primera luz sobre la Ciudad Prohibida, el ocaso al final de la Gran Muralla, las miles de luces de Chongqing — tú solo déjate maravillar; del resto nos encargamos: guías privados titulados, hoteles que aceptan pasaportes extranjeros y un concierge humano de principio a fin."
+    },
+    "carousel": { "eyebrow": "Momentos clave", "h2": "Un adelanto del viaje", "sub": "Los paisajes de China que más aman los viajeros" },
+    "sights": {
+      "forbidden-city": { "n": "La Ciudad Prohibida", "c": "Pekín", "t": "Patrimonio", "d": "El palacio imperial de Ming y Qing: más de 9.000 salas en 720.000 m². Con guía titulado, los pabellones se leen como historia, no como multitud.", "dur": "2–3 h", "tip": "Reserva nominal 7 días antes; cerrado los lunes (salvo festivos)." },
+      "great-wall": { "n": "La Gran Muralla (Mutianyu)", "c": "Pekín", "t": "Patrimonio", "d": "Un sistema defensivo de 2.000 años. Mutianyu ofrece torres restauradas y vistas de montaña, con acceso cómodo para la primera visita.", "dur": "3–4 h", "tip": "Menos concurrida que Badaling; hay teleférico y tobogán." },
+      "terracotta-army": { "n": "El Ejército de Terracota", "c": "Xi'an", "t": "Historia", "d": "Más de 8.000 guerreros de barro tamaño real enterrados en el 210 a. C., cada uno con un rostro distinto.", "dur": "2 h", "tip": "La fosa 1 es la mayor; un guía explica las filas y los carros de bronce." },
+      "the-bund": { "n": "El Bund y Pudong", "c": "Shanghái", "t": "Paisaje urbano", "d": "Arquitectura colonial frente a los rascacielos futuristas de Pudong: la imagen clásica de la China moderna.", "dur": "1,5 h", "tip": "Mejor a la hora azul; el paseo es llano y apto para carritos." },
+      "west-lake": { "n": "El Lago del Oeste", "c": "Hangzhou", "t": "Naturaleza", "d": "Paisaje UNESCO: calzadas, pagodas y colinas de té que han inspirado la poesía china durante mil años.", "dur": "2–4 h", "tip": "Temprano o al atardecer para evitar grupos; hay barcos en varios embarcaderos." },
+      "zhangjiajie": { "n": "Parque Forestal Nacional de Zhangjiajie", "c": "Zhangjiajie", "t": "Naturaleza", "d": "Pilares de arenisca de más de 300 m: el paisaje real de las montañas flotantes de Avatar.", "dur": "1–2 días", "tip": "El teleférico Tianzi y el paso de cristal requieren horarios reservados." },
+      "panda-base": { "n": "Base de Pandas de Chengdu", "c": "Chengdu", "t": "Fauna", "d": "Centro de conservación con más de 100 pandas gigantes y rojos entre recintos de bambú.", "dur": "2–3 h", "tip": "Llega a la apertura (7:30), cuando los pandas comen con más actividad." },
+      "yu-garden": { "n": "Jardín Yuyuan y Casco Antiguo", "c": "Shanghái", "t": "Patrimonio", "d": "Un jardín clásico de 400 años con rocas, pabellones y estanques de carpas en plena ciudad vieja.", "dur": "1,5 h", "tip": "Jardín Ming clásico; continúa por los callejones con té y dim sum." },
+      "hongyadong": { "n": "Hongyadong y el monorraíl de Liziba", "c": "Chongqing", "t": "Vistas nocturnas", "why": "Casas palafitas colgadas del acantilado se encienden de noche, y un monorraíl atraviesa un edificio de viviendas.", "best": "19:00–22:00 para las luces", "tip": "Fotografía Hongyadong desde el puente de enfrente; la estación Liziba tiene mirador propio." },
+      "zhangye-danxia": { "n": "Montañas Arcoíris de Zhangye", "c": "Zhangye", "t": "Spot fotográfico", "why": "Crestas de arenisca roja, ocre y violeta, como una paleta de pintor.", "best": "Atardecer, mayo–octubre", "tip": "Lanzadera entre los miradores 1–4; el 4 es ideal al atardecer." },
+      "datang-everbright": { "n": "Datang Everbright City", "c": "Xi'an", "t": "Vistas nocturnas", "why": "Un paseo temático de la dinastía Tang: farolillos, artistas callejeros y espectáculos nocturnos.", "best": "Después de las 19:00", "tip": "Entrada gratuita; mejor entre semana." },
+      "tianmen-glass": { "n": "Pasarela de cristal del Tianmen", "c": "Zhangjiajie", "t": "Aventura", "why": "Una carretera de 99 curvas, el teleférico más largo del mundo y un sendero de cristal en el acantilado.", "best": "Por la mañana, con cielo despejado", "tip": "Los billetes del teleférico son por horarios; la niebla puede tapar la vista — tu concierge consulta el tiempo." },
+      "dali-erhai": { "n": "Casco antiguo de Dali y lago Erhai", "c": "Dali", "t": "Viaje lento", "why": "Ciclismo junto al lago, arquitectura bai y vistas a las montañas Cangshan.", "best": "Marzo–junio, septiembre–noviembre", "tip": "El corredor ecológico va mejor en bici eléctrica; evita las vacaciones chinas." },
+      "harbin-ice": { "n": "Harbin Ice & Snow World", "c": "Harbin", "t": "Estacional", "why": "Una ciudad invernal de castillos de hielo iluminados, esculturas de nieve y actividades sobre el río helado.", "best": "Fines de diciembre–febrero", "tip": "Abrígate por capas y reserva una franja nocturna para las esculturas iluminadas." }
+    }
+  },
+  "it": {
+    "hero": {
+      "h1": "La Cina delle leggende, davanti ai tuoi occhi",
+      "lead": "La prima luce sulla Città Proibita, il tramonto in fondo alla Grande Muraglia, le miriadi di luci di Chongqing — pensa solo a stupirti, al resto pensiamo noi: guide private abilitate, hotel che registrano passaporti stranieri e un concierge umano dall'inizio alla fine."
+    },
+    "carousel": { "eyebrow": "Momenti salienti", "h2": "Un assaggio del viaggio", "sub": "I paesaggi della Cina più amati dai viaggiatori" },
+    "sights": {
+      "forbidden-city": { "n": "La Città Proibita", "c": "Pechino", "t": "Patrimonio", "d": "Il palazzo imperiale dei Ming e dei Qing: oltre 9.000 sale su 720.000 m². Con una guida abilitata, le sale diventano una storia, non solo folla.", "dur": "2–3 ore", "tip": "Prenotazione con nome 7 giorni prima; chiuso il lunedì (escluse le festività)." },
+      "great-wall": { "n": "La Grande Muraglia (Mutianyu)", "c": "Pechino", "t": "Patrimonio", "d": "Un sistema difensivo di 2.000 anni. Mutianyu offre torri restaurate e panorami montani, con accesso comodo per la prima visita.", "dur": "3–4 ore", "tip": "Meno affollata di Badaling; disponibili funivia e slittino." },
+      "terracotta-army": { "n": "L'Esercito di Terracotta", "c": "Xi'an", "t": "Storia", "d": "Oltre 8.000 soldati di terracotta a grandezza naturale, sepolti nel 210 a.C., ognuno con un volto diverso.", "dur": "2 ore", "tip": "La fossa 1 è la più grande; una guida spiega schiere e carri di bronzo." },
+      "the-bund": { "n": "Il Bund e Pudong", "c": "Shanghai", "t": "Paesaggio urbano", "d": "Architettura coloniale di fronte ai grattacieli futuristici di Pudong: l'immagine classica della Cina moderna.", "dur": "1,5 ore", "tip": "Meglio all'ora blu; la passeggiata è piatta e adatta ai passeggini." },
+      "west-lake": { "n": "Il Lago dell'Ovest", "c": "Hangzhou", "t": "Natura", "d": "Paesaggio UNESCO: argini, pagode e colline di tè che ispirano la poesia cinese da oltre mille anni.", "dur": "2–4 ore", "tip": "Al mattino presto o al tramonto per evitare i gruppi; battelli in più approdi." },
+      "zhangjiajie": { "n": "Parco forestale nazionale di Zhangjiajie", "c": "Zhangjiajie", "t": "Natura", "d": "Pilastri di arenaria oltre i 300 m: la vera scenografia delle montagne fluttuanti di Avatar.", "dur": "1–2 giorni", "tip": "La funivia Tianzi e la passerella di vetro richiedono fasce orarie." },
+      "panda-base": { "n": "Base dei Panda di Chengdu", "c": "Chengdu", "t": "Fauna", "d": "Centro di conservazione con oltre 100 panda giganti e rossi tra boschetti di bambù.", "dur": "2–3 ore", "tip": "Arriva all'apertura (7:30), quando i panda mangiano più attivamente." },
+      "yu-garden": { "n": "Giardino Yuyuan e Città Vecchia", "c": "Shanghai", "t": "Patrimonio", "d": "Un giardino classico di 400 anni con rocce, padiglioni e stagni di carpe nel cuore della città vecchia.", "dur": "1,5 ore", "tip": "Giardino Ming classico; prosegui nei vicoli con tè e dim sum." },
+      "hongyadong": { "n": "Hongyadong e il monorotaia di Liziba", "c": "Chongqing", "t": "Viste notturne", "why": "Le case su palafitte si illuminano di notte e un monorotaia attraversa un palazzo residenziale.", "best": "19:00–22:00 per le luci", "tip": "Fotografa Hongyadong dal ponte di fronte; la stazione Liziba ha una piattaforma dedicata." },
+      "zhangye-danxia": { "n": "Montagne Arcobaleno di Zhangye", "c": "Zhangye", "t": "Location fotografica", "why": "Creste di arenaria rossa, ocra e viola, come una tavolozza del pittore.", "best": "Tramonto, maggio–ottobre", "tip": "Navetta tra i punti panoramici 1–4; il n. 4 è ideale al tramonto." },
+      "datang-everbright": { "n": "Datang Everbright City", "c": "Xi'an", "t": "Viste notturne", "why": "Un viale pedonale a tema Tang: lanterne, artisti di strada e spettacoli notturni.", "best": "Dopo le 19:00", "tip": "Ingresso gratuito; meglio nei giorni feriali." },
+      "tianmen-glass": { "n": "Passerella di vetro del Tianmen", "c": "Zhangjiajie", "t": "Adrenalina", "why": "Una strada con 99 curve, la funivia più lunga del mondo e un sentiero di vetro sulla parete rocciosa.", "best": "Al mattino, col cielo sereno", "tip": "I biglietti della funivia sono a fasce orarie; la nebbia può coprire la vista — il concierge controlla il meteo." },
+      "dali-erhai": { "n": "Città vecchia di Dali e lago Erhai", "c": "Dali", "t": "Viaggio lento", "why": "Ciclismo sul lago, architettura Bai e viste sui monti Cangshan.", "best": "Marzo–giugno, settembre–novembre", "tip": "Il corridoio ecologico si percorre meglio in e-bike; evita le vacanze nazionali cinesi." },
+      "harbin-ice": { "n": "Harbin Ice & Snow World", "c": "Harbin", "t": "Stagionale", "why": "Una città invernale di castelli di ghiaccio illuminati, sculture di neve e attività sul fiume ghiacciato.", "best": "Fine dicembre–febbraio", "tip": "Vestiti a strati e prenota la fascia serale per le sculture illuminate." }
+    }
+  },
+  "pt": {
+    "hero": {
+      "h1": "A China das lendas, diante dos seus olhos",
+      "lead": "A primeira luz sobre a Cidade Proibida, o pôr do sol no fim da Grande Muralha, as luzes de Chongqing — você só se admira, cuidamos do resto: guias particulares credenciados, hotéis que registram passaportes estrangeiros e um concierge humano do início ao fim."
+    },
+    "carousel": { "eyebrow": "Destaques", "h2": "Um gostinho da viagem", "sub": "As paisagens da China mais amadas pelos viajantes" },
+    "sights": {
+      "forbidden-city": { "n": "A Cidade Proibida", "c": "Pequim", "t": "Patrimônio", "d": "O palácio imperial dos Ming e Qing: mais de 9.000 salas em 720.000 m². Com um guia credenciado, os pavilhões viram história, não multidão.", "dur": "2–3 h", "tip": "Reserva nominal 7 dias antes; fecha às segundas (exceto feriados)." },
+      "great-wall": { "n": "A Grande Muralha (Mutianyu)", "c": "Pequim", "t": "Patrimônio", "d": "Sistema defensivo de 2.000 anos. Mutianyu tem torres restauradas e vistas de montanha, com acesso fácil para a primeira visita.", "dur": "3–4 h", "tip": "Menos cheia que Badaling; há teleférico e tobogã." },
+      "terracotta-army": { "n": "O Exército de Terracota", "c": "Xi'an", "t": "História", "d": "Mais de 8.000 guerreiros de barro em tamanho real, enterrados em 210 a.C., cada um com um rosto diferente.", "dur": "2 h", "tip": "A cova 1 é a maior; um guia explica as fileiras e as carruagens de bronze." },
+      "the-bund": { "n": "O Bund e Pudong", "c": "Xangai", "t": "Paisagem urbana", "d": "Arquitetura colonial de frente para os arranha-céus futuristas de Pudong: a imagem clássica da China moderna.", "dur": "1,5 h", "tip": "Melhor na hora azul; o calçadão é plano e aceita carrinhos." },
+      "west-lake": { "n": "O Lago Oeste", "c": "Hangzhou", "t": "Natureza", "d": "Paisagem UNESCO: diques, pagodes e colinas de chá que inspiram a poesia chinesa há mil anos.", "dur": "2–4 h", "tip": "De manhã cedo ou ao pôr do sol para evitar grupos; barcos em vários píeres." },
+      "zhangjiajie": { "n": "Parque Florestal Nacional de Zhangjiajie", "c": "Zhangjiajie", "t": "Natureza", "d": "Pilares de arenito com mais de 300 m: a paisagem real das montanhas flutuantes de Avatar.", "dur": "1–2 dias", "tip": "O teleférico Tianzi e a passarela de vidro exigem horário marcado." },
+      "panda-base": { "n": "Base dos Pandas de Chengdu", "c": "Chengdu", "t": "Vida selvagem", "d": "Centro de conservação com mais de 100 pandas-gigantes e vermelhos entre bambuzais.", "dur": "2–3 h", "tip": "Chegue na abertura (7h30), quando os pandas se alimentam mais ativamente." },
+      "yu-garden": { "n": "Jardim Yuyuan e Cidade Velha", "c": "Xangai", "t": "Patrimônio", "d": "Um jardim clássico de 400 anos com rochas, pavilhões e lagos de carpas no coração da cidade velha.", "dur": "1,5 h", "tip": "Jardim Ming clássico; siga pelas vielas com chá e dim sum." },
+      "hongyadong": { "n": "Hongyadong e o monotrilho de Liziba", "c": "Chongqing", "t": "Vistas noturnas", "why": "Palafitas penduradas na falésia acendem à noite, e um monotrilho atravessa um prédio residencial.", "best": "19h–22h para as luzes", "tip": "Fotografe Hongyadong da ponte em frente; a estação Liziba tem mirante próprio." },
+      "zhangye-danxia": { "n": "Montanhas Arco-Íris de Zhangye", "c": "Zhangye", "t": "Ponto fotográfico", "why": "Cumes de arenito vermelho, ocre e violeta, como uma paleta de pintor.", "best": "Pôr do sol, maio–outubro", "tip": "Ônibus entre os mirantes 1–4; o nº 4 é ideal ao pôr do sol." },
+      "datang-everbright": { "n": "Datang Everbright City", "c": "Xi'an", "t": "Vistas noturnas", "why": "Avenida temática da dinastia Tang: lanternas, artistas de rua e shows noturnos.", "best": "Depois das 19h", "tip": "Entrada gratuita; melhor em dias de semana." },
+      "tianmen-glass": { "n": "Passarela de vidro do Tianmen", "c": "Zhangjiajie", "t": "Adrenalina", "why": "Uma estrada de 99 curvas, o teleférico mais longo do mundo e um caminho de vidro na falésia.", "best": "De manhã, com céu limpo", "tip": "Bilhetes do teleférico por horário; a névoa pode esconder a vista — o concierge confere o tempo." },
+      "dali-erhai": { "n": "Cidade Velha de Dali e Lago Erhai", "c": "Dali", "t": "Viagem lenta", "why": "Ciclismo à beira-lago, arquitetura bai e vistas das montanhas Cangshan.", "best": "Março–junho, setembro–novembro", "tip": "O corredor ecológico fica melhor de bicicleta elétrica; evite os feriados nacionais chineses." },
+      "harbin-ice": { "n": "Harbin Ice & Snow World", "c": "Harbin", "t": "Sazonal", "why": "Uma cidade de inverno de castelos de gelo iluminados, esculturas de neve e diversão no rio congelado.", "best": "Fim de dezembro–fevereiro", "tip": "Vista-se em camadas e reserve o período noturno para as esculturas acesas." }
+    }
+  },
+  "ru": {
+    "hero": {
+      "h1": "Китай из легенд — теперь перед вашими глазами",
+      "lead": "Первый свет над Запретным городом, закат у конца Великой стены, огни Чунцина — вам остаётся лишь удивляться, всем остальным займёмся мы: лицензированные частные гиды, отели, принимающие иностранные паспорта, и живой консьерж от вылета до возвращения."
+    },
+    "carousel": { "eyebrow": "Яркие моменты", "h2": "Прелюдия путешествия", "sub": "Пейзажи Китая, которые путешественники любят больше всего" },
+    "sights": {
+      "forbidden-city": { "n": "Запретный город", "c": "Пекин", "t": "Наследие", "d": "Императорский дворец династий Мин и Цин: более 9 000 залов на 720 000 м². С гидом залы превращаются из толпы в историю.", "dur": "2–3 часа", "tip": "Бронь по паспорту за 7 дней; закрыт по понедельникам (кроме праздников)." },
+      "great-wall": { "n": "Великая стена (Мутяньюй)", "c": "Пекин", "t": "Наследие", "d": "Оборонительная система возрастом 2 000 лет. Мутяньюй — восстановленные башни, горные виды и удобный подъём для первых визитов.", "dur": "3–4 часа", "tip": "Меньше людей, чем на Бадалине; есть канатная дорога и санки." },
+      "terracotta-army": { "n": "Терракотовая армия", "c": "Сиань", "t": "История", "d": "Более 8 000 глиняных воинов в натуральную величину, погребённых в 210 г. до н. э., у каждого своё лицо.", "dur": "2 часа", "tip": "Яма №1 — самая большая; гид объяснит ряды и бронзовые колесницы." },
+      "the-bund": { "n": "Набережная Вайтань и Пудун", "c": "Шанхай", "t": "Город", "d": "Колониальная архитектура напротив футуристических небоскрёбов Пудуна — классический образ современного Китая.", "dur": "1,5 часа", "tip": "Лучше всего в «синий час»; набережная ровная, подходит для колясок." },
+      "west-lake": { "n": "Озеро Сиху", "c": "Ханчжоу", "t": "Природа", "d": "Ландшафт ЮНЕСКО: дамбы, пагоды и чайные холмы, веками вдохновлявшие китайскую поэзию.", "dur": "2–4 часа", "tip": "Рано утром или на закате, чтобы избежать групп; катера у нескольких причалов." },
+      "zhangjiajie": { "n": "Чжанцзяцзе, национальный лесопарк", "c": "Чжанцзяцзе", "t": "Природа", "d": "Кварцитовые колонны высотой более 300 м — реальные «парящие горы» из «Аватара».", "dur": "1–2 дня", "tip": "Канатная дорога Тяньцзы и стеклянная тропа — по временным слотам." },
+      "panda-base": { "n": "База панд в Чэнду", "c": "Чэнду", "t": "Животные", "d": "Центр сохранения вида: более 100 больших и малых панд среди бамбуковых вольеров.", "dur": "2–3 часа", "tip": "Приезжайте к открытию (7:30) — панды активнее всего едят именно утром." },
+      "yu-garden": { "n": "Сад Юйюань и старый город", "c": "Шанхай", "t": "Наследие", "d": "Классический сад 400-летней давности: скалы, павильоны и пруды с карпами в сердце старого Шанхая.", "dur": "1,5 часа", "tip": "Классический сад Мин; продолжите в переулках чаем и димсамами." },
+      "hongyadong": { "n": "Хунядун и монорельс Лицзиба", "c": "Чунцин", "t": "Ночные виды", "why": "Свайные дома на скале загораются ночью, а монорельс проходит сквозь жилой дом.", "best": "19:00–22:00 — время огней", "tip": "Снимайте Хунядун с моста напротив; у станции Лицзиба есть смотровая площадка." },
+      "zhangye-danxia": { "n": "Радужные горы Чжанъе", "c": "Чжанъе", "t": "Фотолокация", "why": "Гряды красного, охряного и фиолетового песчаника — как палитра художника.", "best": "На закате, май–октябрь", "tip": "Шаттл между смотровыми 1–4; №4 идеален на закате." },
+      "datang-everbright": { "n": "Датан Буечэн", "c": "Сиань", "t": "Ночные виды", "why": "Пешеходный проспект в стиле династии Тан: фонари, уличные артисты и вечерние шоу.", "best": "После 19:00", "tip": "Вход свободный; в будни спокойнее." },
+      "tianmen-glass": { "n": "Стеклянная тропа горы Тяньмэнь", "c": "Чжанцзяцзе", "t": "Адреналин", "why": "Дорога с 99 поворотами, самый длинный пассажирский трос в мире и стеклянная тропа на скале.", "best": "Утром, в ясную погоду", "tip": "Билеты на трос продаются по слотам; облака могут скрыть виды — консьерж проверит погоду." },
+      "dali-erhai": { "n": "Старый город Дали и озеро Эрхай", "c": "Дали", "t": "Медленный отдых", "why": "Велопрогулки у озера, архитектура народа бай и виды на горы Цаншань.", "best": "Март–июнь, сентябрь–ноябрь", "tip": "Эко-коридор у озера удобнее на электровелосипеде; избегайте китайских «золотых недель»." },
+      "harbin-ice": { "n": "Харбинский ледовый город", "c": "Харбин", "t": "Сезон", "why": "Зимняя столица: сияющие ледяные дворцы, снежные скульптуры и развлечения на замёрзшей реке.", "best": "Конец декабря–февраль", "tip": "Одевайтесь слоями; бронируйте вечерний сеанс подсветки." }
+    }
+  },
+  "ar": {
+    "hero": {
+      "h1": "الصين كما في الأساطير، الآن أمام عينيك",
+      "lead": "أول ضوء على المدينة المحرمة، وغروب الشمس عند نهاية السور العظيم، وملايين الأنوار في تشونغتشينغ — أنت فقط تستمتع بالدهشة، ونتكفل نحن بالباقي: مرشدون خاصون مرخصون، وفنادق تقبل جوازات السفر الأجنبية، ومساعد شخصي حقيقي من الإقلاع إلى العودة."
+    },
+    "carousel": { "eyebrow": "لحظات بارزة", "h2": "لمحة عن الرحلة", "sub": "مشاهد الصين الأكثر حبًا لدى المسافرين" },
+    "sights": {
+      "forbidden-city": { "n": "المدينة المحرمة", "c": "بكين", "t": "تراث", "d": "القصر الإمبراطوري لعصرَي مينغ وتشينغ: أكثر من 9000 قاعة على 720,000 م². مع مرشد مرخص تتحول القاعات إلى حكاية بدل الزحام.", "dur": "2–3 ساعات", "tip": "الحجز بالاسم قبل 7 أيام؛ مغلق أيام الاثنين (عدا العطل الرسمية)." },
+      "great-wall": { "n": "السور العظيم (موتيانيو)", "c": "بكين", "t": "تراث", "d": "منظومة دفاعية عمرها 2000 عام. موتيانيو أبراج مرممة ومرتفعات جبلية خلابة، وصعوده مريح للزائر الأول.", "dur": "3–4 ساعات", "tip": "أقل زحامًا من بادالينغ؛ يتوفر تلفريك وزحليقة." },
+      "terracotta-army": { "n": "جيش المحاربين التراكوتا", "c": "شيآن", "t": "تاريخ", "d": "أكثر من 8000 محارب من الطين بحجم طبيعي دُفنوا عام 210 قبل الميلاد، لكلٍّ منهم وجه مختلف.", "dur": "ساعتان", "tip": "الحفرة الأولى هي الأكبر؛ المرشد يشرح الصفوف والعربات البرونزية." },
+      "the-bund": { "n": "ذا باند وأبراج بودونغ", "c": "شنغهاي", "t": "مشهد حضري", "d": "عمارة قديمة مقابل أبراج بودونغ المستقبلية عبر نهر هوانغبو — الصورة الكلاسيكية للصين الحديثة.", "dur": "1.5 ساعة", "tip": "الأفضل في الساعة الزرقاء؛ الممشى مستوٍ وصالح لعربات الأطفال." },
+      "west-lake": { "n": "البحيرة الغربية", "c": "هانغتشو", "t": "طبيعة", "d": "مشهد على قائمة اليونسكو: جسور ومعابد وتلال شاي ألهمت الشعر الصيني منذ ألف عام.", "dur": "2–4 ساعات", "tip": "في الصباح الباكر أو الغروب لتفادي الجماعات؛ قوارب من عدة أرصفة." },
+      "zhangjiajie": { "n": "حديقة تشانغجياجيه الوطنية", "c": "تشانغجياجيه", "t": "طبيعة", "d": "أعمدة حجرية يزيد ارتفاعها على 300 متر — مشهد «الجبال العائمة» في فيلم أفاتار.", "dur": "1–2 يوم", "tip": "التلفريك والمسار الزجاجي يتطلبان حجز مواعيد محددة." },
+      "panda-base": { "n": "مركز الباندا في تشنغدو", "c": "تشنغدو", "t": "حياة برية", "d": "مركز حماية وإكثار يضم أكثر من 100 باندا عملاقة وحمراء بين مزارع الخيزران.", "dur": "2–3 ساعات", "tip": "احضر عند الافتتاح (7:30) حين تكون الباندا في نشاط الأكل الأكبر." },
+      "yu-garden": { "n": "حديقة يوييوان والمدينة القديمة", "c": "شنغهاي", "t": "تراث", "d": "حديقة كلاسيكية عمرها 400 عام: صخور وبارجات وبرك للأسماك في قلب شنغهاي القديمة.", "dur": "1.5 ساعة", "tip": "حديقة مينغ كلاسيكية؛ أكمل الجولة في الأزقة بالشاي والديم سم." },
+      "hongyadong": { "n": "هونغياتونغ ومونوريل ليتسيبا", "c": "تشونغتشينغ", "t": "مناظر ليلية", "why": "بيوت مائلة على الجرف تتوهج ليلًا، ومونوريل يعبر داخل مبنى سكني.", "best": "19:00–22:00 لمشاهدة الأنوار", "tip": "صوّر هونغياتونغ من الجسر المقابل؛ محطة ليتسيبا فيها منصة مشاهدة." },
+      "zhangye-danxia": { "n": "جبال قوس قزح في تشانغيه", "c": "تشانغيه", "t": "موقع تصوير", "why": "سلاسل حجرية حمراء وموفية كأنها لوحة ألوان الرسام.", "best": "عند الغروب، مايو–أكتوبر", "tip": "مكوك بين نقاط المشاهدة 1–4؛ الرابعة الأفضل عند الغروب." },
+      "datang-everbright": { "n": "داتانغ بويِه تشنغ", "c": "شيآن", "t": "مناظر ليلية", "why": "شارع بموضوع عصر تانغ: فوانيس وفنانون شوارع وعروض ليلية.", "best": "بعد 19:00", "tip": "الدخول مجاني؛ أيام الأسبوع أهدأ." },
+      "tianmen-glass": { "n": "ممر تيانمين الزجاجي", "c": "تشانغجياجيه", "t": "إثارة", "why": "طريق بـ99 منعطفًا، وأطول تلفريك في العالم، ومسار زجاجي على الجرف.", "best": "صباحًا عند صفاء الجو", "tip": "تذاكر التلفريك بمواعيد محددة؛ قد تحجب السحب المشهد — يسأل مساعدك عن الطقس." },
+      "dali-erhai": { "n": "مدينة دالي القديمة وبحيرة إيرهاي", "c": "دالي", "t": "سفر هادئ", "why": "ركوب الدراجات على ضفة البحيرة، وعمارة شعب الباي، ومشاهد جبل تسانغشان.", "best": "مارس–يونيو، سبتمبر–نوفمبر", "tip": "الممر البيئي أريح بالدراجة الكهربائية؛ تجنب العطل الصينية الكبرى." },
+      "harbin-ice": { "n": "عالم الجليد والثلج في هاربين", "c": "هاربين", "t": "موسمي", "why": "مدينة شتوية من قلاع جليدية مضاءة ومنحوتات ثلجية ومرح على النهر المتجمد.", "best": "أواخر ديسمبر–فبراير", "tip": "البس طبقات دافئة واحجز فترة مسائية للمنحوتات المضاءة." }
+    }
+  },
+  "th": {
+    "hero": {
+      "h1": "จีนในตำนาน อยู่ตรงหน้าคุณแล้ว",
+      "lead": "แสงแรกยามเช้าที่เมืองต้องห้าม พระอาทิตย์ตกปลายกำแพงเมืองจีน แสงไฟนับหมื่นดวงแห่งฉงชิ่ง — คุณแค่เพลิดเพลินไปกับความตระการตา ที่เหลือเราจัดการเอง: ไกด์ส่วนตัวมีใบอนุญาต โรงแรมรับพาสปอร์ตต่างชาติ และคอนเชียจเจอร์จริงคอยดูแลตั้งแต่ขึ้นเครื่องจนถึงบ้าน"
+    },
+    "carousel": { "eyebrow": "ภาพเด่น", "h2": "แวบแรกของการเดินทาง", "sub": "ทิวทัศน์จีนที่นักเดินทางรักที่สุด" },
+    "sights": {
+      "forbidden-city": { "n": "พระราชวังต้องห้าม", "c": "ปักกิ่ง", "t": "มรดก", "d": "พระราชวังหลวงสมัยหมิง-ชิง ห้องโถงกว่า 9,000 ห้องบนพื้นที่ 720,000 ตร.ม. มีไกด์เดินด้วย ก็ได้ทั้งเรื่องราว ไม่ใช่แค่ฝูงชน", "dur": "2–3 ชม.", "tip": "จองแบบระบุชื่อล่วงหน้า 7 วัน ปิดวันจันทร์ (ยกเว้นวันหยุดราชการ)" },
+      "great-wall": { "n": "กำแพงเมืองจีน (หมูเทียนอวี่)", "c": "ปักกิ่ง", "t": "มรดก", "d": "ระบบป้อมยามอายุ 2,000 ปี หมูเทียนอวี่มีหอคอยบูรณะสวยและวิวภูเขา เดินทางสะดวกสำหรับมือใหม่", "dur": "3–4 ชม.", "tip": "คนน้อยกว่าปาตาหลิง มีกระเช้าและรถสไลเดอร์" },
+      "terracotta-army": { "n": "กองทัพทหารดินเผา", "c": "ซีอาน", "t": "ประวัติศาสตร์", "d": "ทหารดินเผาขนาดเท่าคนจริงกว่า 8,000 นาย ฝังเมื่อ 210 ปีก่อน ค.ศ. ใบหน้าไม่ซ้ำกันเลย", "dur": "2 ชม.", "tip": "หลุมที่ 1 ใหญ่สุด ควรมีไกด์อธิบายแถวทัพและรถม้าสัมฤทธิ์" },
+      "the-bund": { "n": "เดอะบันด์และผู่ตง", "c": "เซี่ยงไฮ้", "t": "วิวเมือง", "d": "สถาปัตยกรรมยุคอาณานิคมเผชิญตึกระฟ้าผู่ตง — ภาพคลาสสิกของจีนยุคใหม่", "dur": "1.5 ชม.", "tip": "สวยสุดช่วง blue hour ทางเดินริมน้ำเรียบ เข็นรถเข็นเด็กได้" },
+      "west-lake": { "n": "ทะเลสาบซีหู", "c": "หางโจว", "t": "ธรรมชาติ", "d": "ทิวทัศน์มรดกโลก เขื่อนดิน เจดีย์ และไร่ชา ที่เป็นแรงบันดาลใจของกวีจีนมากว่าพันปี", "dur": "2–4 ชม.", "tip": "ไปเช้ามืดหรือตอนเย็นเลี่ยงทัวร์ มีท่าเรือหลายจุด" },
+      "zhangjiajie": { "n": "อุทยานแห่งชาติจางเจียเจี้ย", "c": "จางเจียเจี้ย", "t": "ธรรมชาติ", "d": "หน้าผาหินทรายสูงกว่า 300 เมตร — ที่มาของภูเขาลอยในอวตาร", "dur": "1–2 วัน", "tip": "กระเช้าเทียนจื่อและทางเดินกระจกต้องจองรอบเวลา" },
+      "panda-base": { "n": "ศูนย์แพนด้าเฉิงตู", "c": "เฉิงตู", "t": "สัตว์ป่า", "d": "ศูนย์อนุรักษ์ท่ามกลางไผ่ มีแพนด้ายักษ์และแพนด้าแดงกว่า 100 ตัว", "dur": "2–3 ชม.", "tip": "ไปตอนเปิด (07:30) แพนด้ากินอาหารเคลื่อนไหวเยอะที่สุด" },
+      "yu-garden": { "n": "สวนหยู่หยวนและย่านเมืองเก่า", "c": "เซี่ยงไฮ้", "t": "มรดก", "d": "สวนจีนคลาสสิกอายุ 400 ปี ก้อนหิน ศาลา บ่อปลาคาร์ฟ กลางย่านเมืองเก่า", "dur": "1.5 ชม.", "tip": "สวนสมัยหมิง ต่อด้วยชาและติ่มซำในตรอกข้าง ๆ" },
+      "hongyadong": { "n": "หงยาตงและรถไฟลื่อจื่อปา", "c": "ฉงชิ่ง", "t": "วิวยามค่ำ", "why": "บ้านริมหน้าผาสว่างไสวยามค่ำ และรถไฟฟ้าลอดผ่านกลางอาคารพักอาศัย", "best": "19:00–22:00 ดูไฟ", "tip": "ถ่ายรูปจากสะพานฝั่งตรงข้าม สถานีลื่อจื่อปามีดาดฟ้าชมวิว" },
+      "zhangye-danxia": { "n": "ภูเขาสายรุ้งจางเย่", "c": "จางเย่", "t": "จุดถ่ายรูป", "why": "สันเขาหินทรายสีแดง-เหลือง-ม่วงซ้อนกันเหมือนจานสีจิตรกร", "best": "ตอนพระอาทิตย์ตก พ.ค.–ต.ค.", "tip": "นั่งรถโดยสารเที่ยวจุดชมวิว 1–4 จุดที่ 4 เหมาะดูพระอาทิตย์ตก" },
+      "datang-everbright": { "n": "ถนนต้าถังปู้เย่เฉิง", "c": "ซีอาน", "t": "วิวยามค่ำ", "why": "ถนนคนเดินธีมราชวงศ์ถัง โคมไฟ นักแสดงกลางถนน และโชว์ยามค่ำ", "best": "หลัง 19:00", "tip": "เข้าฟรี วันธรรมดาคนน้อยกว่า" },
+      "tianmen-glass": { "n": "ทางเดินกระจกเทียนเหมิน", "c": "จางเจียเจี้ย", "t": "ตื่นเต้น", "why": "ถนนโค้ง 99 โค้ง กระเช้าที่ยาวที่สุดในโลก และทางเดินกระจกริมหน้าผา", "best": "เช้า ๆ อากาศใส", "tip": "ตั๋วกระเช้าเป็นรอบเวลา หมอกอาจบังวิว ให้คอนเชียจเช็กอากาศก่อน" },
+      "dali-erhai": { "n": "เมืองเก่าต้าหลี่และทะเลสาบเออร์ไห่", "c": "ต้าหลี่", "t": "เที่ยวชิลล์", "why": "ปั่นจักรยานริมทะเลสาบ สถาปัตยกรรมชนเผ่าไป๋ วิวเขาชางซาน", "best": "มี.ค.–มิ.ย. และ ก.ย.–พ.ย.", "tip": "ทางเดินริมทะเลสาบสะดวกสุดกับจักรยานไฟฟ้า เลี่ยงวันหยุดยาวของจีน" },
+      "harbin-ice": { "n": "ฮาร์บิน ไอซ์แอนด์สโนว์เวิลด์", "c": "ฮาร์บิน", "t": "ตามฤดู", "why": "เมืองฤดูหนาวของปราสาทน้ำแข็งเรืองแสง ประติมากรรมหิมะ และกิจกรรมบนแม่น้ำแข็ง", "best": "ปลาย ธ.ค.–ก.พ.", "tip": "แต่งตัวหลายชั้น จองรอบกลางคืนเพื่อชมแสงไฟ" }
+    }
+  },
+  "vi": {
+    "hero": {
+      "h1": "Trung Hoa trong truyền thuyết, trước mắt bạn",
+      "lead": "Ánh sáng đầu ngày trên Tử Cấm Thành, hoàng hôn cuối Trường Thành, hàng vạn ngọn đèn của Trùng Khánh — bạn chỉ cần tận hưởng phần xúc động, phần còn lại để chúng tôi lo: hướng dẫn viên riêng có chứng chỉ, khách sạn nhận hộ chiếu nước ngoài, và một concierge người thật theo bạn từ lúc cất cánh đến khi về nhà."
+    },
+    "carousel": { "eyebrow": "Khoảnh khắc nổi bật", "h2": "Nếm trước hương vị hành trình", "sub": "Những cảnh đẹp Trung Quốc được du khách yêu nhất" },
+    "sights": {
+      "forbidden-city": { "n": "Tử Cấm Thành", "c": "Bắc Kinh", "t": "Di sản", "d": "Hoàng cung triều Minh–Thanh với hơn 9.000 gian trên 720.000 m². Có hướng dẫn viên, mỗi cung điện thành một câu chuyện chứ không còn là dòng người.", "dur": "2–3 giờ", "tip": "Đặt vé theo tên trước 7 ngày; đóng cửa thứ Hai (trừ ngày lễ)." },
+      "great-wall": { "n": "Vạn Lý Trường Thành (Mộ Điền)", "c": "Bắc Kinh", "t": "Di sản", "d": "Hệ thống phòng thủ 2.000 năm tuổi. Mộ Điền có tháp canh phục nguyên và cảnh núi hùng vĩ, phù hợp lần đầu đến.", "dur": "3–4 giờ", "tip": "Ít đông hơn Bát Đạt Lĩnh; có cáp treo và má trượt." },
+      "terracotta-army": { "n": "Đội quân đất nung", "c": "Tây An", "t": "Lịch sử", "d": "Hơn 8.000 tượng binh sĩ đất nung cỡ thật chôn năm 210 TCN, mỗi tượng một gương mặt riêng.", "dur": "2 giờ", "tip": "Hố số 1 lớn nhất; nên có hướng dẫn viên giải thích đội hình và xe đồng." },
+      "the-bund": { "n": "Bến Thượng Hải và Pudong", "c": "Thượng Hải", "t": "Phong cảnh đô thị", "d": "Kiến trúc thời thuộc địa đối diện dãy cao ốc tương lai của Pudong — hình ảnh kinh điển của Trung Quốc hiện đại.", "dur": "1,5 giờ", "tip": "Đẹp nhất vào giờ xanh; đường ven sông bằng phẳng, đẩy xe đẩy em bé được." },
+      "west-lake": { "n": "Hồ Tây, Hàng Châu", "c": "Hàng Châu", "t": "Thiên nhiên", "d": "Phong cảnh di sản UNESCO: đê, chùa tháp và đồi chè đã truyền cảm hứng cho thơ ca Trung Quốc hơn nghìn năm.", "dur": "2–4 giờ", "tip": "Sáng sớm hoặc chiều muộn để tránh đoàn tour; thuyền ở nhiều bến." },
+      "zhangjiajie": { "n": "Vườn quốc gia Trương Gia Giới", "c": "Trương Gia Giới", "t": "Thiên nhiên", "d": "Những cột đá sa thạch cao hơn 300 m — nền cảnh thật của núi nổi trong Avatar.", "dur": "1–2 ngày", "tip": "Cáp treo Thiên Tử và đường kính cần đặt giờ cụ thể." },
+      "panda-base": { "n": "Cơ sở gấu trúc Thành Đô", "c": "Thành Đô", "t": "Động vật", "d": "Trung tâm bảo tồn giữa rừng tre với hơn 100 gấu trúc lớn và gấu trúc đỏ.", "dur": "2–3 giờ", "tip": "Đến lúc mở cửa (7:30) — gấu trúc ăn và hoạt động mạnh nhất lúc này." },
+      "yu-garden": { "n": "Vườn Dự Nguyên và phố cổ", "c": "Thượng Hải", "t": "Di sản", "d": "Khu vườn cổ điển 400 năm tuổi với hòn non bộ, lầu các và hồ cá chép giữa lòng phố cổ.", "dur": "1,5 giờ", "tip": "Vườn Minh cổ điển; ghé hẻm lân cận uống trà ăn dim sum." },
+      "hongyadong": { "n": "Hồng Nhai Động và tàu Liziba", "c": "Trùng Khánh", "t": "Cảnh đêm", "why": "Nhà sàn treo vách đá lên đèn ban đêm, tàu điện một ray xuyên qua chung cư — hình ảnh biểu tượng của Trùng Khánh.", "best": "19:00–22:00 ngắm đèn", "tip": "Chụp Hồng Nhai Động từ cầu bên kia sông; ga Liziba có sân nhìn riêng." },
+      "zhangye-danxia": { "n": "Núi cầu vồng Trương Dịch", "c": "Trương Dịch", "t": "Điểm chụp ảnh", "why": "Dãy núi sa thạch đỏ, vàng đất, tím xếp lớp như bảng màu của họa sĩ.", "best": "Hoàng hôn, tháng 5–10", "tip": "Xe trung chuyển giữa các điểm ngắm 1–4; điểm 4 đẹp nhất lúc hoàng hôn." },
+      "datang-everbright": { "n": "Phố Đại Đường Bất Dạ Thành", "c": "Tây An", "t": "Cảnh đêm", "why": "Đại lộ đi bộ chủ đề nhà Đường: đèn lồng, nghệ sĩ đường phố và biểu diễn đêm.", "best": "Sau 19:00", "tip": "Vào cửa miễn phí; ngày thường vắng hơn." },
+      "tianmen-glass": { "n": "Đường kính Thiên Môn Sơn", "c": "Trương Gia Giới", "t": "Cảm giác mạnh", "why": "Con đường 99 khúc cua, cáp treo dài nhất thế giới và lối kính trên vách đá.", "best": "Buổi sáng trời trong", "tip": "Vé cáp treo theo khung giờ; mây có thể che cảnh — concierge sẽ kiểm tra thời tiết giúp bạn." },
+      "dali-erhai": { "n": "Phố cổ Đại Lý và hồ Nhĩ Hải", "c": "Đại Lý", "t": "Du lịch chậm", "why": "Đạp xe ven hồ, kiến trúc dân tộc Bạch và cảnh núi Thương Sơn.", "best": "Tháng 3–6, tháng 9–11", "tip": "Dải sinh thái ven hồ đi xe đạp điện êm nhất; tránh các kỳ nghỉ lễ lớn của Trung Quốc." },
+      "harbin-ice": { "n": "Harbin Ice & Snow World", "c": "Cáp Nhĩ Tân", "t": "Theo mùa", "why": "Thành phố mùa đông với các lâu đài băng phát sáng, tượng tuyết và trò chơi trên sông băng.", "best": "Cuối tháng 12–tháng 2", "tip": "Mặc nhiều lớp giữ ấm và đặt khung buổi tối để ngắm tượng băng lên đèn." }
+    }
+  }
+}
