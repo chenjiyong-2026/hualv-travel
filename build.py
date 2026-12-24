@@ -376,7 +376,7 @@ def render_home(code):
     a = ui['attractions']
     acards = []
     for x in CONTENT['attractions']:
-        acards.append('''<article class="place reveal">
+        card = '''<article class="place reveal">
       <div class="place-media"><img src="__PHOTO_PLACE__" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
       <div class="place-body">
         <div class="place-city">%s</div>
@@ -387,7 +387,8 @@ def render_home(code):
       </div>
     </article>''' % (e(x['name']), e(x['city']), e(x['tag']),
                      e(x['city']), e(x['name']), e(x['desc']),
-                     e(a['duration']), e(x['duration']), e(a['tip']), e(a['cta'])))
+                     e(a['duration']), e(x['duration']), e(a['tip']), e(a['cta']))
+        acards.append(card.replace('__PHOTO_PLACE__', '__PHOTO_' + x['id'] + '__'))
     parts.append('''<section id="attractions" class="tint">
   <div class="wrap">
     <div class="sec-head reveal"><div class="eyebrow">%s</div><h2>%s</h2><p class="lead">%s</p></div>
@@ -399,7 +400,7 @@ def render_home(code):
     v = ui['viral']
     vcards = []
     for x in CONTENT['viral_spots']:
-        vcards.append('''<article class="place reveal">
+        vcard = '''<article class="place reveal">
       <div class="place-media"><img src="__PHOTO_PLACE__" alt="%s in %s, China" loading="lazy"><span class="pill">%s</span></div>
       <div class="place-body">
         <div class="place-city">%s</div>
@@ -410,7 +411,8 @@ def render_home(code):
       </div>
     </article>''' % (e(x['name']), e(x['city']), e(x['tag']),
                      e(x['city']), e(x['name']), e(v['why']), e(x['why']),
-                     e(v['best']), e(x['best']), e(v['tip']), e(x['tip']), e(v['cta'])))
+                     e(v['best']), e(x['best']), e(v['tip']), e(x['tip']), e(v['cta']))
+        vcards.append(vcard.replace('__PHOTO_PLACE__', '__PHOTO_' + x['id'] + '__'))
     parts.append('''<section id="viral">
   <div class="wrap">
     <div class="sec-head reveal"><div class="eyebrow">%s</div><h2>%s</h2><p class="lead">%s</p></div>
