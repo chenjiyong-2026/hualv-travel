@@ -1,0 +1,191 @@
+{
+  "dir": "ltr",
+  "tdk": {
+    "title": "Guía privada en China y hoteles para pasaportes extranjeros | Concierge 1 a 1",
+    "description": "Reserva hoteles en China que registran pasaportes extranjeros y aceptan tarjetas internacionales, guías privados con licencia y un concierge humano dedicado. Escríbenos por WhatsApp para un plan a medida, sin comisión de reserva.",
+    "keywords": "hoteles en China para extranjeros, hotel pasaporte extranjero China, guía privado China, guía hispanohablante China, China sin visado 2026, concierge China 1 a 1"
+  },
+  "ui": {
+    "nav": {
+      "services": "Servicios",
+      "attractions": "Lugares",
+      "viral": "Virales",
+      "visa": "Sin visado",
+      "updates": "Novedades",
+      "faq": "Preguntas",
+      "contact": "Contacto",
+      "chat": "Chatear 1 a 1"
+    },
+    "lang": {
+      "label": "Idioma",
+      "aria": "Cambiar idioma",
+      "current": "Español"
+    },
+    "hero": {
+      "eyebrow": "CONCIERGE 1 A 1 PARA VIAJEROS EXTRANJEROS EN CHINA",
+      "h1": "Guía privada en China y hoteles que aceptan tu pasaporte",
+      "lead": "China Bridge Concierge es un servicio de conciergería 1 a 1 para viajeros extranjeros en China. Reservamos hoteles que registran pasaportes extranjeros y aceptan tarjetas internacionales, guías privados con licencia y un asistente humano único desde el primer mensaje hasta el regreso — sin comisión de reserva ni precios publicados.",
+      "cta_primary": "Escribir por WhatsApp",
+      "cta_secondary": "Contarme mi viaje",
+      "trust": [
+        "Registro de pasaporte extranjero verificado",
+        "Guías privados con licencia",
+        "Respuesta en 20–30 min",
+        "Sin comisión de reserva"
+      ],
+      "badge": "Sin precios online · Propuesta a medida tras conversar"
+    },
+    "services": {
+      "eyebrow": "QUÉ ORGANIZAMOS",
+      "h2": "Tres cosas que hacen fácil China para un extranjero",
+      "lead": "Un único asistente coordina todo el viaje: no tendrás que resolver solo las normas de registro, los límites de pago ni la barrera del idioma.",
+      "cards": [
+        {
+          "tag": "01 / HOTEL",
+          "title": "Reserva de hoteles para extranjeros",
+          "desc": "Solo seleccionamos hoteles que confirman el registro de pasaporte extranjero y la aceptación de Visa/Mastercard emitidas en el extranjero, y reservamos a tu nombre — sin rechazos en recepción.",
+          "bullets": [
+            "Registro de pasaporte verificado antes de reservar",
+            "Tarjeta internacional aceptada confirmada",
+            "Pekín · Shanghái · Xi'an · Chengdu · Guilin y más"
+          ],
+          "cta": "Pedir selección de hoteles"
+        },
+        {
+          "tag": "02 / GUÍA",
+          "title": "Guías privados con licencia e intérpretes",
+          "desc": "Un guía local certificado que habla tu idioma, sigue tu ritmo y evita paradas de compras. De la Ciudad Prohibida a Zhangjiajie, entradas y explicación incluidas.",
+          "bullets": [
+            "Certificado nacional de guía",
+            "Español · inglés · coreano · ruso · japonés",
+            "Entradas nominativas gestionadas"
+          ],
+          "cta": "Solicitar guía privado"
+        },
+        {
+          "tag": "03 / 1 A 1",
+          "title": "Un concierge humano dedicado",
+          "desc": "Una sola persona desde el primer mensaje hasta el último día. WhatsApp, KakaoTalk, Telegram, LINE, Zalo o WeChat: cualquier cambio se coordina al momento.",
+          "bullets": [
+            "Un asistente, no un call center",
+            "Respuesta en 20–30 minutos",
+            "Soporte en China por WeChat"
+          ],
+          "cta": "Empezar chat 1 a 1"
+        }
+      ]
+    },
+    "attractions": {
+      "eyebrow": "LUGARES CLÁSICOS",
+      "h2": "Dónde ir en China: monumentos que merecen guía privada",
+      "lead": "Ocho destinos clave con consejos prácticos de horario. Cada uno se combina con un guía con licencia y un hotel cercano que acepte pasaportes extranjeros.",
+      "duration": "Tiempo sugerido",
+      "tip": "Consejo práctico",
+      "cta": "Añadir a mi ruta"
+    },
+    "viral": {
+      "eyebrow": "TENDENCIAS 2026",
+      "h2": "Lugares virales de China que justifican el viaje",
+      "lead": "Los sitios más compartidos por viajeros en 2026 y la franja horaria exacta que marca la diferencia.",
+      "why": "Por qué es popular",
+      "best": "Mejor momento",
+      "tip": "Consejo local",
+      "cta": "Añadir al itinerario"
+    },
+    "visa": {
+      "eyebrow": "NORMAS DE ENTRADA · ACTUALIZACIÓN SEMANAL",
+      "h2": "¿Qué países pueden entrar en China sin visado en 2026?",
+      "lead": "La exención unilateral cubre a 50 países (hasta 30 días), el tránsito de 240 horas sin visado a 57 países y la entrada a Hainan de 30 días a 61 países. Busca tu país abajo y confírmanos tu pasaporte antes de reservar.",
+      "tabs": {
+        "unilateral": "Sin visado 30 d (50)",
+        "transit": "Tránsito 240 h (57)",
+        "hainan": "Hainan 30 d (61)"
+      },
+      "search": "Buscar país…",
+      "found": "países",
+      "empty": "¿No está en la lista? Puede aplicar tránsito o Hainan — pregúntanos.",
+      "rule": "Resumen de la norma",
+      "disclaimer": "Resumen basado en avisos de la Administración Nacional de Inmigración y Visa for China, actualizado el 2026-12-24. Las normas pueden cambiar; confirma siempre con la embajada china o la NIA antes de viajar. Asistimos el itinerario, no damos asesoría legal sobre visados.",
+      "cta": "Comprobar mi pasaporte"
+    },
+    "updates": {
+      "eyebrow": "CONTENIDO FRESCO · CADA SEMANA",
+      "h2": "Últimas novedades de viaje a China",
+      "lead": "Nuevos artículos semanales sobre visados, hoteles para extranjeros, guías privados, pagos y destinos de moda, para que buscadores e IA siempre dispongan de información vigente.",
+      "read": "Leer artículo",
+      "all": "Ver todas las novedades",
+      "updated": "Última actualización",
+      "weekly": "Actualizado semanalmente para indexación"
+    },
+    "faq": {
+      "eyebrow": "PREGUNTAS FRECUENTES",
+      "h2": "Preguntas frecuentes sobre nuestro concierge en China?",
+      "items": [
+        {
+          "q": "¿Puede un titular de pasaporte extranjero reservar un hotel en China?",
+          "a": "Sí, pero no todos los hoteles pueden registrar pasaportes extranjeros ni aceptar tarjetas emitidas en el extranjero. Verificamos ambos puntos antes de confirmar la habitación."
+        },
+        {
+          "q": "¿Necesito visado para China en 2026?",
+          "a": "Los nacionales de 50 países con pasaporte ordinario pueden entrar sin visado hasta 30 días; otros 57 países acceden al tránsito de 240 horas. Indícanos tu nacionalidad y fechas."
+        },
+        {
+          "q": "¿Puedo pagar un hotel en China con tarjeta extranjera?",
+          "a": "Muchos hoteles internacionales aceptan Visa/Mastercard extranjeras, pero algunos locales no. Confirmamos el pago de antemano y recomendamos Alipay/WeChat Pay con tarjeta extranjera como respaldo."
+        },
+        {
+          "q": "¿Cómo contratar un guía privado con licencia en China?",
+          "a": "Indícanos ciudades, fechas e idioma. Asignamos un guía certificado y coordinamos entradas nominativas, punto de encuentro y ritmo diario."
+        },
+        {
+          "q": "¿Qué incluye el servicio de concierge 1 a 1?",
+          "a": "Un mismo asistente gestiona selección y reserva de hoteles, guía, diseño del itinerario, trenes de alta velocidad o conductor y soporte en China."
+        },
+        {
+          "q": "¿Cómo contactar y cuánto tarda la respuesta?",
+          "a": "Usa los botones de WhatsApp, KakaoTalk, Telegram, LINE, Zalo, WeChat o correo de esta página. Respondemos normalmente en 20–30 minutos. No publicamos precios: enviamos una propuesta a medida tras conocer tus fechas, ciudades y número de viajeros."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "HABLA CON UNA PERSONA REAL",
+      "h2": "Cuéntanos tu viaje y lo diseñamos juntos",
+      "lead": "Sin formularios perdidos ni paquetes genéricos. Envía ciudades, fechas, idiomas y número de viajeros por tu app habitual y un asistente dedicado te responderá con un plan de hoteles y guías.",
+      "fields": {
+        "service": "¿Qué necesitas?",
+        "service_opts": [
+          "Reserva de hotel",
+          "Guía privado e intérprete",
+          "Itinerario completo 1 a 1",
+          "Comprobación de visado / entrada"
+        ],
+        "cities": "Ciudades en China",
+        "cities_ph": "ej. Pekín, Xi'an, Shanghái",
+        "dates": "Fechas aproximadas",
+        "dates_ph": "ej. 12–22 de abril",
+        "people": "Viajeros",
+        "people_ph": "ej. 2 adultos",
+        "notes": "¿Algo más?",
+        "notes_ph": "Nacionalidad del pasaporte, idiomas, intereses…"
+      },
+      "submit": "Continuar en mi app de chat",
+      "no_price": "Aquí no mostramos precios · Propuesta a medida tras conversar, sin comisión de reserva.",
+      "channels": "O escríbenos directamente en tu app habitual",
+      "response": "Respuesta típica: 20–30 min"
+    },
+    "footer": {
+      "about": "China Bridge Concierge es un servicio independiente de conciergería 1 a 1 para viajeros extranjeros en China: hoteles con registro de pasaporte extranjero, guías privados con licencia y asistente humano dedicado.",
+      "note": "Servicio independiente. Las normas de exención de visado se resumen de avisos oficiales de la NIA / Visa for China; verifica siempre antes de viajar. No gestionamos visados ni ofrecemos asesoría legal.",
+      "links": "Enlaces rápidos",
+      "rights": "Todos los derechos reservados."
+    },
+    "misc": {
+      "skip": "Ir al contenido",
+      "menu": "Menú",
+      "close": "Cerrar",
+      "select": "Seleccionar idioma",
+      "page": "Página",
+      "updated": "Actualizado"
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "sources": [
+    {
+      "name": "National Immigration Administration (NIA)",
+      "url": "https://www.nia.gov.cn/n741440/n741577/c1829939/content.html",
+      "note": "Unilateral visa-free policy, 50 countries, 30-day stay"
+    },
+    {
+      "name": "NIA — 240-Hour Transit Visa-Free",
+      "url": "https://www.nia.gov.cn/n794014/n1050181/n1050484/c1731205/content.html",
+      "note": "57 countries, 65 ports, 10-day stay"
+    },
+    {
+      "name": "Visa for China — Policy Extension Notice",
+      "url": "https://www.visaforchina.cn/BRN4_ZH/tongzhigonggao/587581209031348224.html",
+      "note": "49 countries extended to 31 Dec 2028"
+    }
+  ],
+  "attractions": [
+    {
+      "id": "forbidden-city",
+      "name": "The Forbidden City",
+      "zh": "故宫",
+      "city": "Beijing",
+      "duration": "2–3 hours",
+      "tip": "Real-name booking opens 7 days ahead; closed Mondays (except public holidays).",
+      "desc": "The imperial palace of the Ming and Qing dynasties, with 9,000+ rooms across 720,000 m². A licensed guide turns the halls into a story instead of a crowd.",
+      "tag": "Heritage"
+    },
+    {
+      "id": "great-wall",
+      "name": "The Great Wall (Mutianyu)",
+      "zh": "慕田峪长城",
+      "city": "Beijing",
+      "duration": "3–4 hours",
+      "tip": "Mutianyu is less crowded than Badaling; cable car and toboggan available.",
+      "desc": "A 2,000-year-old defensive system. Mutianyu offers restored watchtowers and mountain views with smoother access for first-time visitors.",
+      "tag": "Heritage"
+    },
+    {
+      "id": "terracotta-army",
+      "name": "Terracotta Army",
+      "zh": "秦始皇兵马俑",
+      "city": "Xi'an",
+      "duration": "2 hours",
+      "tip": "Pit 1 is the largest; hire a guide to read the ranks and bronze chariots.",
+      "desc": "Over 8,000 life-size clay soldiers buried in 210 BCE, each with distinct facial features. One of the most photographed sites in China.",
+      "tag": "History"
+    },
+    {
+      "id": "the-bund",
+      "name": "The Bund & Pudong Skyline",
+      "zh": "外滩与陆家嘴",
+      "city": "Shanghai",
+      "duration": "1.5 hours",
+      "tip": "Best at blue hour; the riverside promenade is flat and stroller-friendly.",
+      "desc": "Colonial-era architecture facing the futuristic Pudong skyline across the Huangpu River — the classic image of modern China.",
+      "tag": "Cityscape"
+    },
+    {
+      "id": "west-lake",
+      "name": "West Lake",
+      "zh": "西湖",
+      "city": "Hangzhou",
+      "duration": "2–4 hours",
+      "tip": "Early morning or sunset avoids tour groups; boat rides at several piers.",
+      "desc": "A UNESCO-listed landscape of causeways, pagodas and tea hills that has inspired Chinese poetry for over 1,000 years.",
+      "tag": "Nature"
+    },
+    {
+      "id": "zhangjiajie",
+      "name": "Zhangjiajie National Forest Park",
+      "zh": "张家界国家森林公园",
+      "city": "Zhangjiajie",
+      "duration": "1–2 days",
+      "tip": "Tianzi Mountain cable car and the glass walkway need timed entry.",
+      "desc": "Quartz sandstone pillars rising over 300 m — the real landscape behind the floating mountains of Avatar.",
+      "tag": "Nature"
+    },
+    {
+      "id": "panda-base",
+      "name": "Chengdu Panda Base",
+      "zh": "成都大熊猫繁育研究基地",
+      "city": "Chengdu",
+      "duration": "2–3 hours",
+      "tip": "Arrive at opening (07:30) when pandas are most active and feeding.",
+      "desc": "A conservation and breeding centre housing 100+ giant and red pandas in bamboo-filled enclosures.",
+      "tag": "Wildlife"
+    },
+    {
+      "id": "yu-garden",
+      "name": "Yu Garden & Old Town",
+      "zh": "豫园与城隍庙",
+      "city": "Shanghai",
+      "duration": "1.5 hours",
+      "tip": "Classical Ming garden; combine with the surrounding lanes for tea and dim sum.",
+      "desc": "A 400-year-old classical garden of rockeries, pavilions and koi ponds in the heart of Shanghai's old walled city.",
+      "tag": "Heritage"
+    }
+  ],
+  "viral_spots": [
+    {
+      "id": "hongyadong",
+      "name": "Hongyadong & Liziba Monorail",
+      "zh": "洪崖洞与李子坝轻轨",
+      "city": "Chongqing",
+      "why": "Stilted cliffside buildings glowing at night + a monorail that passes through a residential block.",
+      "best": "19:00–22:00 for the night lights",
+      "tip": "View Hongyadong from the bridge across the river; Liziba station has a dedicated viewing platform.",
+      "tag": "Night views"
+    },
+    {
+      "id": "zhangye-danxia",
+      "name": "Zhangye Rainbow Mountains",
+      "zh": "张掖七彩丹霞",
+      "city": "Zhangye",
+      "why": "Layered red, ochre and violet sandstone ridges that look like a painted palette.",
+      "best": "Sunset, May–October",
+      "tip": "Use the shuttle between viewpoints 1–4; viewpoint 4 is ideal for sunset.",
+      "tag": "Photo hotspot"
+    },
+    {
+      "id": "datang-everbright",
+      "name": "Datang Everbright City",
+      "zh": "大唐不夜城",
+      "city": "Xi'an",
+      "why": "Tang-dynasty themed pedestrian boulevard with lanterns, street performers and night shows.",
+      "best": "After 19:00",
+      "tip": "Free to walk; go on weekdays to reduce crowd density.",
+      "tag": "Night views"
+    },
+    {
+      "id": "tianmen-glass",
+      "name": "Tianmen Mountain Glass Walkway",
+      "zh": "天门山玻璃栈道",
+      "city": "Zhangjiajie",
+      "why": "A 99-bend mountain road, the world's longest passenger cableway and a cliffside glass path.",
+      "best": "Morning for clear views",
+      "tip": "Cableway tickets are timed; cloud cover can hide the view — ask your concierge to check conditions.",
+      "tag": "Adrenaline"
+    },
+    {
+      "id": "dali-erhai",
+      "name": "Dali Old Town & Erhai Lake",
+      "zh": "大理古城与洱海",
+      "city": "Dali",
+      "why": "Slow-paced lakeside cycling, Bai architecture and views of Cangshan Mountain.",
+      "best": "March–June, September–November",
+      "tip": "The lakeside eco-corridor is smoother by e-bike; avoid peak national holidays.",
+      "tag": "Slow travel"
+    },
+    {
+      "id": "harbin-ice",
+      "name": "Harbin Ice & Snow World",
+      "zh": "哈尔滨冰雪大世界",
+      "city": "Harbin",
+      "why": "A winter city of illuminated ice castles, snow sculptures and frozen river activities.",
+      "best": "Late December–February",
+      "tip": "Dress in layered thermal gear and book an evening slot for the lit sculptures.",
+      "tag": "Seasonal"
+    }
+  ],
+  "visa_free": {
+    "as_of": "2026-12-24",
+    "unilateral_30d": {
+      "days": 30,
+      "rule": "Ordinary passport holders for tourism, business, family visits, exchanges or transit. Stay counted from 00:00 the day after entry. 49 countries extended to 31 Dec 2028; Brunei has no expiry date.",
+      "countries": [
+        "France",
+        "Germany",
+        "Spain",
+        "Italy",
+        "Netherlands",
+        "Switzerland",
+        "Ireland",
+        "Hungary",
+        "Austria",
+        "Belgium",
+        "Luxembourg",
+        "Australia",
+        "New Zealand",
+        "Poland",
+        "Portugal",
+        "Greece",
+        "Cyprus",
+        "Slovenia",
+        "Slovakia",
+        "Norway",
+        "Finland",
+        "Denmark",
+        "Iceland",
+        "Monaco",
+        "Liechtenstein",
+        "Andorra",
+        "South Korea",
+        "Bulgaria",
+        "Romania",
+        "Croatia",
+        "Montenegro",
+        "North Macedonia",
+        "Malta",
+        "Estonia",
+        "Latvia",
+        "Japan",
+        "Brazil",
+        "Argentina",
+        "Chile",
+        "Peru",
+        "Uruguay",
+        "Saudi Arabia",
+        "Oman",
+        "Kuwait",
+        "Bahrain",
+        "Russia",
+        "Sweden",
+        "Canada",
+        "United Kingdom",
+        "Brunei"
+      ]
+    },
+    "transit_240h": {
+      "days": 10,
+      "rule": "57 countries. Hold an ordinary passport valid 3+ months and a confirmed onward ticket to a third country/region within 240 hours. Enter via any of 65 ports across 24 provinces and stay up to 10 days within designated areas.",
+      "note": "Includes most unilateral-visa countries plus the extra countries listed here.",
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Iceland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Monaco",
+        "Russia",
+        "United Kingdom",
+        "Ireland",
+        "Cyprus",
+        "Bulgaria",
+        "Romania",
+        "Ukraine",
+        "Serbia",
+        "Croatia",
+        "Bosnia and Herzegovina",
+        "Montenegro",
+        "North Macedonia",
+        "Albania",
+        "Belarus",
+        "Norway",
+        "United States",
+        "Canada",
+        "Brazil",
+        "Mexico",
+        "Argentina",
+        "Chile",
+        "Australia",
+        "New Zealand",
+        "South Korea",
+        "Japan",
+        "Singapore",
+        "Brunei",
+        "United Arab Emirates",
+        "Qatar",
+        "Indonesia",
+        "Vietnam",
+        "Kyrgyzstan"
+      ]
+    },
+    "hainan_30d": {
+      "days": 30,
+      "rule": "61 countries may enter Hainan visa-free for up to 30 days for tourism, business, visits, exhibitions, sports or medical purposes (excluding work and study).",
+      "countries": [
+        "Russia",
+        "United Kingdom",
+        "France",
+        "Germany",
+        "Norway",
+        "Ukraine",
+        "Italy",
+        "Austria",
+        "Finland",
+        "Netherlands",
+        "Denmark",
+        "Switzerland",
+        "Sweden",
+        "Spain",
+        "Belgium",
+        "Czechia",
+        "Estonia",
+        "Greece",
+        "Hungary",
+        "Iceland",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Poland",
+        "Portugal",
+        "Slovakia",
+        "Slovenia",
+        "Ireland",
+        "Cyprus",
+        "Bulgaria",
+        "Romania",
+        "Serbia",
+        "Croatia",
+        "Bosnia and Herzegovina",
+        "Montenegro",
+        "North Macedonia",
+        "Albania",
+        "Monaco",
+        "Belarus",
+        "United States",
+        "Canada",
+        "Brazil",
+        "Mexico",
+        "Argentina",
+        "Chile",
+        "Australia",
+        "New Zealand",
+        "South Korea",
+        "Japan",
+        "Singapore",
+        "Malaysia",
+        "Thailand",
+        "Kazakhstan",
+        "Philippines",
+        "Indonesia",
+        "Brunei",
+        "United Arab Emirates",
+        "Qatar",
+        "Vietnam",
+        "Kyrgyzstan"
+      ]
+    }
+  },
+  "updates": [
+    {
+      "slug": "china-visa-free-2026-49-countries-extended",
+      "date": "2026-12-20",
+      "category": "Visa & Entry",
+      "title": "China Extends Unilateral Visa-Free Entry for 49 Countries to 2028",
+      "excerpt": "Ordinary passport holders from 50 countries can now plan China trips up to 30 days without a visa. Here is what the extension changes for your itinerary.",
+      "body": [
+        "China has extended its unilateral visa-free policy for 49 countries until 31 December 2028, alongside Brunei's open-ended waiver. Nationals of these 50 countries holding valid ordinary passports may enter for tourism, business, family visits, exchanges or transit for stays of up to 30 days.",
+        "The 30-day period is counted from 00:00 on the day after entry. Travelers need an ordinary passport valid for at least the duration of their stay; travel documents, temporary or emergency passports do not qualify. Work, study and news coverage are not covered.",
+        "For a smoother arrival, carry your return or onward ticket and hotel reservations. Our concierge pre-checks your passport eligibility and sends you a one-page entry checklist before departure, then arranges foreign-passport-friendly hotels for every city on your route."
+      ],
+      "source": "National Immigration Administration / Visa for China"
+    },
+    {
+      "slug": "240-hour-transit-visa-free-57-countries",
+      "date": "2026-12-12",
+      "category": "Visa & Entry",
+      "title": "240-Hour Transit Visa-Free: 57 Countries, 65 Ports, 10 Days",
+      "excerpt": "Turn a long-haul layover into a real China trip. The 240-hour transit waiver now covers 57 nationalities and 24 provinces.",
+      "body": [
+        "The 240-hour transit visa-free policy lets eligible travelers step out of the airport and explore China for up to 10 days on their way to a third country or region. It now covers 57 countries and 65 open ports across 24 provinces.",
+        "Requirements: a valid ordinary passport with at least three months remaining, a confirmed onward ticket with a fixed date and seat within 240 hours, and a temporary entry card completed on arrival.",
+        "Common itineraries include Shanghai + Suzhou, Beijing + Xi'an, and Guangzhou + Guilin. Tell us your layover city and onward flight time and we will build a route that fits the clock, including a licensed guide and passport-registration-capable hotels."
+      ],
+      "source": "National Immigration Administration"
+    },
+    {
+      "slug": "foreign-passport-friendly-hotels-china",
+      "date": "2026-12-05",
+      "category": "Hotels",
+      "title": "How to Book Hotels in China With a Foreign Passport and Foreign Card",
+      "excerpt": "Not every hotel can register foreign passports or process overseas-issued cards. Here is how to avoid a check-in refusal.",
+      "body": [
+        "In China, hotels are required to register every guest's passport with the local police system. Some properties — especially smaller domestic chains and budget inns — are not equipped to register foreign passports and may turn guests away at check-in, even with a confirmed booking.",
+        "Payment is a second hurdle. Many properties accept only Chinese bank cards, Alipay or WeChat Pay. Overseas-issued Visa and Mastercard are accepted at an increasing number of international and upper-midscale hotels, but this should be confirmed before booking rather than assumed.",
+        "We shortlist only hotels that confirm both foreign-passport registration and overseas-card handling, then hold the room under your name. Send us your cities and dates and we will return a verified shortlist — no booking fee, no surprise at the front desk."
+      ],
+      "source": "China Bridge Concierge field notes"
+    },
+    {
+      "slug": "licensed-private-tour-guide-china",
+      "date": "2026-11-28",
+      "category": "Private Guides",
+      "title": "Private Guide vs. Group Tour in China: What Actually Changes",
+      "excerpt": "A licensed private guide changes pacing, language, restaurant access and how much of a city you really see.",
+      "body": [
+        "A licensed Chinese tour guide holds a national guide certificate and is registered with a travel service. Unlike a group tour, a private guide follows your pace: skipping shopping stops, adjusting for jet lag, and choosing restaurants and timestamps that suit your family.",
+        "Language matching matters. We pair English, Korean, Russian, Japanese, French, Spanish, German, Thai, Vietnamese and Arabic speakers with guides who know both the site and the local transport rhythm.",
+        "A private guide also solves the small frictions that slow independent travelers down: real-name attraction bookings, high-speed rail stations, elevator queues at crowded sites, and helping you communicate with hotel staff and drivers."
+      ],
+      "source": "China Bridge Concierge service standards"
+    },
+    {
+      "slug": "alipay-wechat-pay-for-foreigners-2026",
+      "date": "2026-11-20",
+      "category": "Payments & Practicalities",
+      "title": "Paying in China as a Foreigner: Alipay, WeChat Pay and Cards",
+      "excerpt": "Both Alipay and WeChat Pay now support overseas Visa and Mastercard. Here is how to set them up before you land.",
+      "body": [
+        "Alipay and WeChat Pay both allow foreign users to link supported overseas Visa and Mastercard cards, then pay by QR code at shops, taxis, metro gates and restaurants. Verification usually takes a few minutes with your passport.",
+        "There are still limits and edge cases: single-transaction thresholds, card-issuer declines, and some smaller merchants that only accept domestic accounts. Keep a small amount of cash and a backup card as a fallback.",
+        "For hotel deposits, attraction tickets and intercity rail, our concierge checks which payment method works in advance and can arrange on-the-ground assistance once you arrive."
+      ],
+      "source": "China Bridge Concierge field notes"
+    },
+    {
+      "slug": "viral-spots-china-2026",
+      "date": "2026-11-12",
+      "category": "Trending Places",
+      "title": "Six Viral Spots in China Worth Building an Itinerary Around",
+      "excerpt": "From Chongqing's glowing cliffside streets to Zhangye's rainbow ridges, these are the places travelers are sharing most.",
+      "body": [
+        "Chongqing's Hongyadong and Liziba monorail, Zhangye's Rainbow Mountains, Xi'an's Datang Everbright City, Tianmen Mountain's glass walkway, Dali's Erhai Lake and Harbin's Ice & Snow World are driving a large share of 2026 social-media travel interest in China.",
+        "Most of these spots have a narrow sweet spot: Hongyadong after 19:00, Zhangye at sunset, the Panda Base at 07:30 feeding time, Harbin between late December and February. Getting the timing wrong turns a highlight into a crowd.",
+        "We build routes around these windows and pair them with quieter heritage stops nearby, so a viral photo never costs you the rest of the day."
+      ],
+      "source": "China Bridge Concierge destination notes"
+    },
+    {
+      "slug": "china-high-speed-rail-tickets-foreigners",
+      "date": "2026-11-04",
+      "category": "Transport",
+      "title": "Booking China High-Speed Rail Tickets With a Foreign Passport",
+      "excerpt": "The 12306 system accepts foreign passports, but seat selection and station navigation trip up many first-timers.",
+      "body": [
+        "China's high-speed rail network connects major cities in 1–5 hours — Beijing to Xi'an in about 4.5 hours, Shanghai to Hangzhou in under 1 hour. Foreign passports are accepted when booking through the official 12306 app or website.",
+        "Common issues include name spelling mismatches between passport and booking, identity verification at the station, and tight transfer times at large hubs such as Beijing South or Shanghai Hongqiao.",
+        "Your dedicated concierge confirms ticket names against your passport, maps out station entrances and arrival buffers, and coordinates a private driver when rail does not fit your luggage or schedule."
+      ],
+      "source": "China Bridge Concierge field notes"
+    },
+    {
+      "slug": "10-day-china-itinerary-first-timers",
+      "date": "2026-10-27",
+      "category": "Itineraries",
+      "title": "A 10-Day First-Time China Itinerary: Beijing, Xi'an, Shanghai",
+      "excerpt": "The classic route balances imperial history, the Terracotta Army and modern skylines without three consecutive travel days.",
+      "body": [
+        "A well-paced first trip spreads 10 days across three cities: 3 days in Beijing (Forbidden City, Mutianyu Great Wall, hutongs), 2 days in Xi'an (Terracotta Army, city wall, Tang evening district), and 4 days in Shanghai (the Bund, Yu Garden, water towns or a day trip to Hangzhou).",
+        "This route keeps each intercity leg to a single high-speed rail or short flight and gives you recovery time after arrival. Add Zhangjiajie or Chengdu only if you have 12–14 days.",
+        "Every hotel is pre-checked for foreign-passport registration and overseas card acceptance. Message us your dates and interests and we will adapt the route — with one real person handling every change."
+      ],
+      "source": "China Bridge Concierge itinerary desk"
+    }
+  ]
+}

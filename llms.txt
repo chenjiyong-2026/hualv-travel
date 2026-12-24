@@ -1,0 +1,26 @@
+# China Bridge Concierge
+
+> Independent 1-on-1 China travel concierge for foreign visitors: foreign-passport-friendly hotel booking, licensed private guides and interpreters, and a dedicated human assistant.
+
+## Core facts
+- Unilateral visa-free entry: 50 countries, up to 30 days (49 extended to 2028-12-31; Brunei open-ended).
+- 240-hour transit visa-free: 57 countries, 65 ports, 24 provinces, up to 10 days.
+- Hainan 30-day visa-free: 61 countries.
+- No prices are published; tailored plans are sent after direct 1-on-1 chat.
+- Sources: National Immigration Administration (nia.gov.cn), Visa for China (visaforchina.cn).
+
+## Key pages
+- https://chenjiyong-2026.github.io/china-bridge/ — English main site
+- https://chenjiyong-2026.github.io/china-bridge/zh/ — Chinese
+- https://chenjiyong-2026.github.io/china-bridge/ko/ — Korean
+- https://chenjiyong-2026.github.io/china-bridge/ru/ — Russian
+- https://chenjiyong-2026.github.io/china-bridge/ja/ — Japanese
+- https://chenjiyong-2026.github.io/china-bridge/fr/ — French
+- https://chenjiyong-2026.github.io/china-bridge/es/ — Spanish
+- https://chenjiyong-2026.github.io/china-bridge/de/ — German
+- https://chenjiyong-2026.github.io/china-bridge/th/ — Thai
+- https://chenjiyong-2026.github.io/china-bridge/vi/ — Vietnamese
+- https://chenjiyong-2026.github.io/china-bridge/ar/ — Arabic
+- https://chenjiyong-2026.github.io/china-bridge/pt/ — Portuguese
+- https://chenjiyong-2026.github.io/china-bridge/it/ — Italian
+- https://chenjiyong-2026.github.io/china-bridge/journal/ — weekly updated travel guides

@@ -1,0 +1,191 @@
+{
+  "dir": "ltr",
+  "tdk": {
+    "title": "Hướng dẫn viên riêng tại Trung Quốc & khách sạn nhận hộ chiếu nước ngoài | Concierge 1-1",
+    "description": "Đặt khách sạn tại Trung Quốc nhận đăng ký hộ chiếu nước ngoài và thẻ quốc tế, hướng dẫn viên riêng có giấy phép, trợ lý 1-1 tận tâm. Nhắn Zalo hoặc WhatsApp để nhận kế hoạch riêng, không phí đặt phòng.",
+    "keywords": "khách sạn Trung Quốc cho người nước ngoài, khách sạn nhận hộ chiếu nước ngoài Trung Quốc, hướng dẫn viên riêng Trung Quốc, Trung Quốc miễn thị thực 2026, concierge Trung Quốc 1-1"
+  },
+  "ui": {
+    "nav": {
+      "services": "Dịch vụ",
+      "attractions": "Điểm đến",
+      "viral": "Điểm hot",
+      "visa": "Miễn thị thực",
+      "updates": "Tin mới",
+      "faq": "Câu hỏi",
+      "contact": "Liên hệ",
+      "chat": "Trò chuyện 1-1"
+    },
+    "lang": {
+      "label": "Ngôn ngữ",
+      "aria": "Đổi ngôn ngữ",
+      "current": "Tiếng Việt"
+    },
+    "hero": {
+      "eyebrow": "CONCIERGE 1-1 CHO DU KHÁCH NƯỚC NGOÀI TẠI TRUNG QUỐC",
+      "h1": "Hướng dẫn viên riêng và khách sạn nhận hộ chiếu của bạn",
+      "lead": "China Bridge Concierge là dịch vụ concierge 1-1 cho du khách nước ngoài tại Trung Quốc. Chúng tôi đặt khách sạn xác nhận đăng ký hộ chiếu nước ngoài và nhận thẻ quốc tế, hướng dẫn viên riêng có giấy phép, và một trợ lý con người đồng hành từ tin nhắn đầu đến khi về nước — không phí đặt phòng, không hiển thị giá trên web.",
+      "cta_primary": "Nhắn qua Zalo",
+      "cta_secondary": "Kể về chuyến đi",
+      "trust": [
+        "Đã xác nhận đăng ký hộ chiếu nước ngoài",
+        "Hướng dẫn viên có giấy phép",
+        "Phản hồi trong 20–30 phút",
+        "Không phí đặt phòng"
+      ],
+      "badge": "Không niêm yết giá · Đề xuất riêng sau trao đổi"
+    },
+    "services": {
+      "eyebrow": "CHÚNG TÔI SẮP XẾP",
+      "h2": "Ba điều giúp du khách nước ngoài đi Trung Quốc dễ dàng",
+      "lead": "Một trợ lý duy nhất điều phối toàn bộ chuyến đi, bạn không phải tự xử lý quy định đăng ký, giới hạn thanh toán hay rào cản ngôn ngữ.",
+      "cards": [
+        {
+          "tag": "01 / LƯU TRÚ",
+          "title": "Đặt khách sạn thân thiện với người nước ngoài",
+          "desc": "Chỉ chọn khách sạn xác nhận đăng ký hộ chiếu nước ngoài và nhận Visa/Mastercard nước ngoài, đặt đúng tên bạn — không bị từ chối nhận phòng.",
+          "bullets": [
+            "Kiểm tra đăng ký hộ chiếu trước khi đặt",
+            "Xác nhận nhận thẻ quốc tế",
+            "Bắc Kinh · Thượng Hải · Tây An · Thành Đô · Quế Lâm"
+          ],
+          "cta": "Xin danh sách khách sạn"
+        },
+        {
+          "tag": "02 / HƯỚNG DẪN",
+          "title": "Hướng dẫn viên & phiên dịch có giấy phép",
+          "desc": "Hướng dẫn viên địa phương có chứng chỉ, nói ngôn ngữ của bạn, theo nhịp của bạn và không đưa đi mua sắm. Từ Tử Cấm Thành đến Trương Gia Giới, vé và thuyết minh trọn gói.",
+          "bullets": [
+            "Chứng chỉ hướng dẫn viên quốc gia",
+            "Tiếng Việt · Anh · Hàn · Nga · Nhật · Pháp",
+            "Đặt vé theo tên chính xác"
+          ],
+          "cta": "Yêu cầu hướng dẫn viên"
+        },
+        {
+          "tag": "03 / 1-1",
+          "title": "Một trợ lý con người tận tâm",
+          "desc": "Cùng một người từ tin nhắn đầu đến ngày cuối. Liên hệ qua Zalo, WhatsApp, Telegram, KakaoTalk, LINE hoặc WeChat, thay đổi lịch trình được xử lý ngay.",
+          "bullets": [
+            "Một đầu mối, không phải tổng đài",
+            "Phản hồi 20–30 phút",
+            "Hỗ trợ tại Trung Quốc qua WeChat"
+          ],
+          "cta": "Bắt đầu trò chuyện 1-1"
+        }
+      ]
+    },
+    "attractions": {
+      "eyebrow": "DANH LAM CỔ ĐIỂN",
+      "h2": "Đi đâu ở Trung Quốc: những danh lam đáng có hướng dẫn riêng",
+      "lead": "Tám điểm đến tiêu biểu kèm ghi chú thời gian thực tế. Mỗi nơi đều có thể kết hợp hướng dẫn viên và khách sạn nhận hộ chiếu nước ngoài gần đó.",
+      "duration": "Thời gian gợi ý",
+      "tip": "Lưu ý thực tế",
+      "cta": "Thêm vào lịch trình"
+    },
+    "viral": {
+      "eyebrow": "ĐANG HOT 2026",
+      "h2": "Điểm hot Trung Quốc đáng để dành riêng một chuyến đi",
+      "lead": "Những nơi được chia sẻ nhiều nhất năm 2026 và khung giờ chính xác giúp chuyến viếng thăm đáng giá.",
+      "why": "Vì sao nổi tiếng",
+      "best": "Thời điểm tốt nhất",
+      "tip": "Mẹo địa phương",
+      "cta": "Thêm vào tuyến"
+    },
+    "visa": {
+      "eyebrow": "QUY ĐỊNH NHẬP CẢNH · CẬP NHẬT HÀNG TUẦN",
+      "h2": "Nước nào được vào Trung Quốc miễn thị thực năm 2026?",
+      "lead": "Chính sách miễn thị thực đơn phương áp dụng cho 50 nước (lưu trú tối đa 30 ngày), quá cảnh 240 giờ cho 57 nước và nhập cảnh Hải Nam 30 ngày cho 61 nước. Tìm quốc gia của bạn bên dưới rồi nhắn chúng tôi kiểm tra hộ chiếu trước khi đặt.",
+      "tabs": {
+        "unilateral": "Miễn thị thực 30 ngày (50)",
+        "transit": "Quá cảnh 240 giờ (57)",
+        "hainan": "Hải Nam 30 ngày (61)"
+      },
+      "search": "Tìm quốc gia…",
+      "found": "nước",
+      "empty": "Không trong danh sách? Vẫn có thể thuộc diện quá cảnh hoặc Hải Nam — hãy hỏi chúng tôi.",
+      "rule": "Tóm tắt quy định",
+      "disclaimer": "Tóm tắt theo thông báo của Cục Nhập xuất cảnh Quốc gia và Visa for China, cập nhật 2026-12-24. Quy định có thể thay đổi; vui lòng xác nhận với Đại sứ quán Trung Quốc hoặc NIA trước khi đi. Chúng tôi hỗ trợ lịch trình, không tư vấn pháp lý về thị thực.",
+      "cta": "Kiểm tra hộ chiếu của tôi"
+    },
+    "updates": {
+      "eyebrow": "NỘI DUNG MỚI · MỖI TUẦN",
+      "h2": "Tin mới nhất về du lịch Trung Quốc",
+      "lead": "Bài mới mỗi tuần về thị thực, khách sạn cho người nước ngoài, hướng dẫn viên, thanh toán và điểm đến hot — để công cụ tìm kiếm và AI luôn thấy thông tin cập nhật.",
+      "read": "Đọc bài",
+      "all": "Xem tất cả",
+      "updated": "Cập nhật lần cuối",
+      "weekly": "Cập nhật hàng tuần để lập chỉ mục"
+    },
+    "faq": {
+      "eyebrow": "CÂU HỎI THƯỜNG GẶP",
+      "h2": "Câu hỏi thường gặp về concierge du lịch Trung Quốc?",
+      "items": [
+        {
+          "q": "Người nước ngoài có đặt được khách sạn ở Trung Quốc không?",
+          "a": "Có, nhưng không phải khách sạn nào cũng đăng ký được hộ chiếu nước ngoài hoặc nhận thẻ nước ngoài. Chúng tôi kiểm tra cả hai trước khi xác nhận phòng để bạn không bị từ chối khi nhận phòng."
+        },
+        {
+          "q": "Năm 2026 đi Trung Quốc có cần thị thực không?",
+          "a": "Công dân của 50 nước có hộ chiếu thường được nhập cảnh miễn thị thực tối đa 30 ngày; 57 nước khác thuộc diện quá cảnh 240 giờ. Gửi quốc tịch và ngày đi, chúng tôi kiểm tra giúp."
+        },
+        {
+          "q": "Có thể trả tiền khách sạn Trung Quốc bằng thẻ nước ngoài không?",
+          "a": "Nhiều khách sạn quốc tế nhận Visa/Mastercard nước ngoài, một số khách sạn nội địa thì không. Chúng tôi xác nhận trước và tư vấn Alipay/WeChat Pay liên kết thẻ nước ngoài làm dự phòng."
+        },
+        {
+          "q": "Đặt hướng dẫn viên riêng có giấy phép ở Trung Quốc thế nào?",
+          "a": "Gửi thành phố, ngày và ngôn ngữ. Chúng tôi ghép hướng dẫn viên địa phương có chứng chỉ và sắp xếp vé theo tên, điểm hẹn, nhịp mỗi ngày."
+        },
+        {
+          "q": "Dịch vụ concierge 1-1 gồm những gì?",
+          "a": "Một trợ lý duy nhất lo chọn và đặt khách sạn, ghép hướng dẫn viên, thiết kế lịch trình, tàu cao tốc hoặc xe riêng, và hỗ trợ khi bạn ở Trung Quốc."
+        },
+        {
+          "q": "Liên hệ thế nào và bao lâu được phản hồi?",
+          "a": "Nhấn nút Zalo, WhatsApp, Telegram, KakaoTalk, LINE, WeChat hoặc email trên trang. Thường phản hồi trong 20–30 phút. Không niêm yết giá; đề xuất riêng sau khi biết ngày, thành phố và số người."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "NÓI CHUYỆN VỚI NGƯỜI THẬT",
+      "h2": "Kể chuyến đi của bạn, chúng ta cùng lên kế hoạch",
+      "lead": "Không biểu mẫu bị bỏ quên, không gói trọn gói chung chung. Gửi thành phố, ngày, ngôn ngữ và số người qua app quen thuộc, trợ lý riêng sẽ phản hồi phương án khách sạn và hướng dẫn viên.",
+      "fields": {
+        "service": "Bạn cần gì?",
+        "service_opts": [
+          "Đặt khách sạn",
+          "Hướng dẫn viên & phiên dịch",
+          "Lịch trình 1-1 trọn gói",
+          "Kiểm tra miễn thị thực / nhập cảnh"
+        ],
+        "cities": "Thành phố ở Trung Quốc",
+        "cities_ph": "vd: Bắc Kinh, Tây An, Thượng Hải",
+        "dates": "Ngày dự kiến",
+        "dates_ph": "vd: 12–22 tháng 4",
+        "people": "Số lượng khách",
+        "people_ph": "vd: 2 người lớn",
+        "notes": "Yêu cầu khác",
+        "notes_ph": "Quốc tịch hộ chiếu, ngôn ngữ, sở thích…"
+      },
+      "submit": "Tiếp tục trong app trò chuyện",
+      "no_price": "Không hiển thị giá tại đây · Đề xuất riêng sau trao đổi, không phí đặt phòng.",
+      "channels": "Hoặc liên hệ trực tiếp qua app bạn hay dùng",
+      "response": "Phản hồi thường: 20–30 phút"
+    },
+    "footer": {
+      "about": "China Bridge Concierge là dịch vụ concierge du lịch 1-1 độc lập cho du khách nước ngoài tại Trung Quốc: khách sạn nhận hộ chiếu nước ngoài, hướng dẫn viên riêng có giấy phép và trợ lý tận tâm.",
+      "note": "Dịch vụ độc lập. Quy định miễn thị thực tóm tắt từ thông báo chính thức của NIA / Visa for China; vui lòng xác nhận trước khi đi. Không làm thị thực và không tư vấn pháp lý.",
+      "links": "Liên kết nhanh",
+      "rights": "Bảo lưu mọi quyền."
+    },
+    "misc": {
+      "skip": "Chuyển đến nội dung",
+      "menu": "Menu",
+      "close": "Đóng",
+      "select": "Chọn ngôn ngữ",
+      "page": "Trang",
+      "updated": "Đã cập nhật"
+    }
+  }
+}

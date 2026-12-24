@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-24",
+  "baseline": "conversion-focused long-tail",
+  "languages": {
+    "en": {
+      "title": "Private China Guide & Foreigner-Friendly Hotels | 1-on-1 Concierge",
+      "description": "Book foreign passport-friendly hotels in China, licensed private guides & interpreters, and a dedicated 1-on-1 concierge. Chat with us on WhatsApp for a tailored plan.",
+      "keywords": "hotels in China for foreigners, foreign passport friendly hotels China, private China guide, licensed tour guide China, China travel concierge, 1-on-1 China trip planner, book hotel China with foreign credit card, China visa free 2026"
+    },
+    "zh": {
+      "title": "中国私人导游与外宾友好酒店预订 | 一对一旅行管家",
+      "description": "为赴华外籍旅客提供可登记外国护照的酒店预订、持证私人导游与翻译、一对一真人管家服务。添加微信或 WhatsApp 沟通获取专属行程，不展示价格、不收预订手续费。",
+      "keywords": "外宾可入住酒店, 外国护照登记酒店, 中国私人导游, 持证导游翻译, 赴华一对一管家, 2026中国免签国家, 免签来华攻略"
+    },
+    "ko": {
+      "title": "중국 개인 가이드 & 외국인 여권 등록 호텔 예약 | 1:1 전담 컨시어지",
+      "description": "외국인 여권 등록이 가능한 중국 호텔 예약, 공인 개인 가이드·통역, 1:1 전담 담당자 서비스. 카카오톡·WhatsApp으로 상담 후 맞춤 여행안내 — 가격 미표시, 예약 수수료 없음.",
+      "keywords": "중국 호텔 예약 외국인, 외국인 여권 등록 호텔, 중국 개인 가이드, 중국 공인 가이드, 중국 무비자 2026, 중국 1:1 여행 컨시어지, 상하이 베이징 호텔"
+    },
+    "ru": {
+      "title": "Частный гид в Китае и отели для иностранцев | Личный консьерж 1-на-1",
+      "description": "Отели Китая с регистрацией иностранного паспорта, лицензированные частные гиды и переводчики, персональный консьерж 1-на-1. Напишите в Telegram или WhatsApp за индивидуальным планом — без комиссии за бронь.",
+      "keywords": "отели Китая для иностранцев, частный гид Китай, гид русскоязычный Китай, Китай без визы 2026, бронь отеля Китай паспорт, персональный консьерж Китай"
+    },
+    "ja": {
+      "title": "中国の個人ガイド＆外国人パスポート対応ホテル予約 | 1on1コンシェルジュ",
+      "description": "外国人パスポート登録可能ホテル、公認個人ガイド・通訳、専属1on1コンシェルジュ。LINE・WhatsAppでご相談後オリジナル行程をご提案 — 料金非掲載、予約手数料なし。",
+      "keywords": "中国 ホテル 予約 外国人, 外国人パスポート 登録 ホテル 中国, 中国 個人ガイド, 中国 公認ガイド 日本語, 中国 ノービザ 2026, 中国 1on1 コンシェルジュ"
+    },
+    "fr": {
+      "title": "Guide privé en Chine & hôtels acceptant les passeports étrangers | Concierge 1-à-1",
+      "description": "Réservez des hôtels en Chine acceptant les passeports étrangers et les cartes émises à l'étranger, un guide privé agréé francophone et un concierge humain dédié. Écrivez-nous sur WhatsApp pour un programme sur mesure, sans frais de réservation.",
+      "keywords": "hôtels en Chine pour étrangers, hôtel passeport étranger Chine, guide privé Chine, guide francophone Chine, Chine sans visa 2026, concierge Chine 1 à 1"
+    },
+    "es": {
+      "title": "Guía privada en China y hoteles para pasaportes extranjeros | Concierge 1 a 1",
+      "description": "Reserva hoteles en China que registran pasaportes extranjeros y aceptan tarjetas internacionales, guías privados con licencia y un concierge humano dedicado. Escríbenos por WhatsApp para un plan a medida, sin comisión de reserva.",
+      "keywords": "hoteles en China para extranjeros, hotel pasaporte extranjero China, guía privado China, guía hispanohablante China, China sin visado 2026, concierge China 1 a 1"
+    },
+    "de": {
+      "title": "Privatguide in China & Hotels für ausländische Pässe | 1-zu-1 Concierge",
+      "description": "Hotels in China mit Registrierung ausländischer Pässe und Auslandskarten, lizenzierte Privatguides und ein persönlicher 1-zu-1 Concierge. Schreiben Sie uns via WhatsApp für einen maßgeschneiderten Plan — ohne Buchungsgebühr.",
+      "keywords": "Hotels in China für Ausländer, Hotel ausländischer Pass China, Privatguide China, deutschsprachiger Guide China, China visumfrei 2026, Concierge China 1 zu 1"
+    },
+    "th": {
+      "title": "ไกด์ส่วนตัวจีน & โรงแรมที่รับพาสปอร์ตต่างชาติ | คอนเซียร์จ 1 ต่อ 1",
+      "description": "จองโรงแรมในจีนที่ลงทะเบียนพาสปอร์ตต่างชาติและรับบัตรต่างประเทศ ไกด์ส่วนตัวมีใบอนุญาต และผู้ดูแลส่วนตัว 1 ต่อ 1 แชทผ่าน LINE หรือ WhatsApp เพื่อรับแผนเฉพาะคุณ ไม่มีค่าธรรมเนียมจอง",
+      "keywords": "โรงแรมจีนสำหรับชาวต่างชาติ, ไกด์ส่วนตัวจีน, ไกด์ภาษาไทยจีน, จีนไม่ต้องขอวีซ่า 2026, คอนเซียร์จจีน 1 ต่อ 1"
+    },
+    "vi": {
+      "title": "Hướng dẫn viên riêng tại Trung Quốc & khách sạn nhận hộ chiếu nước ngoài | Concierge 1-1",
+      "description": "Đặt khách sạn tại Trung Quốc nhận đăng ký hộ chiếu nước ngoài và thẻ quốc tế, hướng dẫn viên riêng có giấy phép, trợ lý 1-1 tận tâm. Nhắn Zalo hoặc WhatsApp để nhận kế hoạch riêng, không phí đặt phòng.",
+      "keywords": "khách sạn Trung Quốc cho người nước ngoài, khách sạn nhận hộ chiếu nước ngoài Trung Quốc, hướng dẫn viên riêng Trung Quốc, Trung Quốc miễn thị thực 2026, concierge Trung Quốc 1-1"
+    },
+    "ar": {
+      "title": "مرشد سياحي خاص في الصين وفناديق تقبل جوازات الأجانب | خدمة شخصية 1 إلى 1",
+      "description": "احجز فنادق في الصين تسجّل جوازات الأجانب وتقبل البطاقات الدولية، مع مرشد سياحي مرخّص وخدمة مرافقة شخصية 1 إلى 1. تواصل عبر واتساب لخطة مخصّصة دون رسوم حجز.",
+      "keywords": "فنادق الصين للأجانب, فندق يقبل جواز أجنبي الصين, مرشد سياحي خاص الصين, مرشد عربي الصين, الصين بدون تأشيرة 2026, خدمة شخصية الصين"
+    },
+    "pt": {
+      "title": "Guia privado na China e hotéis para passaportes estrangeiros | Concierge 1 a 1",
+      "description": "Reserve hotéis na China que registram passaportes estrangeiros e aceitam cartões internacionais, guias privados licenciados e um concierge humano dedicado. Fale pelo WhatsApp para um plano sob medida, sem taxa de reserva.",
+      "keywords": "hotéis na China para estrangeiros, hotel passaporte estrangeiro China, guia privado China, guia lusófono China, China sem visto 2026, concierge China 1 a 1"
+    },
+    "it": {
+      "title": "Guida privata in Cina e hotel per passaporti stranieri | Concierge 1 a 1",
+      "description": "Prenota hotel in Cina che registrano passaporti stranieri e accettano carte internazionali, guide private con licenza e un concierge umano dedicato. Scrivici su WhatsApp per un piano su misura, senza commissioni.",
+      "keywords": "hotel in Cina per stranieri, hotel passaporto straniero Cina, guida privata Cina, guida italiana Cina, Cina senza visto 2026, concierge Cina 1 a 1"
+    }
+  }
+}

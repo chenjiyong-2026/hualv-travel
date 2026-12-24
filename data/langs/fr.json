@@ -1,0 +1,191 @@
+{
+  "dir": "ltr",
+  "tdk": {
+    "title": "Guide privé en Chine & hôtels acceptant les passeports étrangers | Concierge 1-à-1",
+    "description": "Réservez des hôtels en Chine acceptant les passeports étrangers et les cartes émises à l'étranger, un guide privé agréé francophone et un concierge humain dédié. Écrivez-nous sur WhatsApp pour un programme sur mesure, sans frais de réservation.",
+    "keywords": "hôtels en Chine pour étrangers, hôtel passeport étranger Chine, guide privé Chine, guide francophone Chine, Chine sans visa 2026, concierge Chine 1 à 1"
+  },
+  "ui": {
+    "nav": {
+      "services": "Services",
+      "attractions": "Sites",
+      "viral": "Lieux viraux",
+      "visa": "Sans visa",
+      "updates": "Actualités",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "chat": "Échanger 1-à-1"
+    },
+    "lang": {
+      "label": "Langue",
+      "aria": "Changer de langue",
+      "current": "Français"
+    },
+    "hero": {
+      "eyebrow": "CONCIERGE 1-À-1 POUR VOYAGEURS ÉTRANGERS EN CHINE",
+      "h1": "Guide privé en Chine et hôtels qui acceptent votre passeport",
+      "lead": "China Bridge Concierge est un service de conciergerie 1-à-1 pour les voyageurs étrangers en Chine. Nous réservons des hôtels acceptant l'enregistrement des passeports étrangers et les cartes bancaires internationales, des guides privés agréés et un interlocuteur humain unique du premier message au retour — sans frais de réservation ni prix affichés en ligne.",
+      "cta_primary": "Écrire sur WhatsApp",
+      "cta_secondary": "Décrire mon voyage",
+      "trust": [
+        "Enregistrement passeport étranger vérifié",
+        "Guides privés agréés",
+        "Réponse en 20–30 min",
+        "Aucun frais de réservation"
+      ],
+      "badge": "Aucun prix en ligne · Proposition sur mesure après échange"
+    },
+    "services": {
+      "eyebrow": "CE QUE NOUS ORGANISONS",
+      "h2": "Trois choses qui rendent la Chine simple pour les étrangers",
+      "lead": "Un seul assistant coordonne tout votre séjour : vous n'avez plus à gérer seul les règles d'enregistrement, les limites de paiement ou la barrière de la langue.",
+      "cards": [
+        {
+          "tag": "01 / HÔTEL",
+          "title": "Réservation d'hôtels pour étrangers",
+          "desc": "Nous ne sélectionnons que des hôtels confirmant l'enregistrement du passeport étranger et l'acceptation des Visa/Mastercard émis à l'étranger, et réservons à votre nom — plus de refus à l'accueil.",
+          "bullets": [
+            "Enregistrement passeport vérifié avant réservation",
+            "Carte internationale acceptée confirmée",
+            "Pékin · Shanghai · Xi'an · Chengdu · Guilin et plus"
+          ],
+          "cta": "Demander une sélection d'hôtels"
+        },
+        {
+          "tag": "02 / GUIDE",
+          "title": "Guides privés agréés & interprètes",
+          "desc": "Un guide local certifié qui parle votre langue, suit votre rythme et évite les arrêts shopping. De la Cité interdite à Zhangjiajie, billets et commentaires inclus.",
+          "bullets": [
+            "Certificat national de guide",
+            "Français · anglais · coréen · russe · japonais",
+            "Billets nominatifs réservés"
+          ],
+          "cta": "Demander un guide privé"
+        },
+        {
+          "tag": "03 / 1-À-1",
+          "title": "Un concierge humain dédié",
+          "desc": "Une seule personne du premier message au dernier jour. WhatsApp, KakaoTalk, Telegram, LINE, Zalo ou WeChat : chaque changement est coordonnée immédiatement.",
+          "bullets": [
+            "Un interlocuteur unique, pas un centre d'appels",
+            "Réponse en 20–30 minutes",
+            "Assistance en Chine via WeChat"
+          ],
+          "cta": "Démarrer un échange 1-à-1"
+        }
+      ]
+    },
+    "attractions": {
+      "eyebrow": "SITES INCONTOURNABLES",
+      "h2": "Où aller en Chine : les monuments à voir avec un guide privé",
+      "lead": "Huit destinations majeures avec des conseils pratiques de timing. Chaque site peut être associé à un guide agréé et à un hôtel acceptant les passeports étrangers.",
+      "duration": "Durée conseillée",
+      "tip": "Conseil pratique",
+      "cta": "Ajouter à mon programme"
+    },
+    "viral": {
+      "eyebrow": "TENDANCES 2026",
+      "h2": "Les lieux viraux en Chine qui méritent un détour",
+      "lead": "Les endroits les plus partagés par les voyageurs en 2026 — et la fenêtre horaire exacte qui fait toute la différence.",
+      "why": "Pourquoi c'est populaire",
+      "best": "Meilleur moment",
+      "tip": "Conseil local",
+      "cta": "Ajouter à l'itinéraire"
+    },
+    "visa": {
+      "eyebrow": "RÈGLES D'ENTRÉE · MISE À JOUR HEBDOMADAIRE",
+      "h2": "Quels pays peuvent entrer en Chine sans visa en 2026 ?",
+      "lead": "La dispense unilatérale de visa couvre 50 pays (séjour jusqu'à 30 jours), le transit 240 heures sans visa 57 pays, et l'entrée à Hainan 30 jours 61 pays. Recherchez votre pays ci-dessous, puis confirmez votre cas avec nous avant de réserver.",
+      "tabs": {
+        "unilateral": "Sans visa 30 j (50)",
+        "transit": "Transit 240 h (57)",
+        "hainan": "Hainan 30 j (61)"
+      },
+      "search": "Rechercher un pays…",
+      "found": "pays",
+      "empty": "Absent de la liste ? Le transit ou Hainan peut s'appliquer — demandez-nous de vérifier.",
+      "rule": "Résumé de la règle",
+      "disclaimer": "Résumé fondé sur les avis de l'Administration nationale de l'immigration et de Visa for China, mis à jour le 2026-12-24. Les règles peuvent évoluer : vérifiez auprès de l'ambassade de Chine ou de la NIA avant de partir. Nous assistons l'itinéraire, sans conseil juridique sur les visas.",
+      "cta": "Vérifier mon éligibilité"
+    },
+    "updates": {
+      "eyebrow": "CONTENU FRAIS · CHAQUE SEMAINE",
+      "h2": "Dernières actualités voyage en Chine",
+      "lead": "Nouveaux articles chaque semaine sur les visas, les hôtels pour étrangers, les guides privés, les paiements et les destinations tendance — pour que moteurs de recherche et IA disposent toujours d'informations à jour.",
+      "read": "Lire l'article",
+      "all": "Toutes les actualités",
+      "updated": "Dernière mise à jour",
+      "weekly": "Mis à jour chaque semaine pour l'indexation"
+    },
+    "faq": {
+      "eyebrow": "QUESTIONS FRÉQUENTES",
+      "h2": "Questions fréquentes sur notre conciergerie en Chine?",
+      "items": [
+        {
+          "q": "Un titulaire de passeport étranger peut-il réserver un hôtel en Chine ?",
+          "a": "Oui, mais tous les hôtels ne sont pas équipés pour enregistrer un passeport étranger ou accepter une carte émise à l'étranger. Nous vérifions les deux points avant de confirmer votre chambre."
+        },
+        {
+          "q": "Ai-je besoin d'un visa pour la Chine en 2026 ?",
+          "a": "Les ressortissants de 50 pays titulaires d'un passeport ordinaire peuvent entrer sans visa jusqu'à 30 jours ; 57 autres pays bénéficient du transit 240 heures. Indiquez-nous votre nationalité et vos dates."
+        },
+        {
+          "q": "Puis-je payer un hôtel chinois avec une carte étrangère ?",
+          "a": "De nombreux hôtels internationaux acceptent Visa/Mastercard étrangères, certains établissements locaux non. Nous confirmons le mode de paiement et recommandons Alipay/WeChat Pay lié à une carte étrangère en secours."
+        },
+        {
+          "q": "Comment réserver un guide privé agréé en Chine ?",
+          "a": "Indiquez villes, dates et langue : nous vous mettons en relation avec un guide certifié et coordonnons billets nominatifs, point de rendez-vous et rythme quotidien."
+        },
+        {
+          "q": "Que comprend le service de conciergerie 1-à-1 ?",
+          "a": "Un même interlocuteur gère la sélection et la coordination des hôtels, le guide, le programme, les trains à grande vitesse ou chauffeur, et l'assistance sur place en Chine."
+        },
+        {
+          "q": "Comment vous contacter et quel est le délai de réponse ?",
+          "a": "Utilisez les boutons WhatsApp, KakaoTalk, Telegram, LINE, Zalo, WeChat ou e-mail de cette page. Réponse habituelle en 20–30 minutes. Aucun prix en ligne : proposition sur mesure après échange, sans frais de réservation."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "PARLEZ À UNE VRAIE PERSONNE",
+      "h2": "Décrivez votre voyage, construisons le programme ensemble",
+      "lead": "Ni formulaire sans réponse, ni forfait générique. Envoyez vos villes, dates, langues et nombre de voyageurs dans votre application habituelle : un assistant dédié vous répond avec une sélection d'hôtels et de guides.",
+      "fields": {
+        "service": "De quoi avez-vous besoin ?",
+        "service_opts": [
+          "Réservation d'hôtel",
+          "Guide privé & interprète",
+          "Programme complet 1-à-1",
+          "Vérification sans visa"
+        ],
+        "cities": "Villes en Chine",
+        "cities_ph": "ex. Pékin, Xi'an, Shanghai",
+        "dates": "Dates approximatives",
+        "dates_ph": "ex. 12–22 avril",
+        "people": "Voyageurs",
+        "people_ph": "ex. 2 adultes",
+        "notes": "Autres précisions",
+        "notes_ph": "Nationalité du passeport, langues, centres d'intérêt…"
+      },
+      "submit": "Continuer dans mon appli de chat",
+      "no_price": "Aucun prix affiché ici · Proposition sur mesure après échange, sans frais de réservation.",
+      "channels": "Ou contactez-nous directement sur votre application",
+      "response": "Réponse habituelle : 20–30 min"
+    },
+    "footer": {
+      "about": "China Bridge Concierge est un service indépendant de conciergerie 1-à-1 pour voyageurs étrangers en Chine : hôtels acceptant les passeports étrangers, guides privés agréés et assistant humain dédié.",
+      "note": "Service indépendant. Les règles de dispense de visa sont résumées d'après les avis officiels de la NIA / Visa for China ; vérifiez toujours avant le départ. Nous ne délivrons ni visas ni conseils juridiques.",
+      "links": "Liens rapides",
+      "rights": "Tous droits réservés."
+    },
+    "misc": {
+      "skip": "Aller au contenu",
+      "menu": "Menu",
+      "close": "Fermer",
+      "select": "Choisir la langue",
+      "page": "Page",
+      "updated": "Mis à jour"
+    }
+  }
+}

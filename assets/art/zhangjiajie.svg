@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#e2e8e6"/><stop offset="1" stop-color="#a8bdbc"/></linearGradient><radialGradient id="h"><stop offset="0" stop-color="#fff6ec" stop-opacity=".85"/><stop offset="1" stop-color="#fff6ec" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="520" fill="url(#g)"/>
+<circle cx="620" cy="130" r="190" fill="url(#h)"/>
+<circle cx="620" cy="130" r="46" fill="#fff6ec" opacity=".72"/>
+<path d="M0 450 Q200 380 400 430 T800 400 V520 H0Z" fill="#45605d" opacity=".25"/>
+<path d="M90 520 V220 Q114.0 170 138 220 V520Z" fill="#45605d" opacity=".6"/>
+<path d="M170 520 V130 Q201.0 80 232 130 V520Z" fill="#45605d" opacity=".6"/>
+<path d="M270 520 V250 Q292.0 200 314 250 V520Z" fill="#45605d" opacity=".6"/>
+<path d="M350 520 V90 Q385.0 40 420 90 V520Z" fill="#45605d" opacity=".6"/>
+<path d="M460 520 V180 Q486.0 130 512 180 V520Z" fill="#45605d" opacity=".6"/>
+<path d="M550 520 V120 Q583.0 70 616 120 V520Z" fill="#45605d" opacity=".6"/>
+<path d="M650 520 V220 Q674.0 170 698 220 V520Z" fill="#45605d" opacity=".6"/>
+<path d="M0 480 H800 V520 H0Z" fill="#45605d" opacity=".75"/>
+</svg>

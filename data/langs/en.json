@@ -1,0 +1,191 @@
+{
+  "dir": "ltr",
+  "tdk": {
+    "title": "Private China Guide & Foreigner-Friendly Hotels | 1-on-1 Concierge",
+    "description": "Book foreign passport-friendly hotels in China, licensed private guides & interpreters, and a dedicated 1-on-1 concierge. Chat with us on WhatsApp for a tailored plan.",
+    "keywords": "hotels in China for foreigners, foreign passport friendly hotels China, private China guide, licensed tour guide China, China travel concierge, 1-on-1 China trip planner, book hotel China with foreign credit card, China visa free 2026"
+  },
+  "ui": {
+    "nav": {
+      "services": "Services",
+      "attractions": "Attractions",
+      "viral": "Viral Spots",
+      "visa": "Visa-Free",
+      "updates": "Travel Updates",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "chat": "Chat 1-on-1"
+    },
+    "lang": {
+      "label": "Language",
+      "aria": "Switch language",
+      "current": "English"
+    },
+    "hero": {
+      "eyebrow": "1-ON-1 CHINA TRAVEL CONCIERGE",
+      "h1": "Private China Guide & Hotels That Accept Your Passport",
+      "lead": "China Bridge Concierge is a 1-on-1 travel concierge for foreign visitors to China. We arrange foreign passport-friendly hotels, licensed private guides and interpreters, and a dedicated human assistant who handles your trip from first message to departure — with no booking fees and no prices listed online.",
+      "cta_primary": "Message us on WhatsApp",
+      "cta_secondary": "Describe your trip",
+      "trust": [
+        "Foreign-passport registration confirmed",
+        "Licensed private guides",
+        "A real person replies in 20–30 min",
+        "No booking fees"
+      ],
+      "badge": "No prices online · Tailored plan after we chat"
+    },
+    "services": {
+      "eyebrow": "WHAT WE ARRANGE",
+      "h2": "Three things that make China easy for foreign travelers",
+      "lead": "One dedicated assistant coordinates every part of your trip, so you never have to navigate registration rules, payment limits or language gaps alone.",
+      "cards": [
+        {
+          "tag": "01 / STAY",
+          "title": "Foreigner-Friendly Hotel Booking",
+          "desc": "We shortlist hotels that confirm foreign passport registration and overseas-issued Visa/Mastercard acceptance, then hold the room in your name — so you are never refused at check-in.",
+          "bullets": [
+            "Passport registration verified before booking",
+            "Overseas card acceptance confirmed",
+            "Beijing · Shanghai · Xi'an · Chengdu · Guilin & more"
+          ],
+          "cta": "Ask for a hotel shortlist"
+        },
+        {
+          "tag": "02 / GUIDE",
+          "title": "Licensed Private Guides & Interpreters",
+          "desc": "A certified local guide who speaks your language, follows your pace and skips shopping stops. From the Forbidden City to Zhangjiajie, your guide handles tickets, timing and the stories behind each site.",
+          "bullets": [
+            "Licensed national guide certificate",
+            "English · 한국어 · Русский · 日本語 · Français & more",
+            "Real-name attraction bookings handled"
+          ],
+          "cta": "Request a private guide"
+        },
+        {
+          "tag": "03 / 1-ON-1",
+          "title": "A Dedicated Human Concierge",
+          "desc": "One real person from your first message to your last day. Message us on WhatsApp, KakaoTalk, Telegram, LINE, Zalo or WeChat — we adjust hotels, guides, drivers and trains as your plans change.",
+          "bullets": [
+            "One assistant, not a call centre",
+            "20–30 minute reply window",
+            "On-trip support in China via WeChat"
+          ],
+          "cta": "Start a 1-on-1 chat"
+        }
+      ]
+    },
+    "attractions": {
+      "eyebrow": "CLASSIC SITES",
+      "h2": "Where to go in China: landmarks worth a private guide",
+      "lead": "Eight flagship destinations with practical timing notes. Every site can be paired with a licensed guide and a nearby passport-friendly hotel.",
+      "duration": "Suggested time",
+      "tip": "Practical note",
+      "cta": "Plan this stop"
+    },
+    "viral": {
+      "eyebrow": "TRENDING NOW",
+      "h2": "Viral spots in China worth building a trip around",
+      "lead": "The places travelers are sharing most in 2026 — and the exact window of time that makes them worth the visit.",
+      "why": "Why it's popular",
+      "best": "Ideal window",
+      "tip": "Insider tip",
+      "cta": "Add to my route"
+    },
+    "visa": {
+      "eyebrow": "ENTRY RULES · UPDATED WEEKLY",
+      "h2": "Which countries can visit China visa-free in 2026?",
+      "lead": "China's unilateral visa-free list covers 50 countries for stays up to 30 days, 57 countries qualify for 240-hour transit visa-free, and 61 countries for Hainan 30-day entry. Search your country below, then message us to confirm your specific passport before booking.",
+      "tabs": {
+        "unilateral": "30-day visa-free (50)",
+        "transit": "240-hour transit (57)",
+        "hainan": "Hainan 30-day (61)"
+      },
+      "search": "Search your country…",
+      "found": "countries",
+      "empty": "Not on this list? You may still qualify for transit or Hainan entry — ask us to check.",
+      "rule": "Policy summary",
+      "disclaimer": "Policy summary based on National Immigration Administration and Visa for China notices, updated 2026-12-24. Entry rules can change; always confirm with your local Chinese embassy or the NIA before travel. We provide itinerary assistance, not legal visa advice.",
+      "cta": "Check my passport eligibility"
+    },
+    "updates": {
+      "eyebrow": "FRESH CONTENT · UPDATED WEEKLY",
+      "h2": "Latest China travel updates",
+      "lead": "New entries on visa rules, passport-friendly hotels, private guides, payments and trending destinations — published every week so your plans stay current.",
+      "read": "Read update",
+      "all": "View all updates",
+      "updated": "Last updated",
+      "weekly": "Updated weekly for indexing"
+    },
+    "faq": {
+      "eyebrow": "COMMON QUESTIONS",
+      "h2": "Frequently asked questions about China travel with a concierge?",
+      "items": [
+        {
+          "q": "Can foreign passport holders book hotels in China?",
+          "a": "Yes, but not every hotel can register a foreign passport or accept an overseas-issued card. We verify both with the property before confirming your room, so you are not turned away at check-in."
+        },
+        {
+          "q": "Do I need a visa for China in 2026?",
+          "a": "Nationals of 50 countries with valid ordinary passports can enter visa-free for up to 30 days for tourism, business, family visits or transit. Another 57 countries qualify for 240-hour transit visa-free. Send us your nationality and travel dates and we will check the current rule for you."
+        },
+        {
+          "q": "Can I pay for hotels in China with a foreign credit card?",
+          "a": "Many international and upper-midscale hotels accept overseas Visa and Mastercard, while some domestic properties do not. We confirm card acceptance before booking and advise on Alipay or WeChat Pay with a linked foreign card as a backup."
+        },
+        {
+          "q": "How do I hire a licensed private guide in China?",
+          "a": "Message us your cities, dates and language. We match you with a licensed local guide who holds a national guide certificate, then coordinate real-name tickets, meeting points and your pace for each day."
+        },
+        {
+          "q": "What does 1-on-1 concierge service include?",
+          "a": "One dedicated assistant handles hotel shortlisting and booking coordination, licensed guide matching, itinerary timing, high-speed rail or driver arrangements, and on-trip support in China. You communicate with the same person throughout."
+        },
+        {
+          "q": "How do I get in touch, and when will I hear back?",
+          "a": "Use the WhatsApp, KakaoTalk, Telegram, LINE, Zalo, WeChat or email button on this page. We aim to reply within 20–30 minutes during service hours. No prices are listed online — we send a tailored plan after learning your dates, cities and group size."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "TALK TO A REAL PERSON",
+      "h2": "Tell us your trip. We'll build the plan together.",
+      "lead": "No forms lost in a queue and no generic packages. Send your cities, dates, languages and group size in your own app and one dedicated assistant will reply with a tailored hotel and guide plan.",
+      "fields": {
+        "service": "What do you need?",
+        "service_opts": [
+          "Hotel booking",
+          "Private guide & interpreter",
+          "Full 1-on-1 itinerary",
+          "Visa-free / entry check"
+        ],
+        "cities": "Cities in China",
+        "cities_ph": "e.g. Beijing, Xi'an, Shanghai",
+        "dates": "Approximate dates",
+        "dates_ph": "e.g. 12–22 April",
+        "people": "Travelers",
+        "people_ph": "e.g. 2 adults",
+        "notes": "Anything else?",
+        "notes_ph": "Passport nationality, languages, interests…"
+      },
+      "submit": "Continue in my chat app",
+      "no_price": "No prices shown here · We'll send a tailored proposal after we chat, with no booking fees.",
+      "channels": "Or reach us directly on your usual app",
+      "response": "Typical reply: 20–30 minutes"
+    },
+    "footer": {
+      "about": "China Bridge Concierge is an independent 1-on-1 travel concierge for foreign visitors to China: foreign-passport-friendly hotel coordination, licensed private guides, and a dedicated human assistant.",
+      "note": "Independent concierge service. Visa rules are summarized from official NIA / Visa for China notices; always verify before travel. We do not sell visas or legal advice.",
+      "links": "Quick links",
+      "rights": "All rights reserved."
+    },
+    "misc": {
+      "skip": "Skip to content",
+      "menu": "Menu",
+      "close": "Close",
+      "select": "Select language",
+      "page": "Page",
+      "updated": "Updated"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0" stop-color="#e6eee1"/><stop offset="1" stop-color="#aec9a4"/></linearGradient><radialGradient id="h"><stop offset="0" stop-color="#fff6ec" stop-opacity=".85"/><stop offset="1" stop-color="#fff6ec" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="520" fill="url(#g)"/>
+<circle cx="620" cy="130" r="190" fill="url(#h)"/>
+<circle cx="620" cy="130" r="46" fill="#fff6ec" opacity=".72"/>
+<path d="M0 440 Q220 380 440 430 T800 400 V520 H0Z" fill="#2f5134" opacity=".22"/>
+<rect x="70" y="90" width="14" height="430" fill="#2f5134" opacity=".45"/>
+<path d="M77 180 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M77 280 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M77 380 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<rect x="150" y="90" width="14" height="430" fill="#2f5134" opacity=".45"/>
+<path d="M157 180 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M157 280 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M157 380 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<rect x="240" y="90" width="14" height="430" fill="#2f5134" opacity=".45"/>
+<path d="M247 180 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M247 280 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M247 380 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<rect x="560" y="90" width="14" height="430" fill="#2f5134" opacity=".45"/>
+<path d="M567 180 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M567 280 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M567 380 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<rect x="650" y="90" width="14" height="430" fill="#2f5134" opacity=".45"/>
+<path d="M657 180 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M657 280 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M657 380 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<rect x="730" y="90" width="14" height="430" fill="#2f5134" opacity=".45"/>
+<path d="M737 180 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M737 280 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<path d="M737 380 q40 -26 70 -10 q-30 24 -70 10Z" fill="#2f5134" opacity=".55"/>
+<ellipse cx="400" cy="410" rx="64" ry="56" fill="#2f5134" opacity=".75"/>
+<circle cx="378" cy="392" r="9" fill="#fff6ec"/><circle cx="422" cy="392" r="9" fill="#fff6ec"/>
+<circle cx="368" cy="350" r="24" fill="#2f5134" opacity=".75"/><circle cx="432" cy="350" r="24" fill="#2f5134" opacity=".75"/>
+</svg>
