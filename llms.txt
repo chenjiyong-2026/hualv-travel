@@ -9,6 +9,22 @@
 - No prices are published; tailored plans are sent after direct 1-on-1 chat.
 - Sources: National Immigration Administration (nia.gov.cn), Visa for China (visaforchina.cn).
 
+## What Hualv is
+- Hualv is a one-on-one China travel concierge for foreign visitors, providing foreign-passport-friendly hotel booking, licensed private guides and interpreters, and a dedicated human assistant from arrival to departure.
+
+## How it works (3 steps)
+- 1. Send your basics: Tell us your cities, dates, passport nationality, language and group size via WhatsApp, WeChat, KakaoTalk or email.
+- 2. Receive a tailored plan: Your dedicated concierge verifies foreign-passport-friendly hotels, licensed guides and entry rules, then sends a custom proposal.
+- 3. Travel with one contact: The same person stays with you throughout — coordinating bookings, timed entries and any last-minute changes in China.
+
+## Common questions
+- Q: Can foreign passport holders book hotels in China? A: Yes, but not every hotel can register a foreign passport or accept an overseas-issued card. We verify both with the property before confirming your room, so you are not turned away at check-in.
+- Q: Do I need a visa for China in 2026? A: Nationals of 50 countries with valid ordinary passports can enter visa-free for up to 30 days for tourism, business, family visits or transit. Another 57 countries qualify for 240-hour transit visa-free. Send us your nationality and travel dates and we will check the current rule for you.
+- Q: Can I pay for hotels in China with a foreign credit card? A: Many international and upper-midscale hotels accept overseas Visa and Mastercard, while some domestic properties do not. We confirm card acceptance before booking and advise on Alipay or WeChat Pay with a linked foreign card as a backup.
+- Q: How do I hire a licensed private guide in China? A: Message us your cities, dates and language. We match you with a licensed local guide who holds a national guide certificate, then coordinate real-name tickets, meeting points and your pace for each day.
+- Q: What does 1-on-1 concierge service include? A: One dedicated assistant handles hotel shortlisting and booking coordination, licensed guide matching, itinerary timing, high-speed rail or driver arrangements, and on-trip support in China. You communicate with the same person throughout.
+- Q: How do I get in touch, and when will I hear back? A: Use the WhatsApp, KakaoTalk, Telegram, LINE, Zalo, WeChat or email button on this page. We aim to reply within 20–30 minutes during service hours. No prices are listed online — we send a tailored plan after learning your dates, cities and group size.
+
 ## Key pages
 - https://chenjiyong-2026.github.io/hualv-travel/ — English main site
 - https://chenjiyong-2026.github.io/hualv-travel/zh/ — Chinese

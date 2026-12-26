@@ -1,0 +1,327 @@
+{
+  "en": {
+    "definition": "Hualv is a one-on-one China travel concierge for foreign visitors, providing foreign-passport-friendly hotel booking, licensed private guides and interpreters, and a dedicated human assistant from arrival to departure.",
+    "tier": ["Most popular", "More languages", "Other languages"],
+    "direct": "Direct",
+    "visa": {
+      "h": ["Policy", "Countries", "Max stay", "Key condition"],
+      "p": ["Unilateral visa-free", "240-hour transit visa-free", "Hainan entry visa-free"],
+      "c": ["Ordinary passport; tourism, business, family or transit", "Confirmed onward ticket to a third country/region; 65 ports", "Hainan province only; excludes work and study"]
+    },
+    "eeat": {
+      "label": ["Verified sources", "Editorial desk", "Service scope"],
+      "editorial": "Reviewed by Hualv Concierge Editorial Desk · credentials and policy sources checked item by item",
+      "scope": "Independent concierge and itinerary coordination · not an official visa agency, no legal advice"
+    },
+    "howto": {
+      "eyebrow": "How it works",
+      "h2": "How do we plan your China trip in three steps?",
+      "lead": "No packages, no booking fees, no prices on the site. One real person takes it from your first message to your last day.",
+      "steps": [
+        {"t": "1. Send your basics", "d": "Tell us your cities, dates, passport nationality, language and group size via WhatsApp, WeChat, KakaoTalk or email."},
+        {"t": "2. Receive a tailored plan", "d": "Your dedicated concierge verifies foreign-passport-friendly hotels, licensed guides and entry rules, then sends a custom proposal."},
+        {"t": "3. Travel with one contact", "d": "The same person stays with you throughout — coordinating bookings, timed entries and any last-minute changes in China."}
+      ]
+    }
+  },
+  "zh": {
+    "definition": "华旅（Hualv）是为赴华外籍旅客提供一对一服务的旅行管家，安排可登记外国护照的酒店、持证私人导游与翻译，并由一位专属真人从抵华到离境全程对接。",
+    "tier": ["常用语言", "更多语言", "其他语言"],
+    "direct": "直达",
+    "visa": {
+      "h": ["政策类型", "适用国家", "最长停留", "关键条件"],
+      "p": ["单方面免签", "240 小时过境免签", "海南入境免签"],
+      "c": ["普通护照；旅游、商务、探亲、过境", "持前往第三国/地区的联程客票；65 个口岸", "仅限海南省；不含工作与学习"]
+    },
+    "eeat": {
+      "label": ["权威来源", "编辑审核", "服务范围"],
+      "editorial": "由华旅管家内容编辑部审核 · 资质与政策来源逐条核对",
+      "scope": "独立旅行管家与行程协调 · 非官方签证机构，不提供法律意见"
+    },
+    "howto": {
+      "eyebrow": "合作流程",
+      "h2": "如何通过三步定制你的中国行程？",
+      "lead": "没有固定套餐、不收预订手续费、网站不标价。从第一条消息到最后一天，始终由同一位真人对接。",
+      "steps": [
+        {"t": "1. 发来基本需求", "d": "通过微信、WhatsApp、KakaoTalk 或邮件告诉我们城市、日期、护照国籍、语言与人数。"},
+        {"t": "2. 收到专属方案", "d": "专属管家逐项核实可登记外宾护照的酒店、持证导游与入境条件，再发送针对性行程方案。"},
+        {"t": "3. 全程一位对接人", "d": "在华期间仍是同一位真人，协调酒店、景点实名预约与临时变更，随时响应。"}
+      ]
+    }
+  },
+  "ko": {
+    "definition": "화려(华旅, Hualv)는 외국인 관광객을 위한 1:1 중국 여행 컨시어지로, 외국인 여권 등록이 가능한 호텔 예약, 공인 개인 가이드·통역, 전담 담당자의 전 일정 지원을 제공합니다.",
+    "tier": ["인기 언어", "추가 언어", "기타 언어"],
+    "direct": "직접 연결",
+    "visa": {
+      "h": ["정책", "대상 국가", "최대 체류", "주요 조건"],
+      "p": ["일방적 무비자", "240시간 경유 무비자", "하이난 무비자"],
+      "c": ["일반 여권; 관광·상업·친방문·경유", "제3국/지역행 확정 항공권; 65개 항만", "하이난성 한정; 취업·유학 제외"]
+    },
+    "eeat": {
+      "label": ["검증된 출처", "편집 검수", "서비스 범위"],
+      "editorial": "화려 컨시어지 편집팀 검수 · 자격 및 정책 출처를 항목별 확인",
+      "scope": "독립 여행 컨시어지 및 일정 조율 · 공식 비자 기관이 아니며 법률 자문 제공 안 함"
+    },
+    "howto": {
+      "eyebrow": "이용 절차",
+      "h2": "3단계로 중국 여행을 준비하는 방법은?",
+      "lead": "정해진 패키지도, 예약 수수료도, 사이트 가격도 없습니다. 첫 메시지부터 마지막 날까지 한 담당자가 함께합니다.",
+      "steps": [
+        {"t": "1. 기본 정보 보내기", "d": "카카오톡·WhatsApp·이메일로 도시, 날짜, 여권 국적, 언어, 인원을 알려주세요."},
+        {"t": "2. 맞춤 제안 받기", "d": "전담 담당자가 여권 등록 가능 호텔, 공인 가이드, 입국 요건을 확인 후 맞춤 안내를 보냅니다."},
+        {"t": "3. 한 담당자와 함께", "d": "중국 체류 중에도 같은 담당자가 예약, 실명 입장, 일정 변경을 계속 조율합니다."}
+      ]
+    }
+  },
+  "ru": {
+    "definition": "Hualv (华旅) — это частный консьерж-сервис для иностранных туристов в Китае: бронирование отелей с регистрацией иностранного паспорта, лицензированные гиды-переводчики и персональный менеджер на всём пути.",
+    "tier": ["Популярные", "Дополнительные", "Другие языки"],
+    "direct": "Напрямую",
+    "visa": {
+      "h": ["Политика", "Страны", "Макс. срок", "Ключевое условие"],
+      "p": ["Односторонний безвиз", "Транзитный безвиз 240 ч", "Безвиз на Хайнане"],
+      "c": ["Обычный паспорт; туризм, бизнес, родственные визиты, транзит", "Подтверждённый билет в третью страну; 65 портов", "Только провинция Хайнань; без работы и учёбы"]
+    },
+    "eeat": {
+      "label": ["Проверенные источники", "Редакция", "Объём услуг"],
+      "editorial": "Проверено редакцией Hualv: квалификация и источники политики сверены по пунктам",
+      "scope": "Независимый консьерж и координация маршрута · не официальное визовое агентство, без юридических консультаций"
+    },
+    "howto": {
+      "eyebrow": "Как мы работаем",
+      "h2": "Как мы планируем вашу поездку в Китай за три шага?",
+      "lead": "Никаких пакетов, комиссий за бронь и цен на сайте. Один живой менеджер ведёт вас от первого сообщения до последнего дня.",
+      "steps": [
+        {"t": "1. Пришлите детали", "d": "Напишите в Telegram, WhatsApp или на почту города, даты, гражданство, язык и число путешественников."},
+        {"t": "2. Получите план", "d": "Менеджер проверит отели для иностранных паспортов, гидов и правила въезда, затем пришлёт персональное предложение."},
+        {"t": "3. Единый контакт", "d": "В Китае вас ведёт тот же человек: брони, входы по времени и любые изменения решаются им лично."}
+      ]
+    }
+  },
+  "ja": {
+    "definition": "華旅（Hualv）は外国人旅行者向けの中国 1on1 旅行コンシェルジュです。外国人パスポート登録可能ホテルの手配、国家資格のプライベートガイド・通訳、専属担当者による到着から出発までの伴走を提供します。",
+    "tier": ["人気の言語", "追加言語", "その他の言語"],
+    "direct": "直接連絡",
+    "visa": {
+      "h": ["制度", "対象国", "最長滞在", "主な条件"],
+      "p": ["片面的無査証", "240時間乗り継ぎ無査証", "海南無査証"],
+      "c": ["一般旅券；観光・商用・親族訪問・乗り継ぎ", "第三国/地域への確定航空券；65港", "海南省のみ；就労・留学は不可"]
+    },
+    "eeat": {
+      "label": ["確認済み情報源", "編集監修", "サービス範囲"],
+      "editorial": "華旅コンシェルジュ編集部が監修 · 資格と政策の出典を項目ごとに確認",
+      "scope": "独立した旅行コンシェルジュおよび行程調整 · 公式ビザ機関ではなく法的助言は行いません"
+    },
+    "howto": {
+      "eyebrow": "ご利用の流れ",
+      "h2": "3ステップで中国旅行を組むには？",
+      "lead": "固定パッケージも予約手数料もサイト上価格もありません。最初のご連絡から最終日まで同じ担当者が伴走します。",
+      "steps": [
+        {"t": "1. 基本条件をお送りください", "d": "LINE・WhatsApp・メールで都市、日程、パスポートの国籍、希望言語、人数をお知らせください。"},
+        {"t": "2. オーダーメイド提案を受け取る", "d": "専属担当者が外国人対応ホテル、公認ガイド、入境条件を確認のうえ、ご提案をお送りします。"},
+        {"t": "3. 同一担当者が全日程を支援", "d": "中国滞在中も同じ担当者が予約・実名予約・急な変更を一貫して調整します。"}
+      ]
+    }
+  },
+  "fr": {
+    "definition": "Hualv est un concierge de voyage privé en Chine pour les visiteurs étrangers : réservation d'hôtels acceptant les passeports étrangers, guides et interprètes agréés, et un assistant humain dédié de l'arrivée au départ.",
+    "tier": ["Les plus utilisées", "Autres langues", "Langues supplémentaires"],
+    "direct": "Direct",
+    "visa": {
+      "h": ["Politique", "Pays", "Séjour max.", "Condition clé"],
+      "p": ["Exemption unilatérale", "Transit 240 heures", "Exemption Hainan"],
+      "c": ["Passeport ordinaire ; tourisme, affaires, famille ou transit", "Billet confirmé vers un pays tiers ; 65 ports", "Province de Hainan uniquement ; hors travail et études"]
+    },
+    "eeat": {
+      "label": ["Sources vérifiées", "Comité de rédaction", "Périmètre"],
+      "editorial": "Relu par le bureau éditorial Hualv · qualifications et sources vérifiées point par point",
+      "scope": "Conciergerie indépendante et coordination d'itinéraire · non agréé comme bureau de visas, aucun conseil juridique"
+    },
+    "howto": {
+      "eyebrow": "Comment ça marche",
+      "h2": "Comment organisons-nous votre voyage en Chine en trois étapes ?",
+      "lead": "Aucun forfait, aucun frais de réservation, aucun prix affiché. Une même personne vous accompagne du premier message au dernier jour.",
+      "steps": [
+        {"t": "1. Envoyez vos informations", "d": "Indiquez vos villes, dates, nationalité de passeport, langue et nombre de voyageurs via WhatsApp ou e-mail."},
+        {"t": "2. Recevez une proposition sur mesure", "d": "Votre concierge vérifie hôtels pour passeports étrangers, guides agréés et règles d'entrée, puis vous envoie un devis personnalisé."},
+        {"t": "3. Un seul interlocuteur", "d": "En Chine, la même personne coordonne réservations, créneaux et imprévus tout au long du séjour."}
+      ]
+    }
+  },
+  "es": {
+    "definition": "Hualv es un concierge de viajes privado en China para visitantes extranjeros: reserva de hoteles que registran pasaportes extranjeros, guías e intérpretes titulados y un asistente humano dedicado de principio a fin.",
+    "tier": ["Más usados", "Más idiomas", "Otros idiomas"],
+    "direct": "Directo",
+    "visa": {
+      "h": ["Política", "Países", "Estancia máx.", "Condición clave"],
+      "p": ["Exención unilateral", "Tránsito 240 horas", "Exención Hainan"],
+      "c": ["Pasaporte ordinario; turismo, negocios, familia o tránsito", "Billete confirmado a un tercer país; 65 puertos", "Solo provincia de Hainan; excluye trabajo y estudio"]
+    },
+    "eeat": {
+      "label": ["Fuentes verificadas", "Redacción", "Alcance"],
+      "editorial": "Revisado por el equipo editorial de Hualv · credenciales y fuentes cotejadas una a una",
+      "scope": "Conciergería e itinerarios independientes · no somos una oficina oficial de visados ni damos asesoría legal"
+    },
+    "howto": {
+      "eyebrow": "Cómo funciona",
+      "h2": "¿Cómo planeamos tu viaje a China en tres pasos?",
+      "lead": "Sin paquetes cerrados, sin comisión de reserva y sin precios en la web. Una misma persona te acompaña del primer mensaje al último día.",
+      "steps": [
+        {"t": "1. Envía tus datos", "d": "Cuéntanos ciudades, fechas, nacionalidad del pasaporte, idioma y número de viajeros por WhatsApp o correo."},
+        {"t": "2. Recibe una propuesta a medida", "d": "Tu concierge verifica hoteles para pasaportes extranjeros, guías titulados y normas de entrada, y te envía un plan personalizado."},
+        {"t": "3. Un único contacto", "d": "En China sigue siendo la misma persona: gestiona reservas, entradas con horario y cualquier cambio de última hora."}
+      ]
+    }
+  },
+  "de": {
+    "definition": "Hualv ist ein privater China-Reise-Concierge für ausländische Gäste: Vermittlung von Hotels mit Registrierung ausländischer Pässe, lizenzierte Privatguides und Dolmetscher sowie ein persönlicher Ansprechpartner von Ankunft bis Abreise.",
+    "tier": ["Am häufigsten", "Weitere Sprachen", "Sonstige Sprachen"],
+    "direct": "Direkt",
+    "visa": {
+      "h": ["Regelung", "Länder", "Max. Aufenthalt", "Hauptbedingung"],
+      "p": ["Einseitige Visumbefreiung", "Transit ohne Visum 240 Std.", "Hainan Visumbefreiung"],
+      "c": ["Ordentlicher Reisepass; Tourismus, Geschäft, Familie oder Transit", "Bestätigtes Weiterflugticket; 65 Häfen", "Nur Provinz Hainan; ohne Arbeit und Studium"]
+    },
+    "eeat": {
+      "label": ["Geprüfte Quellen", "Redaktion", "Leistungsumfang"],
+      "editorial": "Geprüft von der Hualv-Redaktion · Qualifikationen und Quellen Punkt für Punkt abgeglichen",
+      "scope": "Unabhängiger Concierge und Reiseplanung · keine offizielle Visumstelle, keine Rechtsberatung"
+    },
+    "howto": {
+      "eyebrow": "Ablauf",
+      "h2": "Wie planen wir Ihre Chinareise in drei Schritten?",
+      "lead": "Keine Pauschalen, keine Buchungsgebühr, keine Preise auf der Website. Ein Ansprechpartner begleitet Sie von der ersten Nachricht bis zum letzten Tag.",
+      "steps": [
+        {"t": "1. Eckdaten senden", "d": "Nennen Sie Städte, Termine, Passstaatsangehörigkeit, Sprache und Gruppengröße per WhatsApp oder E-Mail."},
+        {"t": "2. Maßgeschneiderten Vorschlag erhalten", "d": "Ihr Concierge prüft Pässeregistrierung der Hotels, lizenzierte Guides und Einreiseregeln und sendet einen individuellen Plan."},
+        {"t": "3. Ein Ansprechpartner", "d": "In China bleibt derselbe Mensch zuständig für Buchungen, Zeitfenster und spontane Änderungen."}
+      ]
+    }
+  },
+  "th": {
+    "definition": "Hualv เป็นบริการคอนเซียจการเดินทางส่วนตัวในจีนสำหรับนักท่องเที่ยวชาวต่างชาติ ให้บริการจองโรงแรมที่ลงทะเบียนพาสปอร์ตต่างชาติได้ ไกด์และล่ามที่ได้รับใบอนุญาต พร้อมผู้ดูแลส่วนตัวตลอดการเดินทาง",
+    "tier": ["ยอดนิยม", "ภาษาเพิ่มเติม", "ภาษาอื่น ๆ"],
+    "direct": "ติดต่อตรง",
+    "visa": {
+      "h": ["นโยบาย", "ประเทศ", "พักได้สูงสุด", "เงื่อนไขสำคัญ"],
+      "p": ["ยกเว้นวีซ่าฝ่ายเดียว", "ผ่านแดน 240 ชม. ไม่ใช้วีซ่า", "ยกเว้นวีซ่าไห่หนาน"],
+      "c": ["พาสปอร์ตธรรมดา; ท่องเที่ยว ธุรกิจ เยี่ยมญาติ หรือผ่านแดน", "มีตั๋วเดินทางต่อไปยังประเทศที่สาม; 65 ท่าเรือ", "เฉพาะมณฑลไห่หนาน; ไม่รวมทำงานหรือเรียน"]
+    },
+    "eeat": {
+      "label": ["แหล่งที่ยืนยันแล้ว", "กองบรรณาธิการ", "ขอบเขตบริการ"],
+      "editorial": "ตรวจสอบโดยกองบรรณาธิการ Hualv · ตรวจคุณสมบัติและแหล่งนโยบายทีละรายการ",
+      "scope": "บริการคอนเซียจอิสระและประสานงานแผนการเดินทาง · ไม่ใช่หน่วยงานวีซ่าราชการ และไม่ให้คำปรึกษาทางกฎหมาย"
+    },
+    "howto": {
+      "eyebrow": "ขั้นตอนการใช้บริการ",
+      "h2": "จัดทริปจีนของคุณใน 3 ขั้นตอนอย่างไร?",
+      "lead": "ไม่มีแพ็กเกจตายตัว ไม่มีค่าธรรมเนียมจอง และไม่แสดงราคาบนเว็บ ผู้ดูแลคนเดียวกันดูแลคุณตั้งแต่ข้อความแรกจนวันสุดท้าย",
+      "steps": [
+        {"t": "1. ส่งข้อมูลเบื้องต้น", "d": "แจ้งเมือง วันเดินทาง สัญชาติพาสปอร์ต ภาษา และจำนวนคน ผ่าน WhatsApp หรืออีเมล"},
+        {"t": "2. รับแผนที่ออกแบบเฉพาะคุณ", "d": "ผู้ดูแลตรวจสอบโรงแรมที่รับพาสปอร์ตต่างชาติ ไกด์มีใบอนุญาต และเงื่อนไขเข้าเมือง แล้วส่งข้อเสนอให้"},
+        {"t": "3. ผู้ติดต่อเพียงคนเดียว", "d": "ระหว่างอยู่ในจีน ยังเป็นคนเดิมที่ประสานการจอง การจองคิว และการเปลี่ยนแปลงต่าง ๆ"}
+      ]
+    }
+  },
+  "vi": {
+    "definition": "Hualv là dịch vụ concierge du lịch Trung Quốc trực tiếp 1-1 dành cho du khách nước ngoài, cung cấp đặt khách sạn nhận đăng ký hộ chiếu nước ngoài, hướng dẫn viên và thông dịch viên có chứng chỉ, cùng một người hỗ trợ xuyên suốt hành trình.",
+    "tier": ["Phổ biến nhất", "Thêm ngôn ngữ", "Ngôn ngữ khác"],
+    "direct": "Trực tiếp",
+    "visa": {
+      "h": ["Chính sách", "Quốc gia", "Lưu trú tối đa", "Điều kiện chính"],
+      "p": ["Miễn thị thực đơn phương", "Quá cảnh 240 giờ miễn thị thực", "Miễn thị thực Hải Nam"],
+      "c": ["Hộ chiếu phổ thông; du lịch, công tác, thăm thân, quá cảnh", "Có vé đi tiếp đến nước thứ ba; 65 cửa khẩu", "Chỉ áp dụng tỉnh Hải Nam; không gồm làm việc và học tập"]
+    },
+    "eeat": {
+      "label": ["Nguồn đã kiểm chứng", "Biên tập", "Phạm vi dịch vụ"],
+      "editorial": "Kiểm duyệt bởi Ban biên tập Hualv · đối chiếu chứng chỉ và nguồn chính sách từng mục",
+      "scope": "Concierge độc lập và điều phối lịch trình · không phải cơ quan thị thực chính thức, không tư vấn pháp lý"
+    },
+    "howto": {
+      "eyebrow": "Quy trình",
+      "h2": "Chúng tôi lên kế hoạch chuyến đi Trung Quốc của bạn trong 3 bước thế nào?",
+      "lead": "Không gói cố định, không phí đặt phòng, không hiển thị giá trên web. Một người duy nhất đồng hành từ tin nhắn đầu đến ngày cuối.",
+      "steps": [
+        {"t": "1. Gửi thông tin cơ bản", "d": "Cho chúng tôi biết thành phố, ngày đi, quốc tịch hộ chiếu, ngôn ngữ và số người qua WhatsApp hoặc email."},
+        {"t": "2. Nhận phương án riêng", "d": "Concierge kiểm tra khách sạn nhận hộ chiếu nước ngoài, hướng dẫn viên có chứng chỉ và quy định nhập cảnh, rồi gửi đề xuất."},
+        {"t": "3. Một đầu mối xuyên suốt", "d": "Tại Trung Quốc vẫn là người đó điều phối đặt phòng, đặt lịch vào cổng và mọi thay đổi phát sinh."}
+      ]
+    }
+  },
+  "ar": {
+    "definition": "هوالف (Hualv) خدمة مرافقة سياحية خاصة فرد إلى فرد للمسافرين الأجانب إلى الصين، توفر حجز فنادق تقبل جوازات السفر الأجنبية ومرشدين ومترجمين مرخصين ومساعداً شخصياً يرافقك من الوصول إلى المغادرة.",
+    "tier": ["الأكثر استخداماً", "لغات إضافية", "لغات أخرى"],
+    "direct": "مباشر",
+    "visa": {
+      "h": ["السياسة", "الدول", "أقصى مدة", "الشرط الأساسي"],
+      "p": ["إعفاء أحادي الجانب", "عبور 240 ساعة دون تأشيرة", "إعفاء جزيرة هاينان"],
+      "c": ["جواز عادي؛ سياحة أو عمل أو زيارة عائلية أو عبور", "تذكرة مؤكدة إلى دولة ثالثة؛ 65 ميناءً", "مقاطعة هاينان فقط؛ دون عمل أو دراسة"]
+    },
+    "eeat": {
+      "label": ["مصادر موثّقة", "مراجعة تحريرية", "نطاق الخدمة"],
+      "editorial": "راجعها فريق تحرير هوالف · تم التحقق من المؤهلات والمصادر بنداً بنداً",
+      "scope": "خدمة مرافقة وتنسيق برامج مستقلة · ليست جهة تأشيرات رسمية ولا تقدم استشارات قانونية"
+    },
+    "howto": {
+      "eyebrow": "كيف نعمل",
+      "h2": "كيف نخطط لرحلتك إلى الصين في ثلاث خطوات؟",
+      "lead": "لا باقات جاهزة، ولا رسوم حجز، ولا أسعار على الموقع. شخص حقيقي واحد يرافقك من أول رسالة إلى آخر يوم.",
+      "steps": [
+        {"t": "1. أرسل بياناتك", "d": "أخبرنا بالمدن والتواريخ وجنسية الجواز واللغة وعدد المسافرين عبر واتساب أو البريد."},
+        {"t": "2. استلم خطة مخصصة", "d": "يتحقق مساعدك من الفنادق التي تقبل الجوازات الأجنبية والمرشدين المرخصين وشروط الدخول، ثم يرسل عرضاً مناسباً."},
+        {"t": "3. جهة اتصال واحدة", "d": "طوال إقامتك في الصين يبقى الشخص ذاته لتنسيق الحجوزات والمواعيد وأي تغيير طارئ."}
+      ]
+    }
+  },
+  "pt": {
+    "definition": "A Hualv é um concierge de viagens privado na China para visitantes estrangeiros, oferecendo reserva de hotéis que registram passaportes estrangeiros, guias e intérpretes credenciados e um assistente humano dedicado da chegada à partida.",
+    "tier": ["Mais usados", "Mais idiomas", "Outros idiomas"],
+    "direct": "Direto",
+    "visa": {
+      "h": ["Política", "Países", "Estadia máx.", "Condição principal"],
+      "p": ["Isenção unilateral", "Trânsito 240 horas", "Isenção Hainan"],
+      "c": ["Passaporte comum; turismo, negócios, família ou trânsito", "Billete confirmado para terceiro país; 65 portos", "Apenas província de Hainan; exclui trabalho e estudo"]
+    },
+    "eeat": {
+      "label": ["Fontes verificadas", "Editoria", "Escopo"],
+      "editorial": "Revisado pela equipe editorial Hualv · credenciais e fontes conferidas item a item",
+      "scope": "Concierge e coordenação de roteiros independentes · não é órgão oficial de vistos, sem assessoria jurídica"
+    },
+    "howto": {
+      "eyebrow": "Como funciona",
+      "h2": "Como planejamos sua viagem à China em três passos?",
+      "lead": "Sem pacotes fechados, sem taxa de reserva e sem preços no site. A mesma pessoa acompanha você da primeira mensagem ao último dia.",
+      "steps": [
+        {"t": "1. Envie o básico", "d": "Informe cidades, datas, nacionalidade do passaporte, idioma e número de viajantes pelo WhatsApp ou e-mail."},
+        {"t": "2. Receba uma proposta sob medida", "d": "Seu concierge verifica hotéis para passaportes estrangeiros, guias credenciados e regras de entrada, e envia um plano personalizado."},
+        {"t": "3. Um único contato", "d": "Na China, a mesma pessoa coordena reservas, horários de entrada e qualquer mudança de última hora."}
+      ]
+    }
+  },
+  "it": {
+    "definition": "Hualv è un concierge di viaggio privato in Cina per visitatori stranieri: prenotazione di hotel che registrano passaporti stranieri, guide e interpreti abilitati e un assistente umano dedicato dall'arrivo alla partenza.",
+    "tier": ["Più usate", "Altre lingue", "Lingue aggiuntive"],
+    "direct": "Diretto",
+    "visa": {
+      "h": ["Normativa", "Paesi", "Soggiorno max", "Condizione chiave"],
+      "p": ["Esenzione unilaterale", "Transito 240 ore", "Esenzione Hainan"],
+      "c": ["Passaporto ordinario; turismo, affari, famiglia o transito", "Biglietto confermato verso un Paese terzo; 65 porti", "Solo provincia di Hainan; esclude lavoro e studio"]
+    },
+    "eeat": {
+      "label": ["Fonti verificate", "Redazione", "Ambito"],
+      "editorial": "Revisionato dalla redazione Hualv · credenziali e fonti verificate punto per punto",
+      "scope": "Concierge e coordinamento itinerari indipendenti · non è un ufficio visti ufficiale, nessuna consulenza legale"
+    },
+    "howto": {
+      "eyebrow": "Come funziona",
+      "h2": "Come organizziamo il tuo viaggio in Cina in tre passaggi?",
+      "lead": "Nessun pacchetto fisso, nessuna commissione di prenotazione, nessun prezzo sul sito. Una sola persona ti segue dal primo messaggio all'ultimo giorno.",
+      "steps": [
+        {"t": "1. Invia i dettagli", "d": "Comunica città, date, nazionalità del passaporto, lingua e numero di viaggiatori via WhatsApp o e-mail."},
+        {"t": "2. Ricevi un piano su misura", "d": "Il tuo concierge verifica hotel per passaporti stranieri, guide abilitate e regole d'ingresso, poi invia una proposta personalizzata."},
+        {"t": "3. Un unico referente", "d": "In Cina resta la stessa persona a coordinare prenotazioni, ingressi a orario e cambi dell'ultimo minuto."}
+      ]
+    }
+  }
+}

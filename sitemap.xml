@@ -1,25 +1,317 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/zh/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/ko/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/ru/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/ja/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/fr/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/es/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/de/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/th/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/vi/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/ar/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/pt/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/it/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/china-visa-free-2026-49-countries-extended.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/240-hour-transit-visa-free-57-countries.html</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/foreign-passport-friendly-hotels-china.html</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/licensed-private-tour-guide-china.html</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/alipay-wechat-pay-for-foreigners-2026.html</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/viral-spots-china-2026.html</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/china-high-speed-rail-tickets-foreigners.html</loc><lastmod>2026-11-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://chenjiyong-2026.github.io/hualv-travel/journal/10-day-china-itinerary-first-timers.html</loc><lastmod>2026-10-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/zh/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/ko/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/ru/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/ja/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/fr/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/es/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/de/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/th/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/vi/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/ar/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/pt/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/it/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://chenjiyong-2026.github.io/hualv-travel/zh/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://chenjiyong-2026.github.io/hualv-travel/ko/"/>
+      <xhtml:link rel="alternate" hreflang="ru" href="https://chenjiyong-2026.github.io/hualv-travel/ru/"/>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://chenjiyong-2026.github.io/hualv-travel/ja/"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://chenjiyong-2026.github.io/hualv-travel/fr/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://chenjiyong-2026.github.io/hualv-travel/es/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://chenjiyong-2026.github.io/hualv-travel/de/"/>
+      <xhtml:link rel="alternate" hreflang="th" href="https://chenjiyong-2026.github.io/hualv-travel/th/"/>
+      <xhtml:link rel="alternate" hreflang="vi" href="https://chenjiyong-2026.github.io/hualv-travel/vi/"/>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://chenjiyong-2026.github.io/hualv-travel/ar/"/>
+      <xhtml:link rel="alternate" hreflang="pt" href="https://chenjiyong-2026.github.io/hualv-travel/pt/"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://chenjiyong-2026.github.io/hualv-travel/it/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://chenjiyong-2026.github.io/hualv-travel/"/>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/china-visa-free-2026-49-countries-extended.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/240-hour-transit-visa-free-57-countries.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/foreign-passport-friendly-hotels-china.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/licensed-private-tour-guide-china.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/alipay-wechat-pay-for-foreigners-2026.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/viral-spots-china-2026.html</loc>
+    <lastmod>2026-11-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/china-high-speed-rail-tickets-foreigners.html</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chenjiyong-2026.github.io/hualv-travel/journal/10-day-china-itinerary-first-timers.html</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

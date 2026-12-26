@@ -22,6 +22,21 @@
     setTimeout(function () { span.remove(); }, 620);
   });
 
+  /* ---------- Language menu (client-side to keep first 300 chars clean for GEO) ---------- */
+  var langMenu = document.querySelector('.lang-menu');
+  if (langMenu && window.LANG_MENU_HTML) langMenu.innerHTML = window.LANG_MENU_HTML;
+
+  /* ---------- Lightweight conversion analytics hook ---------- */
+  function track(name, payload) {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(Object.assign({ event: name }, payload || {}));
+      if (typeof window.gtag === 'function') window.gtag('event', name, payload || {});
+      if (window.hualvTrack) window.hualvTrack(name, payload || {});
+    } catch (err) {}
+  }
+  window.hualvTrackEvent = track;
+
   /* ---------- Language switcher (native <details>, progressive enhancement) ---------- */
   var langWrap = document.querySelector('.lang-wrap');
   if (langWrap && langWrap.tagName === 'DETAILS') {
@@ -78,7 +93,10 @@
       var data = VISA[activeTab];
       var q = query.trim().toLowerCase();
       var items = (data.countries || []).concat(data.extra || []);
-      if (q) items = items.filter(function (c) { return c.toLowerCase().indexOf(q) !== -1; });
+      var cmap = window.COUNTRY_MAP || {};
+      if (q) items = items.filter(function (c) {
+        return c.toLowerCase().indexOf(q) !== -1 || (cmap[c] || '').indexOf(q) !== -1;
+      });
       list.innerHTML = '';
       items.forEach(function (c) {
         var d = document.createElement('div');
@@ -86,7 +104,7 @@
         var dot = document.createElement('span');
         dot.className = 'dot';
         d.appendChild(dot);
-        d.appendChild(document.createTextNode(c));
+        d.appendChild(document.createTextNode(cmap[c] || c));
         list.appendChild(d);
       });
       count.textContent = String(items.length);
@@ -124,6 +142,7 @@
         (UI.msgNotes || 'Notes') + ': ' + (v('notes') || '-')
       ];
       var message = parts.join('\n');
+      track('inquiry_submit', { service: v('service'), cities: v('cities'), channel: CFG.primary || 'whatsapp' });
       var channel = CFG.primary || 'whatsapp';
       var ch = CFG.channels || {};
       var encoded = encodeURIComponent(message);
@@ -161,6 +180,7 @@
     document.querySelectorAll('[data-channel]').forEach(function (el) {
       el.addEventListener('click', function () {
         var key = el.getAttribute('data-channel');
+        track('contact_channel_click', { channel: key, location: el.closest('section') ? el.closest('section').id : 'nav' });
         var ch = CFG.channels || {};
         var url = '';
         if (key === 'whatsapp') url = 'https://wa.me/' + (ch.whatsapp || '');
@@ -222,6 +242,18 @@
     im.src = s.src; im.alt = s.alt;
     if (i > 0) im.loading = 'lazy';
     d.appendChild(im);
+    d.classList.add('car-clickable');
+    d.title = s.city + ' · ' + s.cap;
+    d.setAttribute('role', 'button');
+    d.setAttribute('tabindex', '0');
+    d.addEventListener('click', function () {
+      var target = document.querySelector('article[data-sight="' + ids[i] + '"]');
+      if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'center' }); target.classList.add('flash'); setTimeout(function () { target.classList.remove('flash'); }, 1200); }
+      track('carousel_slide_open', { sight: ids[i] });
+    });
+    d.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); d.click(); }
+    });
     var cap = document.createElement('div');
     cap.className = 'car-cap';
     var c1 = document.createElement('span'); c1.className = 'car-city'; c1.textContent = s.city;
@@ -248,8 +280,18 @@
   }
   function reset() {
     if (timer) clearInterval(timer);
+    if (document.hidden) return;
     timer = setInterval(function () { go(cur + 1); }, 4600);
   }
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { if (timer) clearInterval(timer); }
+    else reset();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!root.contains(document.activeElement) && !root.matches(':hover')) return;
+    if (e.key === 'ArrowLeft') { go(cur - 1); reset(); }
+    else if (e.key === 'ArrowRight') { go(cur + 1); reset(); }
+  });
   root.querySelector('.prev').addEventListener('click', function () { go(cur - 1); reset(); });
   root.querySelector('.next').addEventListener('click', function () { go(cur + 1); reset(); });
   root.addEventListener('mouseenter', function () { if (timer) clearInterval(timer); });

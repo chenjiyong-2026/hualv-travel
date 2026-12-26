@@ -14,6 +14,8 @@ ROOT = Path(__file__).parent
 CFG = json.loads((ROOT / 'data/config.json').read_text(encoding='utf-8'))
 CONTENT = json.loads((ROOT / 'data/content.json').read_text(encoding='utf-8'))
 SIGHTS_I18N = json.loads((ROOT / 'data/sights_i18n.json').read_text(encoding='utf-8'))
+OPT = json.loads((ROOT / 'data/optimize_i18n.json').read_text(encoding='utf-8'))
+COUNTRY_ZH = json.loads((ROOT / 'data/countries_zh.json').read_text(encoding='utf-8'))
 LANGS = {p.stem: json.loads(p.read_text(encoding='utf-8'))
          for p in sorted((ROOT / 'data/langs').glob('*.json'))}
 CODES = [x['code'] for x in CFG['languages']]
@@ -35,13 +37,17 @@ FAVICON_URI = 'data:image/svg+xml,' + urllib.parse.quote(ICON_SVG)
 
 
 def _b64_image(path, max_w, quality):
-    """Compress a photo and return an inline JPEG data URI."""
+    """Compress a photo and return an inline WebP data URI (smaller than JPEG at equal quality)."""
     im = Image.open(path).convert('RGB')
     if im.width > max_w:
         im = im.resize((max_w, max(1, int(im.height * max_w / im.width))), Image.LANCZOS)
     buf = io.BytesIO()
-    im.save(buf, 'JPEG', quality=quality, optimize=True, progressive=True)
-    return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+    try:
+        im.save(buf, 'WEBP', quality=quality, method=6)
+        return 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+    except Exception:
+        im.save(buf, 'JPEG', quality=quality, optimize=True, progressive=True)
+        return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
 
 
 def _load_photos():
@@ -104,7 +110,7 @@ def lang_options_data(code, prefix):
         opts = [x for x in CFG['languages'] if x['tier'] == tier]
         if not opts:
             continue
-        out.append('<div class="lang-group">%s</div>' % ('Tier %d' % tier))
+        out.append('<div class="lang-group">%s</div>' % e(OPT[code]['tier'][tier - 1]))
         for x in opts:
             active = ' active' if x['code'] == code else ''
             out.append('<a class="lang-opt%s" href="%s" hreflang="%s" data-lang="%s">'
@@ -142,8 +148,9 @@ def schema_for(code, prefix):
         'contactPoint': {'@type': 'ContactPoint', 'email': CFG['support_email'],
                          'contactType': 'customer service', 'availableLanguage': CODES}
     }
+    how = OPT[code]['howto']
     service = {
-        '@type': 'TravelAgency',
+        '@type': ['TravelAgency', 'Service'],
         '@id': canonical + '#service',
         'name': CFG['brand'],
         'url': canonical,
@@ -151,7 +158,34 @@ def schema_for(code, prefix):
         'serviceType': ['Foreigner-friendly hotel booking', 'Licensed private tour guide',
                         '1-on-1 travel concierge'],
         'areaServed': ['China', 'Worldwide'],
-        'provider': {'@id': BASE + '/#organization'}
+        'inLanguage': LANG_BY[code].get('hreflang', code),
+        'provider': {'@id': BASE + '/#organization'},
+        'availableChannel': {'@type': 'ServiceChannel', 'serviceUrl': canonical}
+    }
+    howto = {
+        '@type': 'HowTo',
+        '@id': canonical + '#howto',
+        'name': how['h2'],
+        'description': how['lead'],
+        'inLanguage': LANG_BY[code].get('hreflang', code),
+        'step': [{'@type': 'HowToStep', 'position': i + 1,
+                  'name': st['t'], 'text': st['d']}
+                 for i, st in enumerate(how['steps'])]
+    }
+    vf = CONTENT['visa_free']
+    dataset = {
+        '@type': 'Dataset',
+        '@id': canonical + '#visa-dataset',
+        'name': 'China visa-free entry policies (' + NOW + ')',
+        'description': OPT[code]['definition'],
+        'inLanguage': LANG_BY[code].get('hreflang', code),
+        'dateModified': NOW,
+        'license': 'https://creativecommons.org/licenses/by/4.0/',
+        'source': [{'@type': 'CreativeWork', 'name': x['name'], 'url': x['url']}
+                   for x in CONTENT['sources']],
+        'keywords': ['China visa-free', '240-hour transit visa-free', 'Hainan visa-free'],
+        'distribution': {'@type': 'DataDownload',
+                         'contentUrl': BASE + '/sitemap.xml', 'encodingFormat': 'application/xml'}
     }
     faq = {
         '@type': 'FAQPage',
@@ -172,24 +206,35 @@ def schema_for(code, prefix):
     site = {'@type': 'WebSite', 'name': CFG['brand'], 'url': BASE + '/',
             'inLanguage': LANG_BY[code].get('hreflang', code)}
     return '\n  '.join('<script type="application/ld+json">%s</script>' % safe_json(x)
-                       for x in (org, service, faq, itemlist, crumb, site))
+                       for x in (org, service, howto, dataset, faq, itemlist, crumb, site))
 
 
 def head(code, title, desc, keywords, canonical, prefix, extra_schema='', article_meta=''):
     L = LANGS[code]
     d = L.get('dir', 'ltr')
-    og_img = BASE + '/assets/art/hero.svg'
+    og_img = BASE + '/assets/og-cover.jpg'
+    og_locale = {'en': 'en_US', 'zh': 'zh_CN', 'ko': 'ko_KR', 'ja': 'ja_JP',
+                 'ru': 'ru_RU', 'fr': 'fr_FR', 'es': 'es_ES', 'de': 'de_DE',
+                 'th': 'th_TH', 'vi': 'vi_VN', 'ar': 'ar_SA', 'pt': 'pt_BR',
+                 'it': 'it_IT'}.get(code, 'en_US')
     og = ('<meta property="og:type" content="%s">'
+          '<meta property="og:site_name" content="%s">'
           '<meta property="og:title" content="%s">'
           '<meta property="og:description" content="%s">'
           '<meta property="og:url" content="%s">'
           '<meta property="og:image" content="%s">'
+          '<meta property="og:image:width" content="1200">'
+          '<meta property="og:image:height" content="630">'
+          '<meta property="og:image:alt" content="China travel scenery curated by Hualv">'
           '<meta property="og:locale" content="%s">'
           '<meta name="twitter:card" content="summary_large_image">'
           '<meta name="twitter:title" content="%s">'
           '<meta name="twitter:description" content="%s">'
-          % ('article' if article_meta else 'website', e(title), e(desc), e(canonical),
-             e(og_img), e(LANG_BY[code].get('hreflang', code)), e(title), e(desc)))
+          '<meta name="twitter:image" content="%s">'
+          '<meta name="author" content="%s">'
+          % ('article' if article_meta else 'website', e(CFG['brand']), e(title), e(desc),
+             e(canonical), e(og_img), og_locale, e(title), e(desc), e(og_img),
+             e(CFG['brand'])))
     html_out = '''<!DOCTYPE html>
 <html lang="%s" dir="%s">
 <head>
@@ -241,7 +286,7 @@ def nav_bar(code, prefix, ui):
                 '\n      '.join('<a href="%s">%s</a>' % (h, e(t)) for h, t in links),
                 e(ui['lang']['aria']), e(cur['flag']), e(cur['native']),
                 e(n['chat']), e(ui['misc']['menu']))
-    return out.replace('__ICON_SVG__', ICON_SVG).replace('__LANG_MENU__', lang_options_data(code, prefix))
+    return out.replace('__ICON_SVG__', ICON_SVG).replace('__LANG_MENU__', '')
 
 
 def footer(code, prefix, ui):
@@ -258,7 +303,7 @@ def footer(code, prefix, ui):
         <div class="brand"><span class="brand-mark">__ICON_SVG__</span><span class="txt">%s</span></div>
         <p style="margin-top:16px">%s</p>
         <p style="margin-top:12px">%s</p>
-        <p style="margin-top:12px">编辑审核说明：本页服务信息与免签政策由华旅（Hualv）编辑部撰写与审核，导游资质与官方来源逐条核对，不提供签证法律意见。</p>
+        <p style="margin-top:12px">%s</p>
       </div>
       <div>
         <h4>%s</h4>
@@ -272,7 +317,8 @@ def footer(code, prefix, ui):
   </div>
 </footer>''' % (e(CFG['brand']), e(f['about']), e(f['note']), e(f['links']),
                 '\n        '.join('<a href="%s">%s</a>' % (h, e(t)) for h, t in links),
-                '2026', e(CFG['brand']), e(f['rights']), e(ui['misc']['updated']), e(NOW))
+                '2026', e(CFG['brand']), e(f['rights']), e(ui['misc']['updated']), e(NOW),
+                e(OPT[code]['eeat']['editorial']))
     return out.replace('__ICON_SVG__', ICON_SVG_FOOT)
 
 
@@ -307,9 +353,12 @@ def scripts(code, prefix):
     elif code == 'fr':
         ui_text.update({'days': 'j', 'msgHead': 'Bonjour, je souhaite préparer un voyage en Chine :',
                         'copied': 'Message copié — collez-le dans le chat.', 'wechatId': 'ID WeChat'})
-    out = ('<script>window.SITE_CONFIG=%s;window.UI_TEXT=%s;window.VISA_DATA=%s;</script>\n'
+    out = ('<script>window.SITE_CONFIG=%s;window.UI_TEXT=%s;window.VISA_DATA=%s;'
+           'window.LANG_MENU_HTML=%s;window.COUNTRY_MAP=%s;</script>\n'
            '<script>/*__INLINE_JS__*/</script>'
-           % (safe_json(cfg), safe_json(ui_text), safe_json(CONTENT['visa_free'])))
+           % (safe_json(cfg), safe_json(ui_text), safe_json(CONTENT['visa_free']),
+              safe_json(lang_options_data(code, prefix)),
+              safe_json(COUNTRY_ZH if code == 'zh' else {})))
     return out.replace('/*__INLINE_JS__*/', JS_INLINE)
 
 
@@ -345,6 +394,7 @@ def render_home(code):
   <div class="wrap hero-grid">
     <div class="reveal">
       <div class="eyebrow">%s</div>
+      <p class="hero-def">%s</p>
       <h1>%s</h1>
       <p class="lead">%s</p>
       <div class="badge-pill"><span class="dot"></span>%s</div>
@@ -363,7 +413,7 @@ def render_home(code):
       </div>
     </div>
   </div>
-      </section>''' % (e(h['eyebrow']), e(h['h1']), e(h['lead']), e(h['badge']),
+      </section>''' % (e(h['eyebrow']), e(OPT[code]['definition']), e(h['h1']), e(h['lead']), e(h['badge']),
                  e(LANG_BY[code]['primary']), e(h['cta_primary']), e(h['cta_secondary']),
                  ''.join('<span><span class="tick">✓</span>%s</span>' % e(t) for t in h['trust']),
                  e(ui['contact']['response']),
@@ -402,6 +452,17 @@ def render_home(code):
     <div class="bento">%s</div>
   </div>
 </section>''' % (e(s['eyebrow']), e(s['h2']), e(s['lead']), '\n    '.join(cards)))
+
+    # HOW IT WORKS (3-step service flow)
+    how = OPT[code]['howto']
+    steps_html = ''.join('<div class="step reveal"><span class="step-num">0%d</span><h3>%s</h3><p>%s</p></div>' % (i + 1, e(st['t']), e(st['d']))
+                         for i, st in enumerate(how['steps']))
+    parts.append('''<section id="howto" class="tint">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">%s</div><h2>%s</h2><p class="lead">%s</p></div>
+    <div class="steps">%s</div>
+  </div>
+</section>''' % (e(how['eyebrow']), e(how['h2']), e(how['lead']), steps_html))
 
     # ATTRACTIONS
     a = ui['attractions']
@@ -454,6 +515,21 @@ def render_home(code):
 </section>''' % (e(v['eyebrow']), e(v['h2']), e(v['lead']), '\n    '.join(vcards)))
 
     # VISA-FREE MODULE
+    vt = OPT[code]['visa']
+    ee = OPT[code]['eeat']
+    def _td(txt, last=False):
+        b = '' if last else 'border-bottom:1px solid rgba(0,0,0,.06);'
+        return '<td style="padding:10px 8px;%s">%s</td>' % (b, e(txt))
+    _vrows = [(vt['p'][0], '50', '30', vt['c'][0]),
+              (vt['p'][1], '57', '10', vt['c'][1]),
+              (vt['p'][2], '61', '30', vt['c'][2])]
+    visa_table_html = (
+        '<table style="width:100%;border-collapse:collapse;margin-top:28px;font-size:.86rem" aria-label="Visa-free policy comparison">'
+        '<thead><tr style="text-align:start;border-bottom:1px solid rgba(0,0,0,.1)">'
+        + ''.join('<th style="padding:10px 8px;text-align:start">%s</th>' % e(x) for x in vt['h'])
+        + '</tr></thead><tbody>'
+        + ''.join('<tr>' + ''.join(_td(v, j == 3) for j, v in enumerate(row)) + '</tr>' for row in _vrows)
+        + '</tbody></table>')
     vi = ui['visa']
     vf = CONTENT['visa_free']
     tabs = [('unilateral_30d', vi['tabs']['unilateral'], len(vf['unilateral_30d']['countries'])),
@@ -465,6 +541,13 @@ def render_home(code):
                        for i, (t, label, _) in enumerate(tabs))
     srcs = ''.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(s['url']), e(s['name']))
                    for s in CONTENT['sources'])
+    eeat_html = (
+        '<div class="eeat-item"><b>%s</b><span>%s · %s %s</span></div>'
+        '<div class="eeat-item"><b>%s</b><span>%s</span></div>'
+        '<div class="eeat-item"><b>%s</b><span>%s</span></div>'
+        % (ee['label'][0], srcs, e(ui['misc']['updated']), e(NOW),
+           ee['label'][1], e(ee['editorial']),
+           ee['label'][2], e(ee['scope'])))
     parts.append('''<section id="visa" class="tint">
   <div class="wrap">
     <div class="sec-head reveal"><div class="eyebrow">%s</div><h2>%s</h2><p class="lead">%s</p></div>
@@ -477,31 +560,19 @@ def render_home(code):
       <div class="country-meta"><span>%s <b data-count>50</b> %s</span><span>%s: %s</span></div>
       <div class="countries"></div>
       <div class="visa-empty" hidden>%s</div>
-      <table style="width:100%%;border-collapse:collapse;margin-top:28px;font-size:.86rem" aria-label="Visa-free policy comparison">
-        <thead><tr style="text-align:start;border-bottom:1px solid rgba(0,0,0,.1)">
-          <th style="padding:10px 8px;text-align:start">Policy</th><th style="padding:10px 8px;text-align:start">Countries</th><th style="padding:10px 8px;text-align:start">Max stay</th><th style="padding:10px 8px;text-align:start">Key condition</th>
-        </tr></thead>
-        <tbody>
-          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">Unilateral visa-free</td><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">50</td><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">30 days</td><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">Ordinary passport; tourism / business / family / transit</td></tr>
-          <tr><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">240-hour transit visa-free</td><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">57</td><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">10 days</td><td style="padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.06)">Confirmed onward ticket to a third country/region; 65 ports</td></tr>
-          <tr><td style="padding:10px 8px">Hainan entry visa-free</td><td style="padding:10px 8px">61</td><td style="padding:10px 8px">30 days</td><td style="padding:10px 8px">Hainan province only; excludes work and study</td></tr>
-        </tbody>
-      </table>
+      %s
       <div class="visa-foot">
         <p class="disclaimer">%s %s</p>
         <button class="btn btn-primary btn-sm" type="button" data-channel="%s">%s <span class="arrow">→</span></button>
       </div>
     </div>
-    <div class="eeat reveal">
-      <div class="eeat-item"><b>Verified sources</b><span>%s · Reviewed %s</span></div>
-      <div class="eeat-item"><b>Editorial desk</b><span>Reviewed by %s Concierge Editorial Desk · 资质与政策来源逐条核对</span></div>
-      <div class="eeat-item"><b>Service scope</b><span>Independent concierge and itinerary coordination · 非官方签证机构，不提供法律意见</span></div>
-    </div>
+    <div class="eeat reveal">%s</div>
   </div>
 </section>''' % (e(vi['eyebrow']), e(vi['h2']), e(vi['lead']), tab_html,
                  e(vi['search']), e(vi['search']), e(vi['rule']), e(vi['found']),
-                 e(vi['rule']), e(NOW), e(vi['empty']), e(vi['disclaimer']), srcs,
-                 e(LANG_BY[code]['primary']), e(vi['cta']), srcs, e(NOW), e(CFG['brand'])))
+                 e(vi['rule']), e(NOW), e(vi['empty']), visa_table_html,
+                 e(vi['disclaimer']), srcs,
+                 e(LANG_BY[code]['primary']), e(vi['cta']), eeat_html))
 
     # FREQUENTLY UPDATED CONTENT MODULE
     up = ui['updates']
@@ -545,7 +616,7 @@ def render_home(code):
     for key, label, ico, val in channel_defs():
         channels.append('<button class="channel" type="button" data-channel="%s">'
                         '<span class="ch-ico">%s</span><span>%s<small>%s</small></span></button>'
-                        % (key, ico, label, e(val if val else 'Direct')))
+                        % (key, ico, label, e(val if val else OPT[code]['direct'])))
     parts.append('''<section id="contact">
   <div class="wrap contact-wrap">
     <div class="reveal">
@@ -686,7 +757,13 @@ def write_support():
             '- Hainan 30-day visa-free: 61 countries.\n'
             '- No prices are published; tailored plans are sent after direct 1-on-1 chat.\n'
             '- Sources: National Immigration Administration (nia.gov.cn), Visa for China (visaforchina.cn).\n\n'
-            '## Key pages\n'
+            '## What Hualv is\n'
+            '- ' + OPT['en']['definition'] + '\n\n'
+            '## How it works (3 steps)\n'
+            + ''.join('- %s: %s\n' % (st['t'], st['d']) for st in OPT['en']['howto']['steps'])
+            + '\n## Common questions\n'
+            + ''.join('- Q: %s A: %s\n' % (q['q'], q['a']) for q in LANGS['en']['ui']['faq']['items'])
+            + '\n## Key pages\n'
             '- ' + BASE + '/ — English main site\n'
             + ''.join('- ' + BASE + '/' + c + '/ — ' + LANG_BY[c]['name'] + '\n'
                       for c in CODES if c != 'en')
@@ -701,8 +778,16 @@ def write_support():
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    alt_lines = ''.join(
+        '      <xhtml:link rel="alternate" hreflang="%s" href="%s"/>\n'
+        % (e(LANG_BY[c].get('hreflang', c)), e(BASE + '/' if c == 'en' else BASE + '/' + c + '/'))
+        for c in CODES)
+    alt_lines += '      <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>\n' % e(BASE + '/')
     for u, d in urls:
-        sm.append('  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>' % (e(u), e(d)))
+        alts = alt_lines if any(u == (BASE + '/' if c == 'en' else BASE + '/' + c + '/') for c in CODES) else ''
+        sm.append('  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n'
+                  '    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n%s  </url>'
+                  % (e(u), e(d), alts))
     sm.append('</urlset>')
     (ROOT / 'sitemap.xml').write_text('\n'.join(sm), encoding='utf-8')
     (ROOT / 'seo.json').write_text(json.dumps({
